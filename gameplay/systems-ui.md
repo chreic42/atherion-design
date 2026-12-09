@@ -35,7 +35,7 @@ Reuse the petrol visual language and robot overview. Display character attribute
 - Configuration changes are free and take effect immediately without an Apply button. Show attribute deltas during preview and briefly after changes.
 - Multiple build presets are deferred to [#120](https://github.com/chreic42/aetherion/issues/120).
 
-The preview predates the addition of the Hardware Upgrades tab; the three-tab specification takes precedence. The preview illustrates layout only; example values, item icons and slot counts are not balancing requirements. Chip Fusion details remain open.
+The preview predates the addition of the Hardware Upgrades tab; the three-tab specification takes precedence. The preview illustrates layout only; example values, item icons and slot counts are not balancing requirements. Chip Fusion is defined below.
 
 ## Engineer — Hardware Upgrades
 
@@ -44,3 +44,7 @@ Reuse the Configuration layout with character attributes on the left, the robot 
 ## Hannes — Fabricator
 
 Hannes handles Sell, Salvage and Repair All. Hardware upgrades are exclusively handled by the engineer. Buying items remains an optional future extension.
+
+## Engineer — Chip Fusion
+
+The third engineer tab uses a dedicated layout without the robot model. Left: Upgrade Fusion / Hybrid Fusion mode selection. Center: input sockets, output socket, deterministic result preview, credit cost and Fuse action. Right: available chip inventory with rarity filtering and compatibility highlighting. See [Loot and crafting](loot-and-crafting.md) for fusion rules. Exact visual layout remains open.
