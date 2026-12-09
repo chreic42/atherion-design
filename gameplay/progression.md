@@ -2,7 +2,7 @@
 
 Character XP and levels unlock abilities automatically and raise the maximum permitted hardware level. The classical skill tree, Resonance Matrix as a skill tree, and skill points are removed. Existing attacks and dodge remain; initial unlock levels and ability balance are defined in [Balancing](balancing.md).
 
-Hardware upgrades provide reliable progression. Chips provide numerical specialization and randomized loot; firmware provides functional specialization. No endgame mechanics are defined yet. The transfer of hardware configuration, chips and firmware between replacement bodies must preserve progression; the narrative and technical mechanism remains open.
+Hardware upgrades provide reliable progression. Chips provide numerical specialization and randomized loot; firmware provides functional specialization. The initial level cap is 30; see [Endgame](endgame.md) for expedition-based progression. The transfer of hardware configuration, chips and firmware between replacement bodies must preserve progression; the narrative and technical mechanism remains open.
 
 ## Combat attributes and resources
 
