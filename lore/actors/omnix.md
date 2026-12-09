@@ -1,6 +1,6 @@
 # OmniX Industries
 
-An interplanetary technology corporation pursuing growth, profit, technological dominance and control. OmniX initially encourages mechanization through high prices for biological replacement bodies and later through stronger coercive measures.
+An interplanetary technology corporation pursuing profit, market power and the interests of shareholders and capital. Technological progress serves these corporate objectives, distinct from Voss's ideological vision. OmniX initially encourages mechanization through high prices for biological replacement bodies and later through stronger coercive measures.
 
 Mechanization itself is not evil; the loss of free choice is the conflict. Rumors of a backdoor allowing control or shutdown of mechanical bodies exist. Its exact nature remains open.
 
