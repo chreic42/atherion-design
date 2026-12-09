@@ -8,7 +8,7 @@ Hardware upgrades provide reliable progression. Chips provide numerical speciali
 
 The initial general attributes are Health, Armor, Damage, Critical Chance, Movement Speed and Health Regeneration. Dodge Distance and individual ability cooldowns are specific modifiers. Attack Speed, modifiable Critical Damage, separate Skill Damage, global Skill Cooldown and Mana/Energy are excluded. All offensive abilities scale from Damage using individual ability multipliers. Attacks are limited by their animations and abilities by their individual cooldowns; no global consumable ability resource is required.
 
-Critical hits use a fixed 150% damage multiplier. Passive Health Regeneration applies only outside combat. Armor provides percentage damage reduction with diminishing returns. Initial armor formula, base values and ability multipliers are defined in [Balancing](balancing.md). Combat exit timing and detailed scaling remain open.
+Critical hits use a fixed 150% damage multiplier. Passive Health Regeneration applies only outside combat, with a percentage-based baseline and flat HP/s chip bonuses as defined in Balancing. Armor provides percentage damage reduction with diminishing returns. Initial armor formula, base values and ability multipliers are defined in [Balancing](balancing.md). Detailed combat-state detection remains open; regeneration starts five seconds after combat ends.
 
 ## Initial ability roster
 
