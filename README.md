@@ -5,6 +5,7 @@ Shared visual references and design specifications. Production 3D assets belong 
 - [Visual style](guidelines/visual-style.md)
 - [Asset standards](guidelines/asset-standards.md)
 - [OmniX identity](branding/omnix/identity.md)
+- [Environment design and material palettes](branding/environment-design.md)
 - [Asset creation workflow](workflows/asset-creation.md)
 
 Design work proceeds independently of v0.2 implementation.
