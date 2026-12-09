@@ -27,3 +27,5 @@ Exact chapter structure and revelation timing remain open.
 - [Campaign characters](characters/README.md)
 - [Locations](locations/README.md)
 - [Campaign development](campaign/README.md)
+
+[Story overview (Deutsch)](campaign/story-de.md)
