@@ -48,9 +48,9 @@ Fully upgraded hardware, without chips:
 | Damage | 20 | 38 | 58 | 78 |
 | Critical Chance | 5% | 5% | 5% | 5% |
 | Movement Speed (m/s) | 6 | 6 | 6 | 6 |
-| Health Regeneration (HP/s) | 2 | 2 | 2 | 2 |
+| Health Regeneration (% of maximum Health/s) | 2% | 2% | 2% | 2% |
 
-Initial armor damage reduction: Armor / (Armor + 100). Critical damage remains fixed at 150%; regeneration applies outside combat only.
+Initial armor damage reduction: Armor / (Armor + 100). Critical damage remains fixed at 150%; passive regeneration starts five seconds after combat ends. Base regeneration is 2% of maximum Health per second plus flat HP/s bonuses from regeneration chips. Firmware may enable specific in-combat healing effects. See [Maintenance](maintenance.md) for healing kits and repairs.
 
 ## Initial ability targets
 
