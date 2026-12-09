@@ -4,7 +4,15 @@ Loot consists of credits, materials, damaged hardware, electronic assemblies, ch
 
 Salvage converts hardware and electronics into useful materials and may recover functional chips. Direct chip drops remain possible. Material quality tiers and exact yields are open. Preserve bulk salvage and rarity filtering to reduce repetitive work.
 
-Chip fusion should give surplus chips continuing value: combine simpler chips into stronger or more complex chips. Higher-quality fusion and multi-attribute chips are possible approaches; recipes, costs, randomness and balance remain open. Specialized chips should remain useful alongside complex chips.
+## Chip fusion
+
+The engineer offers two deterministic fusion modes:
+
+- Upgrade Fusion: combine multiple chips of the same attribute type into a stronger chip.
+- Hybrid Fusion: combine two different compatible attributes into one chip with at most two attributes. Individual bonuses are reduced compared with the input chips to balance socket efficiency.
+
+Input chips are consumed, fusion costs credits, and the exact result is previewed before confirmation. No random failures or random output values. Preserve hardware compatibility; hybrid attributes must share a compatible hardware component. Specialized chips remain useful alongside hybrid chips. Exact input counts for Upgrade Fusion, formulas, rarity rules and credit costs remain open for balancing.
+
 
 Firmware may be recovered from special enemies, bosses or their components and registered in the engineer's digital library. Exact acquisition rules and duplicate handling remain open.
 

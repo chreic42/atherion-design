@@ -16,7 +16,7 @@ Each hardware component supports at most one active firmware modification. Firmw
 
 ## Services
 
-Hannes (Fabricator) handles mechanical repairs, selling, salvage and hardware upgrades. A new hardware/software engineer in Albedo handles chip installation, removal, replacement, fusion, firmware registration and configuration. Removed chips return to inventory. Configuration is read-only away from service NPCs. Exact costs and optional reroll mechanics remain open.
+Hannes (Fabricator) handles mechanical repairs, selling and salvage. A new hardware/software engineer in Albedo handles hardware upgrades, chip installation, removal, replacement, fusion, firmware registration and configuration. Removed chips return to inventory. Configuration is read-only away from service NPCs. Chip and firmware configuration is free. Hardware upgrade and fusion costs, and optional reroll mechanics, remain open.
 
 ## Initial attribute compatibility
 
