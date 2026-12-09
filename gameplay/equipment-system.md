@@ -4,7 +4,7 @@
 
 The player retains permanent equipment components instead of replacing them with random weapons or armor drops. The four permanent components are Head, Torso, Legs and Weapon. Mobility/Boots are merged into Legs; Amulet/Resonance is removed.
 
-Each component has its own hardware level, capped by character level. Upgrades improve base attributes and unlock additional chip sockets at selected milestones. Installed chips and firmware survive upgrades. Deterministic base progression is the preferred direction; initial attribute targets and socket milestones are defined in [Balancing](balancing.md). Detailed per-component curves remain open.
+Each component has its own hardware level, capped by character level. Upgrades improve base attributes and unlock additional chip sockets at selected milestones. Installed chips and firmware survive upgrades. Deterministic base progression is the preferred direction; initial attribute targets and socket milestones are defined in [Balancing](balancing.md). Per-component linear increases are defined there.
 
 ## Chips
 
@@ -16,7 +16,7 @@ Each hardware component supports at most one active firmware modification. Firmw
 
 ## Services
 
-Hannes (Fabricator) handles mechanical repairs, selling and salvage. A new hardware/software engineer in Albedo handles hardware upgrades, chip installation, removal, replacement, fusion, firmware registration and configuration. Removed chips return to inventory. Configuration is read-only away from service NPCs. Chip and firmware configuration is free. Hardware upgrade and fusion costs, and optional reroll mechanics, remain open.
+Hannes (Fabricator) handles mechanical repairs, selling and salvage. A new hardware/software engineer in Albedo handles hardware upgrades, chip installation, removal, replacement, fusion, firmware registration and configuration. Removed chips return to inventory. Configuration is read-only away from service NPCs. Chip and firmware configuration is free. Hardware upgrade costs are defined in [Balancing](balancing.md), fusion costs in [Loot and crafting](loot-and-crafting.md). Optional reroll mechanics remain open.
 
 ## Initial attribute compatibility
 
