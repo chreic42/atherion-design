@@ -45,9 +45,11 @@ Primarily displays and terminals; also suitable for HUD communication and hologr
 
 ## Logo Assets
 
-| Orbital Core | Thinking — animation prototype |
-|---|---|
-| ![Orbital Core](./orbital-core.svg) | ![Thinking](./orbital-core-thinking.svg) |
-| [Vector asset](./orbital-core.svg) | [Animated SVG](./orbital-core-thinking.svg) |
+| Orbital Core | Thinking | Inner Conflict |
+|---|---|---|
+| ![Orbital Core](./orbital-core.svg) | ![Thinking](./orbital-core-thinking.svg) | ![Inner Conflict](./orbital-core-conflict.svg) |
+| [Vector asset](./orbital-core.svg) | [Animated SVG](./orbital-core-thinking.svg) | [Animated SVG](./orbital-core-conflict.svg) |
+
+The inner conflict prototype retains a calm cyan core while cyan, amber and violet ring segments pulse at different rates. The rings repeatedly change direction, suggesting competing priorities and external pressure. Colors and timing are exploratory.
 
 The vector is a simplified reconstruction of the approved board. Animation timing and segment geometry are provisional; SVG animation playback depends on the viewer. The in-world identity is distinct from the game title branding.
