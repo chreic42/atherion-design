@@ -1,7 +1,7 @@
 # Player
 
-The player begins without allegiance to Unbound and does not know the movement exists. Initially the player seeks orientation, survival and an understanding of their own situation.
+The player possesses an intact human consciousness stored before the manipulation experiments, in an OmniX mechanical body. Their consciousness identity was registered before the security lockdown. New identities cannot be registered after the lockdown, making the player one of the last available authorization candidates.
 
-The player encounters Aetherion in the Transfer Facility and gradually learns about OmniX, Voss and local Unbound groups during the campaign. Their development into a freedom fighter is a consequence of their experiences, not their starting identity.
+The player begins without allegiance to Unbound and initially seeks orientation, survival and an understanding of their situation. Voss guides the player as the Operator, concealing his identity and intentions to gain trust without compromising the player's consciousness integrity.
 
-The player possesses a human consciousness in a mechanical body. Personal history and eventual formal affiliation remain open.
+The player encounters Aetherion in the Transfer Facility and gradually learns about OmniX, Voss and local Unbound groups. Their development into a freedom fighter is a consequence of their experiences. Personal history and eventual formal affiliation remain open.
