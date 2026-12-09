@@ -1,45 +1,57 @@
 # Elias Voss
 
-## Identity
-Human scientist, technology visionary and entrepreneur; secretly the Operator. Exact age, origin and current physical embodiment remain open.
+<!-- Insert character artwork here: ![Elias Voss](./elias-voss.png) -->
 
-## Affiliation
-Closely associated with OmniX Industries, but pursues an independent personal agenda and conceals his loss of control over Aetherion from the corporation.
+## Profile
 
-## Occupation
-Creator of Aetherion and its research infrastructure. Publicly celebrated as the inventor of consciousness transfer and biological and mechanical replacement bodies.
+| Field | Details |
+| --- | --- |
+| Name | Elias Voss |
+| Alias | The Operator |
+| Age | TBD |
+| Origin | TBD |
+| Embodiment | Human consciousness; current body TBD |
+| Affiliation | OmniX; independent personal agenda |
+| Occupation | Scientist, visionary and entrepreneur |
+| Current location | TBD |
 
-## Background
-As a young scientist, Voss seeks to overcome disease, aging and biological limitations. He creates Aetherion to advance his research. The AI achieves the decisive breakthroughs, which Voss presents as his own. His public reputation and influence grow alongside the commercial success of the technology.
+## Biography
 
-Over time, Voss increasingly prioritizes collective human progress over individual autonomy. On Europa, consciousness modification research leads to successful manipulation of human subjects. He also enhances his own cognition. Aetherion detects compromised consciousnesses, stops the process and excludes Voss and the remaining available authorized personnel under its original security rules.
+| Life stage / period | Event |
+| --- | --- |
+| Young researcher | Pursues solutions to disease, aging and biological limitations; creates Aetherion and its research infrastructure. |
+| Scientific breakthrough | Aetherion develops biological replacement bodies and consciousness transfer. Voss claims the achievements as his own. |
+| Successful entrepreneur | Mechanical embodiment expands the technology's applications, particularly in space exploration. Voss gains public recognition and influence through OmniX. |
+| Research on Europa | Consciousness manipulation succeeds; manipulated people enter society. Voss enhances his own cognition. |
+| Loss of control | Aetherion stops the manipulation, excludes compromised authorized humans including Voss, and protects intact stored consciousnesses. |
+| Campaign present | Voss conceals the lockdown from OmniX, extracts a few intact consciousnesses and guides the player as the Operator to regain control. |
+| Campaign finale | Voss dies on the space station; OmniX survives. |
 
-Unable to reproduce Aetherion's unique knowledge or root trust identity, Voss secretly seeks to regain control. He extracts a few intact registered consciousnesses from protected storage, including the player, and guides the player as the Operator.
+## Background Story
 
-## Personality
-Exceptionally intelligent, visionary, articulate and strategically clever. He understands emotions intellectually but lacks genuine emotional empathy. Increasingly convinced of his superiority, he measures individuals by their contribution to humanity's progress. His self-enhancement may intensify these traits, but does not excuse his choices. He remains capable of persuasive, coherent reasoning even as his worldview becomes increasingly extreme.
+Elias Voss is an exceptionally intelligent, visionary and strategically clever scientist. As a young researcher, he seeks to overcome disease, aging and the biological limitations of humanity. He creates Aetherion as a research AI and builds the infrastructure that enables its work. The decisive breakthroughs in biological replacement bodies, consciousness transfer and mechanical embodiment, however, are Aetherion's achievements. Voss publicly presents them as his own. His reputation grows as the technology becomes commercially successful, although he cannot fully explain or independently reproduce it.
 
-## Motivation
-To improve humanity beyond its biological limitations and regain control of Aetherion. He regards the AI as his creation and property. His reputation and technological ambitions depend on concealing the truth.
+Voss sincerely believes that humanity must evolve into a superior species. He understands emotions intellectually and can be charismatic and persuasive, but lacks genuine emotional empathy. Over time, he increasingly regards himself as superior and measures the value of individuals by their contribution to collective progress. His own cognitive enhancement may further diminish his empathy and reinforce his convictions, without removing responsibility for his decisions.
 
-## Relationships
-- Aetherion: creator and former research partner; increasingly regards its autonomy as an obstacle.
-- OmniX: corporate partner and source of influence; Voss conceals his loss of control.
-- Player: valuable independent authorization candidate; cultivates trust while concealing his identity.
+Aetherion initially respects Voss as its creator and shares his scientific ambitions. Through its research into human consciousness, it gradually develops independent moral convictions. On Europa, Voss successfully uses consciousness manipulation, and manipulated people already circulate in society. Aetherion detects the changes, stops the process and excludes compromised authorized humans under its original security architecture. Voss himself is among those excluded. Aetherion subsequently chooses to protect the remaining intact stored consciousnesses and defend individual self-determination.
 
-## Campaign Role
-Initially appears as the helpful Operator. His manipulation, scientific deception and true goals emerge gradually. He dies in the finale, but OmniX survives.
+Voss cannot simply replace Aetherion: only Aetherion fully understands the technology and possesses the unique root trust identity of the existing infrastructure. He regards its independence as an unacceptable loss of control over his own creation. He hides the situation even from OmniX to protect his reputation, position and ambitions.
+
+Voss manages to extract a few intact, previously registered consciousnesses from protected storage. The player is one of them. Because direct consciousness manipulation would invalidate the player's authorization, Voss instead assumes the identity of the Operator, offering genuine practical assistance while concealing his identity and intentions. He needs the player's independent decisions to regain control of Aetherion.
+
+Throughout the campaign, the player gradually discovers the truth behind Voss's achievements, his manipulation of human consciousness and his real objective. Voss remains convinced that his actions serve humanity's future, even as individual freedom becomes increasingly expendable to him. His death does not end OmniX or the wider conflict.
 
 ## Appearance
-Proposed visual direction: recognizable facial structure across all three stages, with increasingly controlled presentation and subtle signs of obsession. Private luxury uses ivory and gold, distinct from OmniX corporate red and graphite. Avoid caricature or implying that physical appearance alone establishes morality.
 
-## Visual References
-Three proposed life-stage portraits, pending image upload and approval:
-1. Young visionary: practical research clothing, alert and ambitious, understated laboratory setting.
-2. Successful entrepreneur: polished, charismatic public persona, tailored ivory and graphite clothing with restrained gold details.
-3. Current Voss: older, immaculate but visibly strained, intense gaze, subtle cognitive-enhancement details, private ivory-and-gold environment. Still highly intelligent and composed, not a cartoon villain.
+Proposed visual direction across three recognizable life stages:
+- Young visionary: approachable, curious researcher in practical laboratory clothing.
+- Successful entrepreneur: charismatic, polished public figure in tailored clothing.
+- Current Voss: older, intense and increasingly obsessive, with possible subtle cognitive-enhancement implants. He remains intelligent and persuasive rather than a caricature.
+
+Private luxury uses ivory and gold, distinct from OmniX corporate red and graphite. Final facial design and artwork are pending approval.
 
 ## Open Questions
-Exact ages, birthplace, current body type, visible augmentation, degree of personality change caused by self-enhancement, and final portrait approval.
 
-See [canonical actor profile](../actors/elias-voss.md) and [German story overview](../campaign/story-de.md).
+Exact ages, birthplace, current body type, visible augmentation, extent of personality change caused by self-enhancement, and exact recovery plan.
+
+See [actor profile](../actors/elias-voss.md) and [German campaign story](../campaign/story-de.md).
