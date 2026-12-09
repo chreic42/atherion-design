@@ -22,7 +22,7 @@ Retain the existing petrol HUD style and isometric gameplay perspective. Remove 
 
 Display the groups horizontally in the order Q, W, E, Space, LMB, RMB, separated by small gaps. Use consistent icon sizes and a subtle ultimate highlight for Plasma Overload. Display remaining cooldowns and dim unavailable abilities. Locked abilities are shown dimmed with a lock.
 
-Show actual configured key bindings rather than hard-coded labels. The single healing kit slot displays its available count and uses Tab by default. Retain health warnings at 35% and 20%.
+Show actual configured key bindings rather than hard-coded labels. The single healing kit slot displays its available count, uses Tab by default, shows remaining cooldown and dims when unavailable. See [Maintenance](maintenance.md) for healing kit rules. Retain health warnings at 35% and 20%. Show the hardware condition warning icon below 75% as defined in Maintenance; no permanent condition bar.
 
 ## Preview limitations
 
