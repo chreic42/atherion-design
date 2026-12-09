@@ -2,7 +2,7 @@
 
 Loot consists of credits, materials, damaged hardware, electronic assemblies, chips, firmware and quest items rather than routinely replaced equipment. Enemy loot should reflect its construction.
 
-Salvage converts hardware and electronics into useful materials and may recover functional chips. Direct chip drops remain possible. Material quality tiers and exact yields are open. Preserve bulk salvage and rarity filtering to reduce repetitive work.
+Salvage converts hardware and electronics into useful materials and may recover functional chips. Direct chip drops remain possible. The initial economy uses Mechanical Parts and Electronic Parts without quality tiers; exact yields remain open. Preserve bulk salvage and rarity filtering to reduce repetitive work.
 
 ## Chip fusion
 
@@ -11,7 +11,7 @@ The engineer offers two deterministic fusion modes:
 - Upgrade Fusion: combine multiple chips of the same attribute type into a stronger chip.
 - Hybrid Fusion: combine two different compatible attributes into one chip with at most two attributes. Individual bonuses are reduced compared with the input chips to balance socket efficiency.
 
-Input chips are consumed, fusion costs credits, and the exact result is previewed before confirmation. No random failures or random output values. Preserve hardware compatibility; hybrid attributes must share a compatible hardware component. Specialized chips remain useful alongside hybrid chips. Upgrade Fusion consumes three chips of identical rarity and attribute (or identical hybrid attribute pair) to produce one chip of the next rarity. Preserve average relative roll quality for each attribute. Legendary chips cannot be upgraded further. Hybrid Fusion consumes two single-attribute chips of identical rarity with distinct attributes and shared hardware compatibility. The result retains rarity and 75% of each input attribute value. Hybrid chips cannot be hybridized again or separated.
+Input chips are consumed, fusion costs credits, and the exact result is previewed before confirmation. No random failures or random output values. Preserve hardware compatibility; hybrid attributes must share a compatible hardware component. Specialized chips remain useful alongside hybrid chips. Upgrade Fusion consumes three chips of identical rarity and attribute (or identical hybrid attribute pair) to produce one chip of the next rarity. Preserve average relative roll quality for each attribute, retaining the 75% hybrid factor when upgrading hybrid chips. Legendary chips cannot be upgraded further. Hybrid Fusion consumes two single-attribute chips of identical rarity with distinct attributes and shared hardware compatibility. The result retains rarity and 75% of each input attribute value. Hybrid chips cannot be hybridized again or separated.
 
 | Input rarity | Upgrade Fusion credits | Hybrid Fusion credits |
 | --- | ---: | ---: |
