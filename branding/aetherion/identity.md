@@ -45,11 +45,18 @@ Primarily displays and terminals; also suitable for HUD communication and hologr
 
 ## Logo Assets
 
-| Orbital Core | Thinking | Inner Conflict |
-|---|---|---|
-| ![Orbital Core](./orbital-core.svg) | ![Thinking](./orbital-core-thinking.svg) | ![Inner Conflict](./orbital-core-conflict.svg) |
-| [Vector asset](./orbital-core.svg) | [Animated SVG](./orbital-core-thinking.svg) | [Animated SVG](./orbital-core-conflict.svg) |
+| Orbital Core | Thinking |
+|---|---|
+| ![Orbital Core](./orbital-core.svg) | ![Thinking](./orbital-core-thinking.svg) |
+| [Vector asset](./orbital-core.svg) | [Animated SVG](./orbital-core-thinking.svg) |
 
-The inner conflict prototype retains a calm cyan core while cyan, amber and violet ring segments pulse at different rates. The rings repeatedly change direction, suggesting competing priorities and external pressure. Colors and timing are exploratory.
+### Inner Conflict — comparison
+
+| A — Dimmed segments | B — Missing segments |
+|---|---|
+| ![Conflict A](./orbital-core-conflict.svg) | ![Conflict B](./orbital-core-conflict-b.svg) |
+| [Animated SVG](./orbital-core-conflict.svg) | [Animated SVG](./orbital-core-conflict-b.svg) |
+
+Both variants preserve each ring's rotation direction and introduce temporary pauses at different points in their cycles. Alternating active segments pulse between 50% and 100% opacity. In A, the remaining segments pulse between 0% and 20%; in B, they are absent. The cyan core remains unchanged. Colors and timing are exploratory.
 
 The vector is a simplified reconstruction of the approved board. Animation timing and segment geometry are provisional; SVG animation playback depends on the viewer. The in-world identity is distinct from the game title branding.
