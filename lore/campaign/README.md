@@ -13,3 +13,5 @@ Each act requires prerequisites for reaching the next. Consciousness transfer in
 [Act I – Mars / Albedo](act-1-mars.md) defines the initial campaign outline. Detailed quests, later act outlines, access requirements and transfer mechanics remain open.
 
 [Story overview (Deutsch)](story-de.md)
+
+[Quest Reference System](quest-system.md) – shared quest identifiers, objectives and state notation.
