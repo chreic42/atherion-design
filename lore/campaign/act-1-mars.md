@@ -8,7 +8,7 @@ The player awakens, learns the core gameplay systems, encounters everyday life o
 | --- | --- | --- |
 | A | Transfer Facility | Escape the facility and defeat the first intermediate boss. |
 | B | Albedo desert | Reach the village through several combat encounters. |
-| C | Village / Hannes | Learn the equipment economy. |
+| C | Village / Hannes and engineer | Learn the equipment economy. |
 | D | Abandoned mining tunnels | Meet an Unbound sympathizer and collect medicinal cave fungi. |
 | E | Mining complex | Rescue a missing miner and restore contact with the Operator. |
 | F | Abandoned transfer station | Defeat the act boss and unlock travel to Europa. |
@@ -21,9 +21,9 @@ Retain the existing awakening, combat introduction and encounter with Aetherion.
 
 Travel through the desert to the village, with enemy groups, exploration and abandoned industrial equipment. Contact with the Operator is interrupted outside the facility, potentially due to poor network coverage.
 
-## C – Hannes and equipment
+## C – Hannes, engineer and equipment
 
-Meet Hannes, the village smith/fabricator. A short introductory quest chain teaches loot collection, selling, repair, salvage and upgrades. Tasks may involve collecting machine parts or defeating enemies. Previously collected items should count where applicable. Exact quest order and quantities remain open.
+Meet Hannes, the village smith/fabricator. A short introductory quest chain teaches loot collection, selling, repair and salvage at Hannes, and hardware upgrades at the engineer. Tasks may involve collecting machine parts or defeating enemies. Previously collected items should count where applicable. Exact quest order and quantities remain open.
 
 ## D – Medical supplies
 
@@ -65,4 +65,4 @@ Quest names, NPC identity, dialogue, enemy composition, rewards, exact layouts, 
 
 ## Village progression services (3D body configuration)
 
-In questline 1.C, Hannes introduces repair, salvage and permanent hardware upgrades. A new hardware/software engineer introduces chip installation, fusion and firmware configuration. A first-chip tutorial quest is a possible introduction. The engineer's name and exact quest details remain open. See [Equipment system](../../gameplay/equipment-system.md) and [Systems UI](../../gameplay/systems-ui.md). This replaces any classical equipment replacement or skill-tree progression assumptions.
+In questline 1.C, Hannes introduces repair and salvage. A new hardware/software engineer introduces permanent hardware upgrades, chip installation, fusion and firmware configuration. A first-chip tutorial quest is a possible introduction. The engineer's name and exact quest details remain open. See [Equipment system](../../gameplay/equipment-system.md) and [Systems UI](../../gameplay/systems-ui.md). This replaces any classical equipment replacement or skill-tree progression assumptions.
