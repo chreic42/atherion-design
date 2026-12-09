@@ -35,6 +35,18 @@ Shape, color and motion may also express empathy, protective intent, defensive r
 
 Avoid fixed good-versus-evil color coding. Exact emotional states, colors and animation mappings remain open until evaluated in-game.
 
+## Approved expressive principles
+
+- Alternating bright and dim segments are a characteristic part of the visual identity. The reference animation uses 50–100% opacity for bright segments and 0–20% for dim segments.
+- Dim segments pulse synchronously; bright segments pulse individually, with smooth ease-in-out transitions.
+- Pulse frequency expresses activity, arousal and urgency. The frequency comparison establishes 1× as a possible idle state and 2× as alarm or excitement; intermediate levels may express listening, thinking and intensive processing. These are provisional interpretations, not fixed state mappings.
+- Color may express emotions and mood; no fixed emotional color mapping is established.
+- Both rings can rotate independently, vary speed, stop, resume and reverse direction. Continuous counter-rotation is the reference behavior, not a mandatory rule.
+- Individual segments may be animated and colored independently. State transitions should generally be smooth.
+- The central core represents consciousness and personality.
+
+The expressive system should support continuous variation rather than require discrete animation presets. Exact timings, emotional expressions and state mappings will be refined during dialogue and gameplay implementation.
+
 ## Campaign evolution
 
 The expressive range may evolve from restrained, technical movement toward a more individual visual language as the campaign progresses. This reflects the development of self-expression, not necessarily the acquisition of consciousness or empathy.
