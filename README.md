@@ -8,3 +8,7 @@ Shared visual references and design specifications. Production 3D assets belong 
 - [Asset creation workflow](workflows/asset-creation.md)
 
 Design work proceeds independently of v0.2 implementation.
+
+## Narrative and Worldbuilding
+
+[Story, actors and lore](lore/README.md) are maintained here as the narrative source of truth. Implementation tickets reference these documents instead of duplicating lore.
