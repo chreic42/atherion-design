@@ -1,12 +1,12 @@
 # Unbound
 
-A heterogeneous, decentralized resistance movement, not a corporation, unified political party or homogeneous rebel army. Its groups share opposition to coercion and abuse of concentrated power but disagree on many other issues.
+A heterogeneous, decentralized civil society movement, not a corporation, unified political party or homogeneous rebel army. Its groups share opposition to coercion and abuse of concentrated power but disagree on many other issues.
 
 ## Origins and membership
 
-Originally civilian initiatives involving scientists, physicians, bioethicists, philosophers, independent politicians and civil rights advocates. Increasing coercion by OmniX led to active resistance.
+Originally civilian initiatives involving scientists, physicians, bioethicists, philosophers, independent politicians and civil rights advocates. Its primary activities are demonstrations, mutual aid, independent workshops, and maintenance and care of replacement bodies. Whether organized active resistance exists remains open.
 
-Membership also includes workers, engineers, former OmniX employees, open-source communities, autonomous AI, anti-capitalist activists, alternative countercultural communities, vaccine skeptics, opponents of technological progress, conspiracy believers and spiritual or esoteric groups. These groups may disagree sharply on science, economics, mechanization, AI rights and methods of resistance.
+Membership also includes workers, engineers, former OmniX employees, open-source communities, autonomous AI, anti-capitalist activists, alternative countercultural communities, vaccine skeptics, opponents of technological progress, conspiracy believers and spiritual or esoteric groups. These groups may disagree sharply on science, economics, mechanization, AI rights and methods of civic action.
 
 Not every member is morally good or factually correct. Some rumors are true, some partly true and others false. Specific rumors and their truth remain open.
 
