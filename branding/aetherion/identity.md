@@ -6,9 +6,9 @@ An independent digital consciousness. Its animated symbol expresses personality,
 
 Orbital Core — concept A.
 
-The design board is pending upload.
+Design board: `orbital-core-design-board.png` (pending upload).
 
-## Symbol structure
+## Approved Symbol Structure
 
 | Element | Design intent |
 |---|---|
@@ -43,6 +43,6 @@ The expressive range may evolve from restrained, technical movement toward a mor
 
 Primarily displays and terminals; also suitable for HUD communication and holographic representations.
 
-## Assets
+## Logo Assets
 
 Final vector geometry and animated references are pending. The in-world identity is distinct from the game title branding.
