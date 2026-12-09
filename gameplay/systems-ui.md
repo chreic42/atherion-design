@@ -47,7 +47,7 @@ Reuse the Configuration layout with character attributes on the left, the robot 
 
 ## Hannes — Fabricator
 
-Hannes handles Sell, Salvage and Repair All. Hardware upgrades are exclusively handled by the engineer. Buying items remains an optional future extension.
+Hannes uses a single tabless interface with Sell, Sell All, Salvage, Salvage All and Repair All. See [Fabricator UI](fabricator-ui.md). Hardware upgrades are exclusively handled by the engineer. Buying items remains an optional future extension.
 
 ## Engineer — Chip Fusion
 
