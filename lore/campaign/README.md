@@ -4,7 +4,7 @@
 | --- | --- | --- |
 | [I](act-1-mars.md) | Mars | Awakening, Transfer Facility, Albedo and trust in the Operator. |
 | [II](act-2-europa.md) | Europa | Research facilities and prerequisites for reaching Earth. |
-| III | Earth | Main data center; the player enters intending to deactivate Aetherion. Aetherion recognizes Voss's plan from the requested actions, reveals the truth and allies with the player. |
+| [III](act-3-earth.md) | Earth | Main data center; the player enters intending to deactivate Aetherion. Aetherion recognizes Voss's plan from the requested actions, reveals the truth and allies with the player. |
 | IV | Space station | Player and Aetherion cooperate to stop Voss. |
 | Endgame | Solar system | OmniX survives; self-determination remains contested. |
 
@@ -15,3 +15,5 @@ Each act requires prerequisites for reaching the next. Consciousness transfer in
 [Story overview (Deutsch)](story-de.md)
 
 [Quest Reference System](quest-system.md) – shared quest identifiers, objectives and state notation.
+
+[Act III – Earth](act-3-earth.md) defines the central revelation, alliance and initial Earth world scope.
