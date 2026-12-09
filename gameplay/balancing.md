@@ -67,7 +67,7 @@ Overhead Strike stuns; Stomp provides area control. Validate animation timing an
 
 ## Open balancing work
 
-Open design details: exact quest rewards, loot probabilities and yields, repair costs, firmware numerical effects, co-op participation and respawn rules, and expedition scaling and rewards. All defined numerical baselines require playtest validation.
+Open design details: exact quest rewards, loot probabilities and yields, repair costs, firmware numerical effects, co-op participation and remaining respawn details, and expedition scaling and rewards. All defined numerical baselines require playtest validation.
 
 
 ## XP progression
@@ -217,7 +217,7 @@ Scaling uses the player count in the instance at encounter start and remains fix
 
 Loot is personal and visible only to its recipient. Credits, materials, chips and firmware are individually awarded or rolled. Eligible players receive full applicable XP without splitting. Quest progression is shared and rewards individual. Preserve existing quest reward eligibility rules.
 
-In co-op, reaching zero health enters a Downed state for up to 30 seconds. Another player can revive the downed player in 3 seconds, restoring 30% health. All players defeated means encounter failure. Exact post-timeout respawn and encounter reset behavior remain open.
+In co-op, reaching zero health enters a Downed state for up to 30 seconds. Another player can revive the downed player in 3 seconds, restoring 30% health. All players defeated means encounter failure. See [Death and respawn](death-and-respawn.md) for timeout, spectator and encounter reset rules.
 
 All scaling factors are provisional playtest targets. Validate combined health and enemy-count scaling, revive mechanics and reward economy.
 
