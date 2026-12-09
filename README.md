@@ -2,17 +2,36 @@
 
 Shared visual references and design specifications. Production 3D assets belong in the game repository.
 
+## Navigation
+
+| Category | Contents |
+| --- | --- |
+| [Campaign](lore/campaign/README.md) | Acts, questlines and campaign progression |
+| [Characters](lore/characters/README.md) | Character profiles and biographies |
+| [Story Bible](lore/README.md) | Narrative and worldbuilding |
+| [Actors](lore/actors/) | Factions and independent narrative actors |
+| [Locations](lore/locations/README.md) | Worlds and locations |
+| [Guidelines](guidelines/) | Visual style and asset standards |
+| [Branding](branding/) | Visual identities and material palettes |
+| [Environments](environments/README.md) | Environment concepts |
+| [Assets](assets/) | Asset references by category |
+| [Workflows](workflows/) | Design and asset creation workflows |
+
+## Campaign and narrative
+
+- [Story overview (Deutsch)](lore/campaign/story-de.md)
+- [Quest Reference System](lore/campaign/quest-system.md)
+
+The Story Bible is the narrative source of truth. Implementation tickets reference these documents instead of duplicating lore.
+
+## Visual design
+
 - [Visual style](guidelines/visual-style.md)
 - [Asset standards](guidelines/asset-standards.md)
+- [Aetherion identity](branding/aetherion/identity.md)
 - [OmniX identity](branding/omnix/identity.md)
+- [Unbound identity](branding/unbound/identity.md)
 - [Environment design and material palettes](branding/environment-design.md)
-- [Environment concepts](environments/README.md)
 - [Asset creation workflow](workflows/asset-creation.md)
 
 Design work proceeds independently of v0.2 implementation.
-
-## Narrative and Worldbuilding
-
-[Story, actors and lore](lore/README.md) are maintained here as the narrative source of truth. Implementation tickets reference these documents instead of duplicating lore.
-
-[Story overview (Deutsch)](lore/campaign/story-de.md)
