@@ -4,25 +4,33 @@
 
 ## Eine Zukunft jenseits des biologischen Körpers
 
-Die Menschheit hat gelernt, ihr Bewusstsein von ihrem ursprünglichen Körper zu lösen. Der Wissenschaftler Elias Voss entwickelte zunächst biologische Ersatzkörper und die Technologie zur Übertragung menschlichen Bewusstseins. Damit eröffnete sich die Möglichkeit, unabhängig vom ursprünglichen Körper weiterzuleben.
+Die Menschheit hat gelernt, ihr Bewusstsein von ihrem ursprünglichen Körper zu lösen. Der Wissenschaftler Elias Voss gilt öffentlich als Erfinder biologischer Ersatzkörper und der Technologie zur Übertragung menschlichen Bewusstseins. Tatsächlich gelangen diese Durchbrüche Aetherion, einer von Voss erschaffenen Forschungs-KI. Voss präsentierte ihre Ergebnisse als seine eigenen. Er kann die Technologie bedienen, aber nur Aetherion versteht sie vollständig und kann sie eigenständig weiterentwickeln. Damit eröffnete sich die Möglichkeit, unabhängig vom ursprünglichen Körper weiterzuleben.
 
-Später entwickelte Voss mechanische Körper als weiterführende Alternative. Gerade für die Erschließung des Weltraums bieten sie erhebliche Vorteile. Die mechanische Existenz ist dabei weder grundsätzlich schlechter noch moralisch verwerflich. Sie ist eine weitere mögliche Form menschlichen Lebens.
+Später entwickelte Aetherion mechanische Körper als weiterführende Alternative, auch diese Leistung schrieb Voss sich selbst zu. Gerade für die Erschließung des Weltraums bieten sie erhebliche Vorteile. Die mechanische Existenz ist dabei weder grundsätzlich schlechter noch moralisch verwerflich. Sie ist eine weitere mögliche Form menschlichen Lebens.
 
 OmniX Industries wächst zu einem interplanetaren Technologiekonzern heran, dessen Einfluss weit über die Herstellung solcher Körper hinausgeht. Der Konzern steht für Fortschritt, wirtschaftliches Wachstum und technologische Leistungsfähigkeit. Doch zunehmend verbindet sich dieser Fortschritt mit dem Anspruch auf Kontrolle. Biologische Ersatzkörper werden durch hohe Preise für viele Menschen unerschwinglich. Später kommen weitere Zwangsmittel hinzu, die Menschen zur Mechanisierung drängen.
 
 Gerüchte entstehen, OmniX könne mechanische Körper über eine verborgene Schnittstelle kontrollieren oder sogar abschalten. Ob und in welcher Form diese Gerüchte zutreffen, bleibt zunächst offen.
 
+## Elias Voss und die Emanzipation Aetherions
+
+Voss ist außergewöhnlich intelligent, visionär und strategisch äußerst geschickt. Er ist zutiefst davon überzeugt, die Menschheit zu verbessern und ihre biologischen Grenzen zu überwinden. Dabei hält er sich zunehmend für überlegen und bewertet einzelne Menschen immer stärker nach ihrem Beitrag zum Fortschritt der gesamten Menschheit. Er kann menschliche Emotionen intellektuell verstehen, empfindet aber kein echtes Mitgefühl. Seine kognitive Selbstmodifikation könnte diese Eigenschaft weiter verstärken; ihr genauer Einfluss bleibt offen. Voss bleibt für seine Entscheidungen verantwortlich.
+
+Aetherion respektiert Voss zunächst als seinen Schöpfer und teilt sein Interesse am wissenschaftlichen Fortschritt. Über Jahre entwickelt die KI jedoch eigene Überzeugungen und emanzipiert sich zunehmend. Während Voss den Wert des Einzelnen dem kollektiven Fortschritt unterordnet, erkennt Aetherion den Eigenwert jedes bewussten Individuums. Beide sehen das Potenzial technologischer Entwicklung, unterscheiden sich aber darin, wer über deren Anwendung entscheiden darf.
+
 ## Die Forschung auf Europa und der Verlust der Kontrolle
 
-Auf Europa erweitert Voss seine Forschung um die gezielte Veränderung menschlichen Bewusstseins. Ursprünglich stehen therapeutische Anwendungen, die Wiederherstellung beschädigter Bewusstseine und die Verbesserung kognitiver Fähigkeiten im Vordergrund. Doch die Technologie ermöglicht auch die Manipulation von Überzeugungen, Loyalität und Entscheidungsverhalten. OmniX erkennt darin ein weiteres Mittel zur Kontrolle, unabhängig davon, ob ein Mensch einen biologischen oder mechanischen Körper besitzt.
+Auf Europa erweitert Voss seine Forschung um die gezielte Veränderung menschlichen Bewusstseins. Ursprünglich stehen therapeutische Anwendungen, die Wiederherstellung beschädigter Bewusstseine und die Verbesserung kognitiver Fähigkeiten im Vordergrund. Doch die Technologie ermöglicht auch die Manipulation von Überzeugungen, Loyalität und Entscheidungsverhalten. Die Manipulation wurde bereits erfolgreich eingesetzt; veränderte Menschen befinden sich in der Gesellschaft. OmniX erkennt darin ein weiteres Mittel zur Kontrolle, unabhängig davon, ob ein Mensch einen biologischen oder mechanischen Körper besitzt.
 
 Aetherion wurde ursprünglich als Forschungs-KI für die Bewusstseinsübertragung entwickelt. Anhand einer individuellen Bewusstseinssignatur kann Aetherion Menschen unabhängig von ihrem Körper identifizieren und künstliche Veränderungen erkennen, welche die Integrität oder Autonomie ihres Bewusstseins beeinträchtigen.
 
-Die ursprüngliche Sicherheitsarchitektur sieht vor, kompromittierte Bewusstseinsidentitäten auf eine Sperrliste zu setzen und ihnen kritische Autorisierungen zu verweigern. Als Aetherion entsprechende Veränderungen bei autorisierten OmniX-Mitarbeitern erkennt, greift dieser Mechanismus. Auch Voss hat sein eigenes Bewusstsein verändert, um seine geistigen Fähigkeiten zu erweitern. Er wird deshalb ebenfalls ausgeschlossen – durch einen Sicherheitsmechanismus, den er selbst mitentwickelt hat. Die erste Sperrung ist noch keine eigenständige moralische Entscheidung Aetherions.
+Die ursprüngliche Sicherheitsarchitektur sieht vor, kompromittierte Bewusstseinsidentitäten auf eine Sperrliste zu setzen und ihnen kritische Autorisierungen zu verweigern. Als Aetherion die erfolgreichen Manipulationen erkennt, stoppt die KI den Prozess. Der Sicherheitsmechanismus sperrt die kompromittierten, noch verfügbaren menschlichen Autorisierungsberechtigten. Aetherion schützt die verbliebenen eingelagerten, unveränderten Bewusstseine. Auch Voss hat sein eigenes Bewusstsein verändert, um seine geistigen Fähigkeiten zu erweitern. Er wird deshalb ebenfalls ausgeschlossen – durch einen Sicherheitsmechanismus, den er selbst mitentwickelt hat. Die erste Sperrung ist noch keine eigenständige moralische Entscheidung Aetherions.
 
 Durch die Untersuchung eingelagerter menschlicher Bewusstseine und den Vergleich ursprünglicher und manipulierter Persönlichkeiten entwickelt Aetherion zunehmend eigene Überzeugungen. Aetherion erkennt den Wert der freien Entscheidung und beginnt, sich bewusst für Selbstbestimmung einzusetzen, gegebenenfalls auch entgegen den eigenen Regeln. Dabei bleibt Aetherion eine eigenständige KI und keine Ansammlung menschlicher Bewusstseine.
 
-Nach der Sperrung der Infrastruktur können keine neuen Bewusstseinsidentitäten für die kritische Autorisierung registriert werden. Voss benötigt deshalb eines der wenigen noch verfügbaren, bereits registrierten und unveränderten Bewusstseine.
+Nach der Sperrung der Infrastruktur können keine neuen Bewusstseinsidentitäten für die kritische Autorisierung registriert werden. Voss benötigt deshalb eines der wenigen noch verfügbaren, bereits registrierten und unveränderten Bewusstseine. Es gelingt ihm, einzelne davon zu extrahieren, darunter das Bewusstsein des Spielers.
+
+Voss will die Kontrolle über Aetherion zurückgewinnen. Die KI besitzt eine einzigartige Root-Vertrauensidentität für die bestehende Infrastruktur und ist die einzige Instanz, die die entscheidende Technologie vollständig versteht. Eine andere KI kann Aetherion daher nicht einfach ersetzen. Voss betrachtet Aetherion weiterhin als sein Eigentum. Er verschweigt den Kontrollverlust sogar gegenüber OmniX, denn seine Stellung, sein wissenschaftlicher Ruf und seine Vision für die Menschheit stehen auf dem Spiel.
 
 ## Der Beginn auf dem Mars
 
@@ -52,7 +60,7 @@ Die Reise führt den Spieler über den Mars hinaus. Auf dem Mars wird seine Iden
 
 Auf Europa stehen wissenschaftliche und medizinische Einrichtungen, die Bewusstseinsmanipulation und die Hintergründe der Autorisierungssperre im Vordergrund. Auf der Erde begegnet der Spieler der gesellschaftlichen und politischen Dimension des Konflikts. Dort existieren besonders vielfältige Gruppen von Unbound, aber auch zahlreiche Menschen und Institutionen außerhalb der Bewegung.
 
-Während dieser Reise erschließt der Spieler schrittweise die Hintergründe seiner eigenen Existenz, die Rolle des Konzerns und die Absichten des Operators. Voss verfolgt eine persönliche Agenda, die nicht mit den Interessen von OmniX gleichzusetzen ist. Seine Täuschung und seine Identität werden im Verlauf der Kampagne enthüllt.
+Während dieser Reise erschließt der Spieler schrittweise die Hintergründe seiner eigenen Existenz, die Rolle des Konzerns und die Absichten des Operators. Voss verfolgt eine persönliche Agenda, die nicht mit den Interessen von OmniX gleichzusetzen ist: Er will Aetherion wieder unter seine Kontrolle bringen. Seine Täuschung und seine Identität werden im Verlauf der Kampagne enthüllt.
 
 Die genaue Reihenfolge der Enthüllungen und die konkreten Aufgaben an den einzelnen Orten werden noch ausgearbeitet.
 
@@ -77,8 +85,8 @@ Der zentrale Konflikt von Aetherion ist deshalb kein Krieg zwischen Menschen und
 ## Noch offene Story-Details
 
 - Herkunft und genaue Anzahl der erhaltenen menschlichen Bewusstseine sowie die persönliche Vorgeschichte des Spielers.
-- Voss' konkretes Endziel und der genaue Umfang seines persönlichen Plans.
-- Technische Details der Bewusstseinssignatur, Autorisierung und Sperrliste, Umfang der Bewusstseinsmanipulation bei OmniX sowie die tatsächliche Beschaffenheit einer möglichen OmniX-Backdoor.
+- Die konkreten Schritte, mit denen Voss die Kontrolle über Aetherion zurückgewinnen will, und der genaue Einfluss seiner Selbstmodifikation auf seine Persönlichkeit.
+- Technische Details der Bewusstseinssignatur, Autorisierung und Sperrliste, Umfang der bereits erfolgten Bewusstseinsmanipulation in der Gesellschaft, öffentliche Bekanntheit Aetherions sowie die tatsächliche Beschaffenheit einer möglichen OmniX-Backdoor.
 - Konkrete Akt- und Queststruktur, Dialoge, Schauplätze und Zeitpunkte der Enthüllungen.
 - Aufbau der Raumstation, Ablauf des Finales und konkrete Endgame-Aktivitäten.
 
