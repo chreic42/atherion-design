@@ -50,14 +50,14 @@ Primarily displays and terminals; also suitable for HUD communication and hologr
 | ![Orbital Core](./orbital-core.svg) | ![Thinking](./orbital-core-thinking.svg) |
 | [Vector asset](./orbital-core.svg) | [Animated SVG](./orbital-core-thinking.svg) |
 
-### Thinking — comparison
+### Thinking — frequency comparison
 
-| A — Uniform pulse frequency | B — Individual pulse frequencies |
-|---|---|
-| ![Thinking A](./orbital-core-thinking-a.svg?v=3) | ![Thinking B](./orbital-core-thinking-b.svg?v=3) |
-| [Animated SVG](./orbital-core-thinking-a.svg) | [Animated SVG](./orbital-core-thinking-b.svg) |
+| 1 — 1× | 2 — 1.25× | 3 — 1.5× | 4 — 1.75× | 5 — 2× |
+|---|---|---|---|---|
+| ![Thinking 1](./orbital-core-thinking-speed-1.svg) | ![Thinking 2](./orbital-core-thinking-speed-2.svg) | ![Thinking 3](./orbital-core-thinking-speed-3.svg) | ![Thinking 4](./orbital-core-thinking-speed-4.svg) | ![Thinking 5](./orbital-core-thinking-speed-5.svg) |
+| [SVG](./orbital-core-thinking-speed-1.svg) | [SVG](./orbital-core-thinking-speed-2.svg) | [SVG](./orbital-core-thinking-speed-3.svg) | [SVG](./orbital-core-thinking-speed-4.svg) | [SVG](./orbital-core-thinking-speed-5.svg) |
 
-Both variants use identical cyan segment colors and continuous counter-rotation (outer ring clockwise 11 s, inner ring counterclockwise 7 s). Alternating segments pulse within 50–100% and 0–20% opacity respectively. A uses a common 1.2 s pulse period; B uses individual periods from 0.95 to 2.05 s for all twelve segments. Opacity uses smooth ease-in-out interpolation for a breathing-like pulse. No rotation pauses or reversals.
+All five variants preserve continuous counter-rotation (11 s outer, 7 s inner), cyan color, geometry and core animation. All six dim segments pulse synchronously (0–20%, base period 1.6 s). The six bright segments pulse individually (50–100%, base periods 0.95–1.4 s). Smooth ease-in-out interpolation is retained. Only segment pulse frequencies increase across the five variants.
 
 ### Inner Conflict — earlier experiments
 
