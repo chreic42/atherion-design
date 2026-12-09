@@ -27,7 +27,7 @@ A Linux/open-source-inspired culture of independent software, open interfaces, i
 
 A simple shared recognition symbol rather than a uniform corporate identity. Local groups retain their own looks, colors and symbols. The common mark should work in one color, be easy to draw and reproduce as graffiti, a stencil, engraving or patch.
 
-Logo and slogan remain open. Candidate slogans include WE ARE NOT PROPERTY and FREE TO CHOOSE.
+The approved recognition symbol is the Open U (original concept C). The shared slogan is **WE ARE UNBOUND.** See [Unbound identity](../../branding/unbound/identity.md) for the visual standard.
 
 ## Campaign role
 
