@@ -57,7 +57,7 @@ Primarily displays and terminals; also suitable for HUD communication and hologr
 | ![Thinking A](./orbital-core-thinking-a.svg) | ![Thinking B](./orbital-core-thinking-b.svg) |
 | [Animated SVG](./orbital-core-thinking-a.svg) | [Animated SVG](./orbital-core-thinking-b.svg) |
 
-Both variants use identical cyan segment colors and continuous clockwise rotation (outer ring 11 s, inner ring 7 s). Alternating segments pulse within 50–100% and 0–20% opacity respectively. A uses a common 2.4 s pulse period; B uses individual periods for all twelve segments. No rotation pauses or reversals.
+Both variants use identical cyan segment colors and continuous counter-rotation (outer ring clockwise 11 s, inner ring counterclockwise 7 s). Alternating segments pulse within 50–100% and 0–20% opacity respectively. A uses a common 2.4 s pulse period; B uses individual periods for all twelve segments. Opacity uses smooth ease-in-out interpolation for a breathing-like pulse. No rotation pauses or reversals.
 
 ### Inner Conflict — earlier experiments
 
