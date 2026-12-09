@@ -20,4 +20,19 @@ Reuse the body overview across modes. The engineer adds access to inventory chip
 
 Inventory remains a separate loot and resource screen. Remove skill-point indicators and skill-tree navigation; show newly unlocked abilities on level-up. Exact key bindings remain open.
 
-The original Systems visual direction was approved in chat; its six-component preview is superseded by the four-component layout. Remove Mana/Energy and excluded attributes from the HUD and Systems view. The reference image still needs to be added to this repository; the engineer and fabricator editing layouts are not yet approved.
+The original Systems visual direction was approved in chat; its six-component preview is superseded by the four-component layout. Remove Mana/Energy and excluded attributes from the HUD and Systems view. The Systems reference image is included above. The engineer configuration layout is approved below; the fabricator layout remains open.
+
+## Engineer — System Configuration
+
+![System Configuration concept](./system-configuration-ui.png)
+
+Reuse the petrol visual language and robot overview. Display character attributes and green/red attribute deltas on the left, the robot in the center, all four hardware cards in a vertical column next to the robot, and available items on the right.
+
+- Main tabs: Configuration and Chip Fusion.
+- Right panel tabs: Chips and Firmware. Chips use an inventory grid; registered firmware uses a library list.
+- Selecting a chip or firmware slot automatically switches the right panel to the corresponding mode. Highlight compatible items and relevant slots; dim incompatible items.
+- Install, replace and remove chips by drag and drop. Select and activate compatible firmware from the library.
+- Configuration changes are free and take effect immediately without an Apply button. Show attribute deltas during preview and briefly after changes.
+- Multiple build presets are deferred to [#120](https://github.com/chreic42/aetherion/issues/120).
+
+The preview illustrates layout only; example values, item icons and slot counts are not balancing requirements. Chip Fusion details remain open.
