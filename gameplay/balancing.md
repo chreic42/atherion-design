@@ -114,3 +114,32 @@ Quest XP is unaffected by level differences. Each eligible co-op participant rec
 Level-ups increase the hardware level cap, unlock abilities at defined milestones, and provide audiovisual feedback. No automatic attribute increases.
 
 Validate XP budgets against actual encounter counts and quest rewards, particularly the Transfer Facility's target progression to level 3. Exact quest XP and endgame difficulty scaling remain open.
+
+
+## Enemy balance
+
+Targets for an average equipped solo player at the same level. Enemy health and damage multipliers reference fully upgraded player base attributes without chips.
+
+| Category | Time to kill | Health | Damage |
+| --- | --- | ---: | ---: |
+| Weak | 1–2 s | 30% | 25% |
+| Standard | 3–5 s | 100% | 50% |
+| Strong | 6–10 s | 200% | 75% |
+| Elite | 15–25 s | 400% | 100% |
+| Miniboss | 30–60 s | 1000% | 125% |
+| Act boss | 90–180 s | 2500% | 150% |
+
+Enemies use the same attribute and damage calculation principles as players. Attack timing, armor, range, area damage and mechanics determine actual difficulty. Time-to-kill targets take precedence over provisional stat multipliers.
+
+### Encounter composition
+
+| Encounter | Typical composition |
+| --- | --- |
+| Small | 3–5 weak enemies |
+| Normal | 4–6 standard enemies |
+| Mixed | 3–5 standard and 1–2 strong enemies |
+| Hard | 4–6 standard and 1 elite enemy |
+| Miniboss | Miniboss with optional adds |
+| Boss | Individually designed encounter |
+
+Telegraph dangerous attacks and allow avoidance. Weak enemies may become one-hit kills with improved equipment. Elites and bosses require distinct mechanics, not merely more health. Bosses reward movement and deliberate ability use. Do not automatically scale enemies to player equipment. Validate actual combat pacing through playtests; co-op scaling remains open.
