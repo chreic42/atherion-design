@@ -35,7 +35,7 @@ Hardware level is capped by character level. Each component unlocks chip sockets
 | Epic | Purple | 180% |
 | Legendary | Orange | 220% |
 
-Values may vary within a rarity. Exact ranges and stacking rules remain open.
+Values may vary within a rarity. Initial ranges and stacking rules are defined in Chip balance below.
 
 ## Base attribute targets
 
@@ -67,7 +67,7 @@ Overhead Strike stuns; Stomp provides area control. Validate animation timing an
 
 ## Open balancing work
 
-XP curve and quest rewards, enemy strength and time to kill, chip values and stacking, hardware upgrade costs, fusion and material economy, firmware effects, loot probabilities, co-op scaling for 1–4 players, and endgame progression.
+Open design details: exact quest rewards, loot probabilities and yields, repair costs, firmware numerical effects, co-op participation and respawn rules, and expedition scaling and rewards. All defined numerical baselines require playtest validation.
 
 
 ## XP progression
@@ -109,7 +109,7 @@ No automatic enemy level scaling during the campaign.
 | 7–9 | 25% |
 | 10+ | 10% |
 
-Quest XP is unaffected by level differences. Each eligible co-op participant receives full applicable enemy XP without splitting or last-hit requirements. Exact participation criteria remain open. Group difficulty is balanced separately.
+Quest XP is unaffected by level differences. Each eligible co-op participant receives full applicable enemy XP without splitting or last-hit requirements. Exact participation criteria remain open. Group difficulty is defined in Co-op balance below.
 
 Level-ups increase the hardware level cap, unlock abilities at defined milestones, and provide audiovisual feedback. No automatic attribute increases.
 
@@ -142,7 +142,7 @@ Enemies use the same attribute and damage calculation principles as players. Att
 | Miniboss | Miniboss with optional adds |
 | Boss | Individually designed encounter |
 
-Telegraph dangerous attacks and allow avoidance. Weak enemies may become one-hit kills with improved equipment. Elites and bosses require distinct mechanics, not merely more health. Bosses reward movement and deliberate ability use. Do not automatically scale enemies to player equipment. Validate actual combat pacing through playtests; co-op scaling remains open.
+Telegraph dangerous attacks and allow avoidance. Weak enemies may become one-hit kills with improved equipment. Elites and bosses require distinct mechanics, not merely more health. Bosses reward movement and deliberate ability use. Do not automatically scale enemies to player equipment. Validate actual combat pacing through playtests; co-op scaling is defined below.
 
 
 ## Chip balance
