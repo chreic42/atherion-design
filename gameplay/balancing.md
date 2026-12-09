@@ -174,3 +174,23 @@ All rarities can drop in every act. Exact probabilities remain open. Support def
 For each component, upgrading to level L costs 50 × L credits, L Mechanical Parts and L Electronic Parts. No material quality tiers or rare mandatory materials for normal upgrades. Costs are identical across components. Upgrading all four components from level 1 to 30 costs 92,800 credits and 1,856 of each material.
 
 Provide Upgrade +1 and Upgrade Max actions. Upgrade Max upgrades the selected component as far as character level and available resources permit. Costs are the sum of individual upgrades, without discounts or penalties. Preview costs before upgrading. Upgrades always succeed, preserve installed chips and firmware, immediately unlock milestone sockets and cannot be reversed. Balance campaign rewards to avoid mandatory grinding.
+
+
+## Loot economy
+
+Use credits, Mechanical Parts and Electronic Parts as the initial economy. Target net obtainable resources from a normal campaign route at approximately 130% of hardware upgrade requirements, including sales and salvage. Reserve the surplus for repairs and fusion.
+
+| Act | Target level | Credits budget | Budget per material type |
+| --- | ---: | ---: | ---: |
+| Mars | 10 | 14,040 | 281 |
+| Europa | 17 | 25,480 | 510 |
+| Earth | 25 | 44,720 | 894 |
+| Space Station | 30 | 36,400 | 728 |
+
+Budgets are provisional and rounded. Credits and materials come from enemies, containers and quests; materials also from salvage, credits also from sales. Damaged hardware and electronic assemblies drop from enemies and containers. Chips may additionally be recovered through salvage; firmware may also be quest rewards.
+
+Small drones favor Electronic Parts, large drones Electronic Assemblies, mining robots Mechanical Parts, combat droids Damaged Hardware. Elites have increased chip drop chances; minibosses and act bosses favor high-quality chips and may drop firmware.
+
+Salvage damaged hardware primarily into Mechanical Parts and electronic assemblies primarily into Electronic Parts, both with a chance of recovering functional chips. Salvage chips and unregistered firmware into Electronic Parts. Sell and Salvage should both remain viable choices.
+
+Credits and materials enter their respective balances on pickup, without backpack slots. Chips, unregistered firmware and salvageable components occupy backpack slots; quest items are separate. Higher rarity drops receive more prominent audiovisual feedback. Exact drop rates, yields and prices remain open.
