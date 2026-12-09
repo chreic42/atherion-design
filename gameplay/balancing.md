@@ -68,3 +68,49 @@ Overhead Strike stuns; Stomp provides area control. Validate animation timing an
 ## Open balancing work
 
 XP curve and quest rewards, enemy strength and time to kill, chip values and stacking, hardware upgrade costs, fusion and material economy, firmware effects, loot probabilities, co-op scaling for 1–4 players, and endgame progression.
+
+
+## XP progression
+
+XP required from level L to L+1: 100 × (L + 1). Cumulative XP to reach L: 50 × (L - 1) × (L + 2). Level 30 requires 46,400 cumulative XP.
+
+Target XP distribution for a typical playthrough: normal enemies 40%, elites and bosses 20%, main quests 30%, side quests and exploration 10%. No mandatory grinding; optional content may provide a level advantage.
+
+| Enemy category | Base XP | XP per enemy level |
+| --- | ---: | ---: |
+| Weak | 5 | 1 |
+| Standard | 10 | 2 |
+| Strong | 20 | 4 |
+| Elite | 50 | 10 |
+| Miniboss | 100 | 20 |
+| Act boss | 200 | 40 |
+
+Enemy XP equals base XP plus XP per enemy level multiplied by enemy level.
+
+### Campaign enemy levels
+
+No automatic enemy level scaling during the campaign.
+
+| Region | Enemy levels |
+| --- | --- |
+| Transfer Facility | 1–3 |
+| Albedo Desert | 3–6 |
+| Albedo Mines | 5–9 |
+| Mars Transfer Station | 8–10 |
+| Europa | 10–17 |
+| Earth | 17–25 |
+| Space Station | 25–30 |
+
+| Enemy levels below player | XP multiplier |
+| --- | ---: |
+| 0–2 (or enemy above player) | 100% |
+| 3–4 | 75% |
+| 5–6 | 50% |
+| 7–9 | 25% |
+| 10+ | 10% |
+
+Quest XP is unaffected by level differences. Each eligible co-op participant receives full applicable enemy XP without splitting or last-hit requirements. Exact participation criteria remain open. Group difficulty is balanced separately.
+
+Level-ups increase the hardware level cap, unlock abilities at defined milestones, and provide audiovisual feedback. No automatic attribute increases.
+
+Validate XP budgets against actual encounter counts and quest rewards, particularly the Transfer Facility's target progression to level 3. Exact quest XP and endgame difficulty scaling remain open.
