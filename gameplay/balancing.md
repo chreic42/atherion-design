@@ -198,3 +198,7 @@ Credits and materials enter their respective balances on pickup, without backpac
 ## Chip fusion
 
 See [Loot and crafting](loot-and-crafting.md) for deterministic three-to-one rarity upgrades, two-to-one hybrid fusion at 75% per attribute, and credit costs. Validate resource consumption and build strength through playtests.
+
+## Firmware
+
+See [Firmware](firmware.md) for the initial twelve functional modules. Numerical effects and internal cooldowns remain open.
