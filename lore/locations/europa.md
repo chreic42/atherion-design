@@ -1,5 +1,7 @@
 # Europa
 
-Jupiter's moon. Regional Unbound groups primarily include researchers, scientists, physicians and bioethicists. Their appearance reflects functional research and medical work.
+Jupiter's moon and the location of Voss's consciousness modification research. Initially motivated by therapeutic applications and cognitive enhancement, the research enables manipulation of beliefs, loyalty and autonomous decision-making. The campaign explores the ethical consequences and the origins of the authorization lockdown here.
 
-Specific stations, history and campaign encounters remain open.
+Regional Unbound groups primarily include researchers, scientists, physicians and bioethicists. Their appearance reflects functional research and medical work.
+
+Specific stations, history, deployment scope and campaign encounters remain open.
