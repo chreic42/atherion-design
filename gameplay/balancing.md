@@ -194,3 +194,7 @@ Small drones favor Electronic Parts, large drones Electronic Assemblies, mining 
 Salvage damaged hardware primarily into Mechanical Parts and electronic assemblies primarily into Electronic Parts, both with a chance of recovering functional chips. Salvage chips and unregistered firmware into Electronic Parts. Sell and Salvage should both remain viable choices.
 
 Credits and materials enter their respective balances on pickup, without backpack slots. Chips, unregistered firmware and salvageable components occupy backpack slots; quest items are separate. Higher rarity drops receive more prominent audiovisual feedback. Exact drop rates, yields and prices remain open.
+
+## Chip fusion
+
+See [Loot and crafting](loot-and-crafting.md) for deterministic three-to-one rarity upgrades, two-to-one hybrid fusion at 75% per attribute, and credit costs. Validate resource consumption and build strength through playtests.
