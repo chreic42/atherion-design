@@ -1,6 +1,6 @@
 # Player
 
-The player possesses an intact human consciousness stored before the manipulation experiments, in an OmniX mechanical body. Their consciousness identity was registered before the security lockdown. New identities cannot be registered after the lockdown, making the player one of the last available authorization candidates.
+The player possesses one of the few intact human consciousnesses Voss managed to extract from storage protected by Aetherion, in an OmniX mechanical body. The consciousness was stored before the manipulation experiments. Their consciousness identity was registered before the security lockdown. New identities cannot be registered after the lockdown, making the player one of the last available authorization candidates.
 
 The player begins without allegiance to Unbound and initially seeks orientation, survival and an understanding of their situation. Voss guides the player as the Operator, concealing his identity and intentions to gain trust without compromising the player's consciousness integrity.
 
