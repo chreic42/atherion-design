@@ -13,8 +13,8 @@ A central robot model is surrounded by four hardware cards (Head, Torso, Legs, W
 | Mode | Purpose |
 | --- | --- |
 | Systems | Read-only overview anywhere in the world. |
-| Fabricator | Hardware upgrades, costs and resulting base attribute preview. |
-| System Configuration | Engineer: install, remove and replace compatible chips; register and switch firmware; chip fusion. |
+| Fabricator | Hannes: selling, salvage and repairs. |
+| System Configuration | Engineer: install, remove and replace compatible chips; register and switch firmware; hardware upgrades; chip fusion. |
 
 Reuse the body overview across modes. The engineer adds access to inventory chips and the digital firmware library, highlights compatibility and previews attribute deltas. Exact editor layout remains open.
 
@@ -28,11 +28,19 @@ The original Systems visual direction was approved in chat; its six-component pr
 
 Reuse the petrol visual language and robot overview. Display character attributes and green/red attribute deltas on the left, the robot in the center, all four hardware cards in a vertical column next to the robot, and available items on the right.
 
-- Main tabs: Configuration and Chip Fusion.
+- Main tabs: Configuration, Hardware Upgrades and Chip Fusion.
 - Right panel tabs: Chips and Firmware. Chips use an inventory grid; registered firmware uses a library list.
 - Selecting a chip or firmware slot automatically switches the right panel to the corresponding mode. Highlight compatible items and relevant slots; dim incompatible items.
 - Install, replace and remove chips by drag and drop. Select and activate compatible firmware from the library.
 - Configuration changes are free and take effect immediately without an Apply button. Show attribute deltas during preview and briefly after changes.
 - Multiple build presets are deferred to [#120](https://github.com/chreic42/aetherion/issues/120).
 
-The preview illustrates layout only; example values, item icons and slot counts are not balancing requirements. Chip Fusion details remain open.
+The preview predates the addition of the Hardware Upgrades tab; the three-tab specification takes precedence. The preview illustrates layout only; example values, item icons and slot counts are not balancing requirements. Chip Fusion details remain open.
+
+## Engineer — Hardware Upgrades
+
+Reuse the Configuration layout with character attributes on the left, the robot and four hardware cards in the center, and upgrade details on the right. Selecting a component shows its current and next hardware level, base attribute changes, newly unlocked chip sockets (if applicable), credit and material costs, and an Upgrade action. Hardware upgrades are capped by character level and preserve installed chips and firmware. Exact costs, progression curves and detailed upgrade UI remain open.
+
+## Hannes — Fabricator
+
+Hannes handles Sell, Salvage and Repair All. Hardware upgrades are exclusively handled by the engineer. Buying items remains an optional future extension.
