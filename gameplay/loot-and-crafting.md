@@ -24,6 +24,6 @@ Input chips are consumed, fusion costs credits, and the exact result is previewe
 No additional material costs. Validate costs and socket efficiency through playtests.
 
 
-Firmware may be recovered from special enemies, bosses or their components and registered in the engineer's digital library. Exact acquisition rules and duplicate handling remain open.
+Firmware may be recovered from special enemies, bosses or their components and registered in the engineer's digital library. See [Firmware](firmware.md) for acquisition sources and duplicate handling. Exact drop rates remain open.
 
 Inventory retains a backpack for uninstalled chips, unregistered firmware and salvageable parts. Stackable materials and quest items should be separately organized. No classical equipment paperdoll in inventory.
