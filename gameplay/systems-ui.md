@@ -56,3 +56,5 @@ Hannes uses a single tabless interface with Sell, Sell All, Salvage, Salvage All
 The preview is illustrative; fusion values, rarity and costs are not fixed. The right panel shows chips only; omit the Firmware tab shown in the concept.
 
 The third engineer tab uses a dedicated layout without the robot model. Left: Upgrade Fusion / Hybrid Fusion mode selection. Center: input sockets, output socket, deterministic result preview, credit cost and Fuse action. Right: available chip inventory with rarity filtering and compatibility highlighting. See [Loot and crafting](loot-and-crafting.md) for fusion rules. Exact visual layout remains open.
+
+Hardware Upgrades provides Upgrade +1 and Upgrade Max for the selected component, with cumulative cost and resulting level preview. See [Balancing](balancing.md).
