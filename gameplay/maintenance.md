@@ -1,0 +1,30 @@
+# Maintenance
+
+## Hardware condition
+
+Use one shared hardware condition value from 0 to 100%. No permanent damage or random hardware failures.
+
+Final death reduces condition by 10 percentage points (see [Death and respawn](death-and-respawn.md)). Successful revival adds no death-related wear. Damage taken reduces condition by one percentage point per cumulative amount of damage equal to maximum Health. Movement, abilities and dodging cause no wear.
+
+| Condition | Status | Hardware base attribute multiplier |
+| --- | --- | --- |
+| 75–100% | Operational | 100% |
+| 50–<75% | Worn | 100% |
+| 25–<50% | Damaged | 90% |
+| 0–<25% | Critical | 75% |
+
+Only hardware base Health, Armor and Damage are affected. Chips and firmware remain fully functional. The character remains playable at zero condition.
+
+## Repair
+
+Hannes and other fabricators offer Repair All, restoring condition to 100% for credits only. Initial cost: missing condition percentage points × average hardware level × 2 credits. Upgrades, body transfers and respawns do not repair hardware.
+
+## Presentation
+
+Show exact condition in Systems and Fabricator. No permanent HUD condition bar. Show a small warning icon below 75%: yellow for Worn, orange for Damaged, red for Critical.
+
+All numerical values are initial playtest targets. Validate repair costs against the campaign economy. Rounding and current-health adjustment when maximum Health changes remain open.
+
+## Healing kits
+
+Healing kit rules remain open.
