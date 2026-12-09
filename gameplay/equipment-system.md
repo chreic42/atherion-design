@@ -23,7 +23,7 @@ Hannes (Fabricator) handles mechanical repairs, selling, salvage and hardware up
 | Hardware | Base attributes | Compatible chip attributes |
 | --- | --- | --- |
 | Head | Armor | Armor, Critical Chance |
-| Torso | Armor, Health | Armor, Health, Health Regeneration, Aura cooldown |
+| Torso | Armor, Health | Armor, Health, Health Regeneration |
 | Legs | Armor | Armor, Movement Speed, Dodge Distance, Dodge cooldown, Stomp cooldown |
 | Weapon | Damage | Damage, Critical Chance, Overhead Strike cooldown, Plasma Overload cooldown |
 
