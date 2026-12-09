@@ -1,34 +1,36 @@
 # Character Name
 
-## Identity
-Name, age, origin and form of existence.
+<!-- Insert character artwork here: ![Character Name](./character-name.png) -->
 
-## Affiliation
-Faction, local group or neutral status.
+## Profile
 
-## Occupation
-Profession and social role.
+| Field | Details |
+| --- | --- |
+| Name | |
+| Alias | |
+| Age | |
+| Origin | |
+| Embodiment | |
+| Affiliation | |
+| Occupation | |
+| Current location | |
 
-## Background
-Personal history.
+## Biography
 
-## Personality
-Traits, strengths, weaknesses and contradictions.
+| Life stage / period | Event |
+| --- | --- |
+| Early life | |
+| Later life | |
+| Campaign present | |
 
-## Motivation
-Personal goals and convictions.
+## Background Story
 
-## Relationships
-Connections to other characters and actors.
-
-## Campaign Role
-Encounters, narrative function and development.
+Continuous prose describing the character's history, personality, motivations, relationships and narrative role. Distinguish public reputation from private truth where relevant.
 
 ## Appearance
-Body, clothing and distinguishing features.
 
-## Visual References
-Links to approved visual references.
+Visual identity, clothing and distinguishing features. Link additional visual references if needed.
 
 ## Open Questions
-Unresolved decisions; do not treat proposals as canon.
+
+Unresolved details; do not treat proposals as canon.
