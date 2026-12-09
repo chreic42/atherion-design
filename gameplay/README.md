@@ -9,5 +9,6 @@
 - [Combat HUD](combat-hud.md)
 - [Balancing](balancing.md)
 - [Firmware](firmware.md)
+- [Endgame](endgame.md)
 
 Core loop: explore, fight, collect components, salvage, upgrade hardware, configure chips and firmware, and tackle new challenges. The player develops a persistent mechanical body rather than repeatedly replacing equipment.
