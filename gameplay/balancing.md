@@ -202,3 +202,21 @@ See [Loot and crafting](loot-and-crafting.md) for deterministic three-to-one rar
 ## Firmware
 
 See [Firmware](firmware.md) for the initial twelve functional modules. Numerical effects and internal cooldowns remain open.
+
+
+## Co-op balance
+
+| Players | Regular enemy health | Regular enemy count | Boss health | Enemy damage |
+| --- | ---: | ---: | ---: | ---: |
+| 1 | 100% | 100% | 100% | 100% |
+| 2 | 160% | 115% | 180% | 100% |
+| 3 | 220% | 130% | 260% | 100% |
+| 4 | 280% | 145% | 340% | 100% |
+
+Scaling uses the player count in the instance at encounter start and remains fixed until the encounter ends. Dead players still count; joins and disconnects affect subsequent encounters. Increased enemy counts apply only to regular groups. Boss mechanics must support solo play. Region levels remain fixed; no player level downscaling.
+
+Loot is personal and visible only to its recipient. Credits, materials, chips and firmware are individually awarded or rolled. Eligible players receive full applicable XP without splitting. Quest progression is shared and rewards individual. Preserve existing quest reward eligibility rules.
+
+In co-op, reaching zero health enters a Downed state for up to 30 seconds. Another player can revive the downed player in 3 seconds, restoring 30% health. All players defeated means encounter failure. Exact post-timeout respawn and encounter reset behavior remain open.
+
+All scaling factors are provisional playtest targets. Validate combined health and enemy-count scaling, revive mechanics and reward economy.
