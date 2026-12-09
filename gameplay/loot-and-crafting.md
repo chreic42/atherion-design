@@ -11,7 +11,17 @@ The engineer offers two deterministic fusion modes:
 - Upgrade Fusion: combine multiple chips of the same attribute type into a stronger chip.
 - Hybrid Fusion: combine two different compatible attributes into one chip with at most two attributes. Individual bonuses are reduced compared with the input chips to balance socket efficiency.
 
-Input chips are consumed, fusion costs credits, and the exact result is previewed before confirmation. No random failures or random output values. Preserve hardware compatibility; hybrid attributes must share a compatible hardware component. Specialized chips remain useful alongside hybrid chips. Exact input counts for Upgrade Fusion, formulas, rarity rules and credit costs remain open for balancing.
+Input chips are consumed, fusion costs credits, and the exact result is previewed before confirmation. No random failures or random output values. Preserve hardware compatibility; hybrid attributes must share a compatible hardware component. Specialized chips remain useful alongside hybrid chips. Upgrade Fusion consumes three chips of identical rarity and attribute (or identical hybrid attribute pair) to produce one chip of the next rarity. Preserve average relative roll quality for each attribute. Legendary chips cannot be upgraded further. Hybrid Fusion consumes two single-attribute chips of identical rarity with distinct attributes and shared hardware compatibility. The result retains rarity and 75% of each input attribute value. Hybrid chips cannot be hybridized again or separated.
+
+| Input rarity | Upgrade Fusion credits | Hybrid Fusion credits |
+| --- | ---: | ---: |
+| Common | 100 | 100 |
+| Uncommon | 250 | 250 |
+| Rare | 500 | 500 |
+| Epic | 1000 | 1000 |
+| Legendary | — | 2000 |
+
+No additional material costs. Validate costs and socket efficiency through playtests.
 
 
 Firmware may be recovered from special enemies, bosses or their components and registered in the engineer's digital library. Exact acquisition rules and duplicate handling remain open.
