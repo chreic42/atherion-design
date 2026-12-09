@@ -11,7 +11,7 @@ Initial playtest baseline, not final balance. All numerical values are subject t
 | Earth | 17–25 |
 | Space Station | 25–30 |
 
-Campaign completion targets level 30; the final level cap is undecided.
+Campaign completion targets level 30; the initial character and hardware level cap is 30. See [Endgame](endgame.md).
 
 | Level | Ability |
 | --- | --- |
@@ -220,3 +220,7 @@ Loot is personal and visible only to its recipient. Credits, materials, chips an
 In co-op, reaching zero health enters a Downed state for up to 30 seconds. Another player can revive the downed player in 3 seconds, restoring 30% health. All players defeated means encounter failure. Exact post-timeout respawn and encounter reset behavior remain open.
 
 All scaling factors are provisional playtest targets. Validate combined health and enemy-count scaling, revive mechanics and reward economy.
+
+## Endgame
+
+See [Endgame](endgame.md) for expedition tiers and horizontal progression. Exact tier scaling and rewards remain open.
