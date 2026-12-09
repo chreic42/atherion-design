@@ -4,7 +4,7 @@
 
 The player retains permanent equipment components instead of replacing them with random weapons or armor drops. The four permanent components are Head, Torso, Legs and Weapon. Mobility/Boots are merged into Legs; Amulet/Resonance is removed.
 
-Each component has its own hardware level, capped by character level. Upgrades improve base attributes and unlock additional chip sockets at selected milestones. Installed chips and firmware survive upgrades. Deterministic base progression is the preferred direction; curves and socket counts remain open.
+Each component has its own hardware level, capped by character level. Upgrades improve base attributes and unlock additional chip sockets at selected milestones. Installed chips and firmware survive upgrades. Deterministic base progression is the preferred direction; initial attribute targets and socket milestones are defined in [Balancing](balancing.md). Detailed per-component curves remain open.
 
 ## Chips
 
