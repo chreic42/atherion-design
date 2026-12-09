@@ -54,7 +54,7 @@ Primarily displays and terminals; also suitable for HUD communication and hologr
 
 | A — Uniform pulse frequency | B — Individual pulse frequencies |
 |---|---|
-| ![Thinking A](./orbital-core-thinking-a.svg) | ![Thinking B](./orbital-core-thinking-b.svg) |
+| ![Thinking A](./orbital-core-thinking-a.svg?v=3) | ![Thinking B](./orbital-core-thinking-b.svg?v=3) |
 | [Animated SVG](./orbital-core-thinking-a.svg) | [Animated SVG](./orbital-core-thinking-b.svg) |
 
 Both variants use identical cyan segment colors and continuous counter-rotation (outer ring clockwise 11 s, inner ring counterclockwise 7 s). Alternating segments pulse within 50–100% and 0–20% opacity respectively. A uses a common 1.2 s pulse period; B uses individual periods from 0.95 to 2.05 s for all twelve segments. Opacity uses smooth ease-in-out interpolation for a breathing-like pulse. No rotation pauses or reversals.
