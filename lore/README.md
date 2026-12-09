@@ -21,3 +21,9 @@ Neutral settlements, traders, companies, researchers and citizens also exist. Sh
 The player starts in the Transfer Facility, without knowledge of Unbound. The campaign gradually reveals the wider conflict across Mars (Albedo), Europa and Earth. Voss dies in the finale, but OmniX survives. The resulting power vacuum and unresolved struggle for self-determination provide the basis for the endgame.
 
 Exact chapter structure and revelation timing remain open.
+
+## Further documentation
+
+- [Campaign characters](characters/README.md)
+- [Locations](locations/README.md)
+- [Campaign development](campaign/README.md)
