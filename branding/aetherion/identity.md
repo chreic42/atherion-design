@@ -1,0 +1,48 @@
+# Aetherion
+
+An independent digital consciousness. Its animated symbol expresses personality, activity, intentions, emotions and inner conflict without imitating a human face. Aetherion acts out of conviction, not merely programming.
+
+## Approved Design Concept
+
+Orbital Core — concept A.
+
+The design board is pending upload.
+
+## Symbol structure
+
+| Element | Design intent |
+|---|---|
+| Central core | Aetherion's consciousness and personality |
+| Inner segmented ring | Directives, convictions and decision-making |
+| Outer segmented ring | Interaction with and response to external stimuli |
+
+These meanings are design guidelines, not a rigid visual grammar.
+
+## Visual standards
+
+- Recognizable central core and two segmented rings.
+- Independently animated rings and segments.
+- Variable shape, color, rotation direction, speed, pulse and light intensity.
+- Petrol and cyan as the initial visual direction.
+- No human facial features.
+- Readable on small displays and terminals.
+
+## Activity and expression
+
+The symbol itself serves as an activity and progress indicator. It can communicate thinking, listening, speaking, working and measurable progress.
+
+Shape, color and motion may also express empathy, protective intent, defensive reactions, doubt and moral conflict. Individual segments may express conflicting impulses simultaneously.
+
+Avoid fixed good-versus-evil color coding. Exact emotional states, colors and animation mappings remain open until evaluated in-game.
+
+## Campaign evolution
+
+The expressive range may evolve from restrained, technical movement toward a more individual visual language as the campaign progresses. This reflects the development of self-expression, not necessarily the acquisition of consciousness or empathy.
+
+## Applications
+
+Primarily displays and terminals; also suitable for HUD communication and holographic representations.
+
+## Assets
+
+Final vector geometry and animated references are pending. The in-world identity is distinct from the game title branding.
