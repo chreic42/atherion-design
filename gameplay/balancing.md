@@ -143,3 +143,20 @@ Enemies use the same attribute and damage calculation principles as players. Att
 | Boss | Individually designed encounter |
 
 Telegraph dangerous attacks and allow avoidance. Weak enemies may become one-hit kills with improved equipment. Elites and bosses require distinct mechanics, not merely more health. Bosses reward movement and deliberate ability use. Do not automatically scale enemies to player equipment. Validate actual combat pacing through playtests; co-op scaling remains open.
+
+
+## Chip balance
+
+Common reference values: Health +20, Armor +5, Damage +4, Critical Chance +2 percentage points, Movement Speed +0.2 m/s, Health Regeneration +1 HP/s, Dodge Distance +5%, individual Ability Cooldown Reduction 5%. Apply rarity multipliers defined above and an initial random variation of ±15%.
+
+Chips have no item level or level requirement. Multiple chips with the same attribute are allowed; bonuses stack additively. Apply the following caps to final bonuses: Critical Chance 100% total, Movement Speed +50%, Dodge Distance +100%, cooldown reduction 50% per ability. Health, Armor, Damage and Health Regeneration have no explicit caps. Hardware compatibility remains mandatory.
+
+| Rarity | Mars | Europa | Earth | Space Station |
+| --- | --- | --- | --- | --- |
+| Common | Frequent | Frequent | Regular | Regular |
+| Uncommon | Regular | Frequent | Frequent | Frequent |
+| Rare | Rare | Regular | Frequent | Frequent |
+| Epic | Very rare | Rare | Regular | Regular |
+| Legendary | Extremely rare | Very rare | Rare | Rare |
+
+All rarities can drop in every act. Exact probabilities remain open. Support defensive, damage and mobility builds through chip selection and complementary firmware. Validate early high-rarity drops, stacking and stat caps in playtests.
