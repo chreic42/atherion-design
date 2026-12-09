@@ -12,3 +12,7 @@
 - [Endgame](endgame.md)
 
 Core loop: explore, fight, collect components, salvage, upgrade hardware, configure chips and firmware, and tackle new challenges. The player develops a persistent mechanical body rather than repeatedly replacing equipment.
+
+## Specification authority
+
+Balancing defines numerical rules; Equipment system defines hardware and compatibility; Loot and crafting defines fusion and salvage; Firmware defines module behavior; individual UI documents define layout and interaction; Endgame defines post-campaign progression. Lore documents define narrative and campaign. Prefer references over duplicate rules. Written specifications take precedence over illustrative previews.
