@@ -39,6 +39,10 @@ The preview predates the addition of the Hardware Upgrades tab; the three-tab sp
 
 ## Engineer — Hardware Upgrades
 
+![Hardware Upgrades concept](./hardware-upgrades-ui.png)
+
+The preview illustrates layout only. Energy, Cooling and Critical Damage shown in the image are not supported character attributes; use the six defined attributes from [Progression](progression.md). Example costs, materials and upgrade values are not balancing requirements.
+
 Reuse the Configuration layout with character attributes on the left, the robot and four hardware cards in the center, and upgrade details on the right. Selecting a component shows its current and next hardware level, base attribute changes, newly unlocked chip sockets (if applicable), credit and material costs, and an Upgrade action. Hardware upgrades are capped by character level and preserve installed chips and firmware. Exact costs, progression curves and detailed upgrade UI remain open.
 
 ## Hannes — Fabricator
