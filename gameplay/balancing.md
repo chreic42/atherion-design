@@ -160,3 +160,17 @@ Chips have no item level or level requirement. Multiple chips with the same attr
 | Legendary | Extremely rare | Very rare | Rare | Rare |
 
 All rarities can drop in every act. Exact probabilities remain open. Support defensive, damage and mobility builds through chip selection and complementary firmware. Validate early high-rarity drops, stacking and stat caps in playtests.
+
+
+## Hardware upgrades
+
+| Component | Level 1 attributes | Increase per upgrade |
+| --- | --- | --- |
+| Head | 3 Armor | +0.5 Armor |
+| Torso | 100 Health, 4 Armor | +10 Health, +1 Armor |
+| Legs | 3 Armor | +0.5 Armor |
+| Weapon | 20 Damage | +2 Damage |
+
+For each component, upgrading to level L costs 50 × L credits, L Mechanical Parts and L Electronic Parts. No material quality tiers or rare mandatory materials for normal upgrades. Costs are identical across components. Upgrading all four components from level 1 to 30 costs 92,800 credits and 1,856 of each material.
+
+Provide Upgrade +1 and Upgrade Max actions. Upgrade Max upgrades the selected component as far as character level and available resources permit. Costs are the sum of individual upgrades, without discounts or penalties. Preview costs before upgrading. Upgrades always succeed, preserve installed chips and firmware, immediately unlock milestone sockets and cannot be reversed. Balance campaign rewards to avoid mandatory grinding.
