@@ -10,4 +10,6 @@ Aetherion stops the manipulation process and protects stored intact consciousnes
 
 Voss manages to extract a few stored, previously registered intact consciousnesses, including the player. He needs their independent authorization and cannot manipulate them technologically without invalidating their eligibility. As the Operator he conceals his identity, builds trust and selectively discloses information.
 
+Voss deceives the player into believing Aetherion must be deactivated. He needs the player to physically enter the main data center on Earth, satisfying an access prerequisite, human consciousness authorization and Aetherion's admission. His intended action is removal of the blacklist storage module to regain control. The precise effect of removal remains open. Aetherion recognizes the plan only from the player's attempted actions inside the facility. Voss fails to anticipate voluntary cooperation between a human and an AI against him.
+
 His private visual identity uses gold and ivory luxury, distinct from OmniX corporate branding. His death does not end OmniX. The exact recovery plan and extent of his self-modification remain open.
