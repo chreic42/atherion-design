@@ -1,7 +1,15 @@
 # Campaign
 
-See the [narrative overview](../README.md) for the approved high-level arc. This directory will hold chapter outlines, character encounters and narrative progression as they are agreed.
+| Act | Location | Narrative direction |
+| --- | --- | --- |
+| I | Mars | Awakening, Transfer Facility, Albedo and trust in the Operator. |
+| II | Europa | Research facilities and prerequisites for reaching Earth. |
+| III | Earth | Main data center; the player enters intending to deactivate Aetherion. Aetherion recognizes Voss's plan from the requested actions, reveals the truth and allies with the player. |
+| IV | Space station | Player and Aetherion cooperate to stop Voss. |
+| Endgame | Solar system | OmniX survives; self-determination remains contested. |
 
-Detailed chapter structure, quest narratives and revelation timing remain open.
+Each act requires prerequisites for reaching the next. Consciousness transfer into prepared replacement bodies is a proposed travel mechanism; Europa may provide the only reachable remote transfer route to Earth. Equipment and progression must be retained across acts; software-based equipment is a possible explanation, not a final decision.
+
+Detailed act outlines, quests, access requirements and transfer mechanics remain open.
 
 [Story overview (Deutsch)](story-de.md)
