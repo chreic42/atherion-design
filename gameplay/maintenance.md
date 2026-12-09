@@ -27,4 +27,10 @@ All numerical values are initial playtest targets. Validate repair costs against
 
 ## Healing kits
 
-Healing kit rules remain open.
+Start with two healing kits; maximum capacity is four. Each kit instantly restores 40% of maximum Health and has a 10-second cooldown. Default binding is Tab, configurable. Kits can be used in combat but not while Downed or at full Health.
+
+Kits drop occasionally from enemies and regularly from supply containers. Pick up only when capacity is available. Kits occupy no backpack slots. No purchases or automatic replenishment at Recovery Stations or on respawn.
+
+## Passive regeneration
+
+See [Balancing](balancing.md) for base regeneration and chip bonuses. Healing kits and regeneration restore Health only, not hardware condition. Respawn restores Health according to the respawn rules without repairing hardware. Repair All restores condition, not Health directly; current-health adjustment when maximum Health changes remains open.
