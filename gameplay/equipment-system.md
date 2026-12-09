@@ -8,7 +8,7 @@ Each component has its own hardware level, capped by character level. Upgrades i
 
 ## Chips
 
-Chips are reusable physical items with numerical attributes, quality and potentially randomized values. Stronger chips can replace existing ones; character level alone should not invalidate older chips. Compatibility restricts some chips to specific components. For example, movement speed, dodge cooldown and dodge distance are suitable Legs attributes; armor may be available across multiple components. Initial compatibility is defined below; stacking, rarity ranges and chip level rules remain open.
+Chips are reusable physical items with numerical attributes, quality and potentially randomized values. Stronger chips can replace existing ones; character level alone should not invalidate older chips. Compatibility restricts some chips to specific components. For example, movement speed, dodge cooldown and dodge distance are suitable Legs attributes; armor may be available across multiple components. Initial compatibility is defined below; chips have no item level or level requirement. Initial stacking and rarity ranges are defined in [Balancing](balancing.md).
 
 ## Firmware
 
@@ -27,4 +27,4 @@ Hannes (Fabricator) handles mechanical repairs, selling and salvage. A new hardw
 | Legs | Armor | Armor, Movement Speed, Dodge Distance, Dodge cooldown, Stomp cooldown |
 | Weapon | Damage | Damage, Critical Chance, Overhead Strike cooldown, Plasma Overload cooldown |
 
-Cooldown modifiers target individual abilities, not a global cooldown stat. Chips modify numerical values; firmware modifies behavior. Exact modifier ranges and stacking limits remain open.
+Cooldown modifiers target individual abilities, not a global cooldown stat. Chips modify numerical values; firmware modifies behavior. Initial modifier ranges and stacking limits are defined in [Balancing](balancing.md).
