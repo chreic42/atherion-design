@@ -6,6 +6,7 @@ Shared visual references and design specifications. Production 3D assets belong 
 
 | Category | Contents |
 | --- | --- |
+| [Gameplay](gameplay/README.md) | Progression, equipment, loot, crafting and Systems UI |
 | [Campaign](lore/campaign/README.md) | Acts, questlines and campaign progression |
 | [Characters](lore/characters/README.md) | Character profiles and biographies |
 | [Story Bible](lore/README.md) | Narrative and worldbuilding |
