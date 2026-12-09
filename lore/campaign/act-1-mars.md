@@ -62,3 +62,7 @@ Fixed seeds are a proposed way to keep campaign dungeon layouts reproducible for
 ## Open details
 
 Quest names, NPC identity, dialogue, enemy composition, rewards, exact layouts, dungeon seeds, boss designs, station history and transfer mechanics will be refined later. This outline defines the initial scope, not implementation requirements.
+
+## Village progression services (3D body configuration)
+
+In questline 1.C, Hannes introduces repair, salvage and permanent hardware upgrades. A new hardware/software engineer introduces chip installation, fusion and firmware configuration. A first-chip tutorial quest is a possible introduction. The engineer's name and exact quest details remain open. See [Equipment system](../../gameplay/equipment-system.md) and [Systems UI](../../gameplay/systems-ui.md). This replaces any classical equipment replacement or skill-tree progression assumptions.
