@@ -8,7 +8,7 @@ Use [the character template](template.md). Keep unresolved details explicitly op
 
 - [Hannes](hannes.md) — smith on Albedo
 - [Player](../actors/player.md)
-- [Elias Voss](../actors/elias-voss.md)
+- [Elias Voss](elias-voss.md)
 - [Aetherion](../actors/aetherion.md)
 
 Existing actor profiles remain canonical for now; extend them using the character template as needed.
