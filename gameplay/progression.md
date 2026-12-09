@@ -3,3 +3,9 @@
 Character XP and levels unlock abilities automatically and raise the maximum permitted hardware level. The classical skill tree, Resonance Matrix as a skill tree, and skill points are removed. Existing attacks and dodge remain; exact unlock levels and ability balance are open.
 
 Hardware upgrades provide reliable progression. Chips provide numerical specialization and randomized loot; firmware provides functional specialization. No endgame mechanics are defined yet. The transfer of hardware configuration, chips and firmware between replacement bodies must preserve progression; the narrative and technical mechanism remains open.
+
+## Combat attributes and resources
+
+The initial general attributes are Health, Armor, Damage, Critical Chance, Movement Speed and Health Regeneration. Dodge Distance and individual ability cooldowns are specific modifiers. Attack Speed, modifiable Critical Damage, separate Skill Damage, global Skill Cooldown and Mana/Energy are excluded. All offensive abilities scale from Damage using individual ability multipliers. Attacks are limited by their animations and abilities by their individual cooldowns; no global consumable ability resource is required.
+
+Critical hits use a fixed 150% damage multiplier. Passive Health Regeneration applies only outside combat. Armor provides percentage damage reduction with diminishing returns. Exact armor formula, combat exit timing, base values, scaling curves and ability multipliers remain open for balancing.
