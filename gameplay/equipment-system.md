@@ -12,7 +12,7 @@ Chips are reusable physical items with numerical attributes, quality and potenti
 
 ## Firmware
 
-Each hardware component supports at most one active firmware modification. Firmware changes functionality rather than merely adding numerical bonuses. Registered firmware is permanently available in a digital library and can be reinstalled. Boss-specific firmware and targeted farming are possible future directions; exclusive boss drops, guaranteed rewards and drop rates are undecided.
+Each hardware component supports at most one active firmware modification. Firmware changes functionality rather than merely adding numerical bonuses. Registered firmware is permanently available in a digital library and can be reinstalled. See [Firmware](firmware.md) for the initial roster and acquisition model. Exclusive boss drops, guaranteed rewards and drop rates remain undecided.
 
 ## Services
 
