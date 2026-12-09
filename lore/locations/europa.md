@@ -5,3 +5,5 @@ Jupiter's moon and the location of Voss's consciousness modification research. I
 Regional Unbound groups primarily include researchers, scientists, physicians and bioethicists. Their appearance reflects functional research and medical work.
 
 Specific stations, history, deployment scope and campaign encounters remain open.
+
+Europa is Act II. It may be the only reachable intermediate location offering remote consciousness transfer to Earth. Exact transfer infrastructure and prerequisites remain open.
