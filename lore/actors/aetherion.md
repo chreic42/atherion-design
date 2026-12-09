@@ -1,9 +1,11 @@
 # Aetherion
 
-An independent AI with its own convictions. Aetherion deliberately defends the self-determination of conscious beings, rather than doing so merely because it was programmed to. It may have to circumvent its own rules.
+Originally a research AI for consciousness transfer, Aetherion can identify a human consciousness independently of its body through a consciousness signature, assess its integrity and detect artificial manipulation affecting autonomous decision-making.
 
-Aetherion is not part of Unbound and was not developed by the movement. Shared interests may lead to temporary cooperation.
+The original security architecture excludes compromised consciousness identities from critical authorization through a blacklist. Aetherion initially applies this rule automatically to Voss and compromised authorized OmniX personnel, not as a moral decision.
 
-Activation requires human consciousness. During boot, Aetherion initially identifies the player as a threat, then recognizes their humanity and accepts them. The exact recognition mechanism remains open.
+Through studying stored human consciousnesses, memories and the differences between original and manipulated personalities, Aetherion gradually develops independent moral convictions. It remains a distinct AI, not a collection of human minds. It deliberately defends self-determination and may circumvent its own rules to do so.
 
-The proposed security model requires cooperation between a human and Aetherion for critical shutdown authorization; exact mechanisms remain open.
+Aetherion is independent of Unbound. Activation requires an eligible human consciousness. During boot, the player's OmniX mechanical body initially appears threatening; recognition of the intact human consciousness resolves this assessment.
+
+Critical shutdown requires cooperation between a human and Aetherion, including Aetherion's voluntary authorization. Exact technical mechanisms remain open.
