@@ -8,6 +8,15 @@ Premium, aspirational technology corporation. Keep identity consistent as player
 
 ![OmniX Corporate Design Board](./corporate-design-board.png)
 
+## Approved Logo Assets
+
+| OmniX Industries | OmniX | X Symbol |
+|---|---|---|
+| ![OmniX Industries](./omnix-industries.svg) | ![OmniX](./omnix-logo.svg) | ![OmniX X Symbol](./omnix-symbol.svg) |
+| [Full logo (SVG)](./omnix-industries.svg) | [Wordmark (SVG)](./omnix-logo.svg) | [Symbol (SVG)](./omnix-symbol.svg) |
+
+Use these vector assets for 3D models, textures and user interfaces.
+
 ## Brand standards
 
 - Logo: white OMNI wordmark with red X; standalone X variant.
@@ -27,4 +36,4 @@ Premium, aspirational technology corporation. Keep identity consistent as player
 
 Voss's private gold and ivory luxury is distinct from general corporate branding.
 
-The Earth headquarters shown on the board is the primary architectural reference. A standalone vector logo remains to be created.
+The Earth headquarters shown on the board is the primary architectural reference.
