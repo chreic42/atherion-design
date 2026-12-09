@@ -11,3 +11,5 @@ Aetherion supports voluntary technological progress, including mechanization and
 Aetherion is independent of Unbound. Activation requires an eligible human consciousness. During boot, the player's OmniX mechanical body initially appears threatening; recognition of the intact human consciousness resolves this assessment.
 
 Critical shutdown requires cooperation between a human and Aetherion, including Aetherion's voluntary authorization. Exact technical mechanisms and public awareness of Aetherion remain open.
+
+Aetherion initially does not associate the player with Voss. Only when the player attempts specific actions inside the main data center on Earth in Act III does Aetherion recognize the pattern of Voss's plan. It gradually reveals the truth, and the player and Aetherion voluntarily ally to stop Voss. Their cooperation exploits Voss's false assumption that a human and an AI would never unite against him, rather than necessarily a technical security flaw.
