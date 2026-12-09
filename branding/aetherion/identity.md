@@ -6,7 +6,7 @@ An independent digital consciousness. Its animated symbol expresses personality,
 
 Orbital Core — concept A.
 
-Design board: `orbital-core-design-board.png` (pending upload).
+![Aetherion Orbital Core Design Board](./orbital-core-design-board.png)
 
 ## Approved Symbol Structure
 
