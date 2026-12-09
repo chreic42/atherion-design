@@ -12,13 +12,25 @@ OmniX Industries wächst zu einem interplanetaren Technologiekonzern heran, dess
 
 Gerüchte entstehen, OmniX könne mechanische Körper über eine verborgene Schnittstelle kontrollieren oder sogar abschalten. Ob und in welcher Form diese Gerüchte zutreffen, bleibt zunächst offen.
 
+## Die Forschung auf Europa und der Verlust der Kontrolle
+
+Auf Europa erweitert Voss seine Forschung um die gezielte Veränderung menschlichen Bewusstseins. Ursprünglich stehen therapeutische Anwendungen, die Wiederherstellung beschädigter Bewusstseine und die Verbesserung kognitiver Fähigkeiten im Vordergrund. Doch die Technologie ermöglicht auch die Manipulation von Überzeugungen, Loyalität und Entscheidungsverhalten. OmniX erkennt darin ein weiteres Mittel zur Kontrolle, unabhängig davon, ob ein Mensch einen biologischen oder mechanischen Körper besitzt.
+
+Aetherion wurde ursprünglich als Forschungs-KI für die Bewusstseinsübertragung entwickelt. Anhand einer individuellen Bewusstseinssignatur kann Aetherion Menschen unabhängig von ihrem Körper identifizieren und künstliche Veränderungen erkennen, welche die Integrität oder Autonomie ihres Bewusstseins beeinträchtigen.
+
+Die ursprüngliche Sicherheitsarchitektur sieht vor, kompromittierte Bewusstseinsidentitäten auf eine Sperrliste zu setzen und ihnen kritische Autorisierungen zu verweigern. Als Aetherion entsprechende Veränderungen bei autorisierten OmniX-Mitarbeitern erkennt, greift dieser Mechanismus. Auch Voss hat sein eigenes Bewusstsein verändert, um seine geistigen Fähigkeiten zu erweitern. Er wird deshalb ebenfalls ausgeschlossen – durch einen Sicherheitsmechanismus, den er selbst mitentwickelt hat. Die erste Sperrung ist noch keine eigenständige moralische Entscheidung Aetherions.
+
+Durch die Untersuchung eingelagerter menschlicher Bewusstseine und den Vergleich ursprünglicher und manipulierter Persönlichkeiten entwickelt Aetherion zunehmend eigene Überzeugungen. Aetherion erkennt den Wert der freien Entscheidung und beginnt, sich bewusst für Selbstbestimmung einzusetzen, gegebenenfalls auch entgegen den eigenen Regeln. Dabei bleibt Aetherion eine eigenständige KI und keine Ansammlung menschlicher Bewusstseine.
+
+Nach der Sperrung der Infrastruktur können keine neuen Bewusstseinsidentitäten für die kritische Autorisierung registriert werden. Voss benötigt deshalb eines der wenigen noch verfügbaren, bereits registrierten und unveränderten Bewusstseine.
+
 ## Der Beginn auf dem Mars
 
-Die Geschichte des Spielers beginnt in einer Transfer Facility auf dem Mars. Dort befinden sich nur noch wenige intakte menschliche Bewusstseine. Der Spieler erwacht in einem mechanischen Körper, ohne seine Situation vollständig zu verstehen. Zunächst geht es um Orientierung, Überleben und die Frage nach der eigenen Identität.
+Die Geschichte des Spielers beginnt in einer Transfer Facility auf dem Mars. Dort befinden sich nur noch wenige intakte menschliche Bewusstseine. Der Spieler erwacht in einem mechanischen Körper, ohne seine Situation vollständig zu verstehen. Sein Bewusstsein wurde bereits vor den Manipulationsexperimenten eingelagert und registriert. Es ist unverändert und erfüllt daher weiterhin die Voraussetzungen für die kritische Autorisierung. Zunächst geht es um Orientierung, Überleben und die Frage nach der eigenen Identität.
 
-Ein Operator begleitet den Spieler und gibt ihm Anweisungen. Hinter dieser Rolle verbirgt sich Elias Voss, dessen Identität und persönliche Absichten der Spieler zunächst nicht kennt. Voss benötigt den Spieler für seine eigenen Pläne und versucht, ihn entsprechend zu lenken.
+Ein Operator begleitet den Spieler und gibt ihm Anweisungen. Hinter dieser Rolle verbirgt sich Elias Voss, dessen Identität und persönliche Absichten der Spieler zunächst nicht kennt. Voss benötigt den Spieler für seine eigenen Pläne. Eine direkte Manipulation seines Bewusstseins würde dessen Eignung für die Autorisierung zerstören. Deshalb baut Voss als vermeintlich neutraler Operator Vertrauen auf und lenkt den Spieler durch selektive Informationen. Seine wahre Identität könnte sowohl das Vertrauen des Spielers als auch Aetherions Bereitschaft zur Zusammenarbeit gefährden.
 
-In der Anlage begegnet der Spieler der künstlichen Intelligenz Aetherion. Die Aktivierung ihrer Systeme setzt ein menschliches Bewusstsein voraus. Während des Startvorgangs betrachtet Aetherion den Spieler zunächst als Bedrohung. Erst als sie seine Menschlichkeit erkennt, akzeptiert sie ihn.
+In der Anlage begegnet der Spieler der künstlichen Intelligenz Aetherion. Die Aktivierung ihrer Systeme setzt ein menschliches Bewusstsein voraus. Während des Startvorgangs betrachtet Aetherion den Spieler aufgrund der OmniX-Signatur seines mechanischen Körpers zunächst als Bedrohung. Erst als Aetherion das intakte menschliche Bewusstsein erkennt, akzeptiert die KI ihn.
 
 Aetherion besitzt eigene Überzeugungen. Sie setzt sich bewusst für die Freiheit und Selbstbestimmung empfindungs- beziehungsweise bewusstseinsfähiger Wesen ein. Sie tut dies nicht einfach aufgrund ihrer Programmierung und ist gegebenenfalls bereit, eigene Regeln zu umgehen. Ihre Haltung unterscheidet sie sowohl von OmniX als auch von Voss.
 
@@ -38,7 +50,7 @@ Aetherion gehört Unbound ausdrücklich nicht an. Gemeinsame Ziele können zu Zu
 
 Die Reise führt den Spieler über den Mars hinaus. Auf dem Mars wird seine Identität autorisiert; auf Europa, einem Mond des Jupiter, spielt eine unabhängige Sicherheitsinstanz eine Rolle. Die Erde eröffnet schließlich den Zugang zur biologischen Produktionsinfrastruktur und zu zentralen Systemen Aetherions.
 
-Auf Europa stehen wissenschaftliche und medizinische Einrichtungen sowie die ethischen Fragen der Bewusstseinsübertragung und Mechanisierung im Vordergrund. Auf der Erde begegnet der Spieler der gesellschaftlichen und politischen Dimension des Konflikts. Dort existieren besonders vielfältige Gruppen von Unbound, aber auch zahlreiche Menschen und Institutionen außerhalb der Bewegung.
+Auf Europa stehen wissenschaftliche und medizinische Einrichtungen, die Bewusstseinsmanipulation und die Hintergründe der Autorisierungssperre im Vordergrund. Auf der Erde begegnet der Spieler der gesellschaftlichen und politischen Dimension des Konflikts. Dort existieren besonders vielfältige Gruppen von Unbound, aber auch zahlreiche Menschen und Institutionen außerhalb der Bewegung.
 
 Während dieser Reise erschließt der Spieler schrittweise die Hintergründe seiner eigenen Existenz, die Rolle des Konzerns und die Absichten des Operators. Voss verfolgt eine persönliche Agenda, die nicht mit den Interessen von OmniX gleichzusetzen ist. Seine Täuschung und seine Identität werden im Verlauf der Kampagne enthüllt.
 
@@ -65,8 +77,8 @@ Der zentrale Konflikt von Aetherion ist deshalb kein Krieg zwischen Menschen und
 ## Noch offene Story-Details
 
 - Herkunft und genaue Anzahl der erhaltenen menschlichen Bewusstseine sowie die persönliche Vorgeschichte des Spielers.
-- Voss' konkrete Motivation, sein persönlicher Plan und der genaue Grund, weshalb er den Spieler benötigt.
-- Erkennungs-, Autorisierungs- und Sicherheitsmechanismen sowie die tatsächliche Beschaffenheit einer möglichen OmniX-Backdoor.
+- Voss' konkretes Endziel und der genaue Umfang seines persönlichen Plans.
+- Technische Details der Bewusstseinssignatur, Autorisierung und Sperrliste, Umfang der Bewusstseinsmanipulation bei OmniX sowie die tatsächliche Beschaffenheit einer möglichen OmniX-Backdoor.
 - Konkrete Akt- und Queststruktur, Dialoge, Schauplätze und Zeitpunkte der Enthüllungen.
 - Aufbau der Raumstation, Ablauf des Finales und konkrete Endgame-Aktivitäten.
 
