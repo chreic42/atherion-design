@@ -10,6 +10,7 @@
 - [Balancing](balancing.md)
 - [Firmware](firmware.md)
 - [Endgame](endgame.md)
+- [Death and respawn](death-and-respawn.md)
 
 Core loop: explore, fight, collect components, salvage, upgrade hardware, configure chips and firmware, and tackle new challenges. The player develops a persistent mechanical body rather than repeatedly replacing equipment.
 
