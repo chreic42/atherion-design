@@ -1,6 +1,6 @@
 # Elias Voss
 
-<!-- Insert character artwork here: ![Elias Voss](./elias-voss.png) -->
+![Elias Voss](./elias-voss.png)
 
 ## Profile
 
