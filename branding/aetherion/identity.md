@@ -45,4 +45,9 @@ Primarily displays and terminals; also suitable for HUD communication and hologr
 
 ## Logo Assets
 
-Final vector geometry and animated references are pending. The in-world identity is distinct from the game title branding.
+| Orbital Core | Thinking — animation prototype |
+|---|---|
+| ![Orbital Core](./orbital-core.svg) | ![Thinking](./orbital-core-thinking.svg) |
+| [Vector asset](./orbital-core.svg) | [Animated SVG](./orbital-core-thinking.svg) |
+
+The vector is a simplified reconstruction of the approved board. Animation timing and segment geometry are provisional; SVG animation playback depends on the viewer. The in-world identity is distinct from the game title branding.
