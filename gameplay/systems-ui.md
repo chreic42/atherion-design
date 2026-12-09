@@ -47,4 +47,8 @@ Hannes handles Sell, Salvage and Repair All. Hardware upgrades are exclusively h
 
 ## Engineer — Chip Fusion
 
+![Chip Fusion concept](./chip-fusion-ui.png)
+
+The preview is illustrative; fusion values, rarity and costs are not fixed. The right panel shows chips only; omit the Firmware tab shown in the concept.
+
 The third engineer tab uses a dedicated layout without the robot model. Left: Upgrade Fusion / Hybrid Fusion mode selection. Center: input sockets, output socket, deterministic result preview, credit cost and Fuse action. Right: available chip inventory with rarity filtering and compatibility highlighting. See [Loot and crafting](loot-and-crafting.md) for fusion rules. Exact visual layout remains open.
