@@ -878,6 +878,28 @@
     "tabRecess": {
       "$type": "dimension",
       "$value": "{spacing.4}"
+    },
+    "controlIconInset": {
+      "$type": "dimension",
+      "$value": {
+        "value": 10,
+        "unit": "px"
+      }
+    },
+    "iconGap": {
+      "$type": "dimension",
+      "$value": "{layout.controlIconInset}"
+    },
+    "titleIconGap": {
+      "$type": "dimension",
+      "$value": "{spacing.12}"
+    },
+    "currencyIconGap": {
+      "$type": "dimension",
+      "$value": {
+        "value": 6,
+        "unit": "px"
+      }
     }
   },
   "state": {
@@ -1074,6 +1096,17 @@
           "unit": "px"
         }
       }
+    },
+    "control": {
+      "$type": "dimension",
+      "$value": {
+        "value": 20,
+        "unit": "px"
+      }
+    },
+    "title": {
+      "$type": "dimension",
+      "$value": "{icon.size.m}"
     },
     "weight": {
       "$type": "number",
