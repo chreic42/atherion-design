@@ -1,17 +1,28 @@
 # Fabricator UI
 
-![Fabricator concept](./fabricator-ui.png)
+Hannes provides Sell, Salvage and Repair services. Hardware upgrades belong to the Engineer. Equipment management belongs to Inventory.
 
-Hannes provides a single interface without Sell/Salvage tabs. Reuse the Inventory UI layout and petrol visual language: item type and rarity filters on the left, 48-slot backpack grid in the center, selected item details and sale/salvage previews on the right. Show credits and hardware condition in the header.
+## Layout
+
+- Compact centered dialog using the shared UI foundations and components.
+- Header: title, close button, credits, salvage parts, durability and adjacent Repair all button including cost.
+- Durability: cyan above 35%, amber above 20% through 35%, red at or below 20%.
+- Two equal-width tabs: Sell and Salvage.
+- Left: shared Inventory backpack component, 24 square slots in a 6 × 4 grid, occupied slot count. No pagination.
+- Right: rarity filter, separate proceeds previews and vertically arranged single and bulk action buttons for the active tab.
+- No paperdoll, equipment actions, weapon slots, character statistics or permanent item details. Use shared item tooltips.
 
 ## Actions
 
-- Sell: sell the selected eligible item.
-- Salvage: salvage the selected eligible item.
-- Sell All: sell all eligible items matching the active filters.
-- Salvage All: salvage all eligible items matching the active filters.
-- Repair All: repair hardware; show repair cost on the header button.
+- Sell / Sell all: exchange eligible items for credits.
+- Salvage / Salvage all: irreversibly convert eligible items into salvage parts.
+- Bulk actions apply to all eligible items matching the active filter. Show affected counts and proceeds before execution.
+- Repair all: repair hardware; show cost on the header button.
+- Disable unavailable actions. Exclude quest items, installed chips and registered firmware.
+- Buyback is a possible future extension, not part of the current scope.
 
-Show affected item counts on bulk action buttons and preview proceeds before actions. Disable unavailable actions. Exclude quest items, installed chips and registered firmware. Hardware upgrades are handled by the engineer.
+Stackable materials belong in the Inventory Materials tab, not the backpack. Exact prices, salvage yields and repair costs remain open.
 
-The preview illustrates layout only. Prices, materials, salvage yields and item values are examples. Stackable materials belong in the Materials tab of Inventory, not the backpack. Exact salvage probabilities and repair costs remain open.
+## Visual reference
+
+A new reference image is pending. Previous Fabricator artwork is superseded by this specification. Follow [UI foundations](../ui/foundations.md) and [components](../ui/components.md).
