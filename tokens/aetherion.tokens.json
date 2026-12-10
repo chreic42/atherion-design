@@ -664,7 +664,7 @@
   "surface": {
     "opacity": {
       "$type": "number",
-      "$value": 0.75
+      "$value": 0.85
     },
     "gradientStart": {
       "$type": "color",
@@ -818,6 +818,10 @@
         "unit": "px"
       }
     },
+    "dialogShoulderHeight": {
+      "$type": "dimension",
+      "$value": "{spacing.24}"
+    },
     "sectionGap": {
       "$type": "dimension",
       "$value": "{spacing.16}"
@@ -854,6 +858,10 @@
     "tabHeight": {
       "$type": "dimension",
       "$value": "{layout.buttonHeight}"
+    },
+    "tabRecess": {
+      "$type": "dimension",
+      "$value": "{spacing.4}"
     }
   },
   "state": {

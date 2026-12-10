@@ -4,13 +4,13 @@ All components inherit [Foundations](foundations.md) and [design tokens](../toke
 
 | Component | Design contract |
 |---|---|
-| Surface | Full clipped fill, diagonal color gradient, constant 75% opacity, independent border and glow. |
-| Dialog | Cut M, directional border highlight, title and close action where applicable. 24 px padding, fixed size across tabs and states, reserved single-line status area. |
+| Surface | Full clipped fill, diagonal color gradient, constant 85% opacity on the background only, independent border and glow. |
+| Dialog | Cut M on all outer corners, directional border highlight. Two raised shoulders of equal height (`layout.dialogShoulderHeight`) along the upper edge, joined to the lower top edge by 45-degree slopes: the left shoulder holds icon and title and follows the title width; the right shoulder has a constant width and holds the close action without a permanent button outline. Dialog-specific status and actions sit in the body below, never in the title area. 24 px padding, fixed size across tabs and states, reserved single-line status area. |
 | Panel | Cut S or M, muted outline. Surface panels 16 px padding; inset panels 12 px horizontal and 8 px vertical padding. |
-| Button | Cut S, standard 40 px height, shared interaction states; glow only for emphasis. |
+| Button | Cut S on all four corners, standard 40 px height, shared interaction states; glow only for emphasis. Action buttons may carry an optional trailing value (for example expected proceeds): label left in the control style, value right-aligned in the value style and its semantic color; the value dims with the disabled state. |
 | Icon Button | Square base, Cut S, Material Symbols Sharp. |
 | Toggle | Angular track and thumb, clearly distinguishable on/off states. |
-| Tab | 40 px height, full-width row with equal-width tabs, active 16% state layer and active outline. |
+| Tab Control | Tabs represent pages. Left-aligned tabs sized to their label, not stretched. Cut S on the upper corners of each tab, no cuts on the lower corners. The selected tab (40 px) and the content page form one continuous surface and border without a separating line. Inactive tabs are recessed: `layout.tabRecess` lower, darker fill, muted outline, secondary text, tucked behind the page border. The page uses Cut S on its exposed outer corners and 16 px padding. |
 | Select | Cut S, Sharp chevron, matching popup and selection states. |
 | Item Slot | Cut S, 64 px with 8 px gap, rarity outline; selection remains distinguishable from rarity. |
 | Tooltip | Cut M, restrained glow, readable item and ability details. |
