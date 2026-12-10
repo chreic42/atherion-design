@@ -25,4 +25,6 @@ Stackable materials belong in the Inventory Materials tab, not the backpack. Exa
 
 ## Visual reference
 
-A new reference image is pending. Previous Fabricator artwork is superseded by this specification. Follow [UI foundations](../ui/foundations.md) and [components](../ui/components.md).
+![Fabricator layout reference](./fabricator.ui.png)
+
+The image is a layout reference only. Use square slots, restrained glow, 75% surface opacity, compact dimensions and separate proceeds previews for single and bulk actions. Omit decorative dividers and placeholder materials. The written specification and design tokens take precedence. Follow [UI foundations](../ui/foundations.md) and [components](../ui/components.md).
