@@ -799,6 +799,33 @@
         "unit": "px"
       }
     },
+    "insetPaddingX": {
+      "$type": "dimension",
+      "$value": "{spacing.12}"
+    },
+    "insetPaddingY": {
+      "$type": "dimension",
+      "$value": "{spacing.8}"
+    },
+    "dialogPadding": {
+      "$type": "dimension",
+      "$value": "{spacing.24}"
+    },
+    "dialogWidth": {
+      "$type": "dimension",
+      "$value": {
+        "value": 832,
+        "unit": "px"
+      }
+    },
+    "sectionGap": {
+      "$type": "dimension",
+      "$value": "{spacing.16}"
+    },
+    "columnGap": {
+      "$type": "dimension",
+      "$value": "{spacing.24}"
+    },
     "componentGap": {
       "$type": "dimension",
       "$value": {
@@ -809,16 +836,24 @@
     "slotSize": {
       "$type": "dimension",
       "$value": {
-        "value": 42,
+        "value": 64,
         "unit": "px"
       }
+    },
+    "slotGap": {
+      "$type": "dimension",
+      "$value": "{spacing.8}"
     },
     "buttonHeight": {
       "$type": "dimension",
       "$value": {
-        "value": 32,
+        "value": 40,
         "unit": "px"
       }
+    },
+    "tabHeight": {
+      "$type": "dimension",
+      "$value": "{layout.buttonHeight}"
     }
   },
   "state": {
