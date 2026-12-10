@@ -750,13 +750,6 @@
     }
   },
   "spacing": {
-    "2": {
-      "$type": "dimension",
-      "$value": {
-        "value": 2,
-        "unit": "px"
-      }
-    },
     "4": {
       "$type": "dimension",
       "$value": {
@@ -768,13 +761,6 @@
       "$type": "dimension",
       "$value": {
         "value": 8,
-        "unit": "px"
-      }
-    },
-    "12": {
-      "$type": "dimension",
-      "$value": {
-        "value": 12,
         "unit": "px"
       }
     },
@@ -805,19 +791,23 @@
         "value": 48,
         "unit": "px"
       }
+    },
+    "64": {
+      "$type": "dimension",
+      "$value": {
+        "value": 64,
+        "unit": "px"
+      }
     }
   },
   "layout": {
     "panelPadding": {
       "$type": "dimension",
-      "$value": {
-        "value": 16,
-        "unit": "px"
-      }
+      "$value": "{spacing.16}"
     },
     "insetPaddingX": {
       "$type": "dimension",
-      "$value": "{spacing.12}"
+      "$value": "{spacing.16}"
     },
     "insetPaddingY": {
       "$type": "dimension",
@@ -848,17 +838,11 @@
     },
     "componentGap": {
       "$type": "dimension",
-      "$value": {
-        "value": 8,
-        "unit": "px"
-      }
+      "$value": "{spacing.8}"
     },
     "slotSize": {
       "$type": "dimension",
-      "$value": {
-        "value": 64,
-        "unit": "px"
-      }
+      "$value": "{spacing.64}"
     },
     "slotGap": {
       "$type": "dimension",
@@ -881,25 +865,27 @@
     },
     "controlIconInset": {
       "$type": "dimension",
-      "$value": {
-        "value": 10,
-        "unit": "px"
-      }
+      "$value": "{spacing.8}"
     },
     "iconGap": {
       "$type": "dimension",
-      "$value": "{layout.controlIconInset}"
+      "$value": "{spacing.8}"
     },
     "titleIconGap": {
       "$type": "dimension",
-      "$value": "{spacing.12}"
+      "$value": "{spacing.16}"
     },
-    "currencyIconGap": {
+    "resourceIconGap": {
       "$type": "dimension",
-      "$value": {
-        "value": 6,
-        "unit": "px"
-      }
+      "$value": "{spacing.4}"
+    },
+    "buttonPaddingX": {
+      "$type": "dimension",
+      "$value": "{spacing.16}"
+    },
+    "tabPaddingX": {
+      "$type": "dimension",
+      "$value": "{spacing.24}"
     }
   },
   "state": {
@@ -1061,17 +1047,10 @@
   },
   "icon": {
     "size": {
-      "xs": {
-        "$type": "dimension",
-        "$value": {
-          "value": 12,
-          "unit": "px"
-        }
-      },
       "s": {
         "$type": "dimension",
         "$value": {
-          "value": 18,
+          "value": 16,
           "unit": "px"
         }
       },
@@ -1085,7 +1064,7 @@
       "l": {
         "$type": "dimension",
         "$value": {
-          "value": 36,
+          "value": 32,
           "unit": "px"
         }
       },
@@ -1097,16 +1076,17 @@
         }
       }
     },
+    "resource": {
+      "$type": "dimension",
+      "$value": "{icon.size.s}"
+    },
     "control": {
       "$type": "dimension",
-      "$value": {
-        "value": 20,
-        "unit": "px"
-      }
+      "$value": "{icon.size.m}"
     },
     "title": {
       "$type": "dimension",
-      "$value": "{icon.size.m}"
+      "$value": "{icon.size.l}"
     },
     "weight": {
       "$type": "number",

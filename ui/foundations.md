@@ -8,21 +8,63 @@ Deep Cyan / Abyss. Dark petrol surfaces, restrained cyan highlights, normal titl
 Fill the entire clipped surface with a diagonal gradient from #102B34 (top left) to #050C10 (bottom right). Dialog background surfaces use a constant 85% opacity (`surface.dialogOpacity`); all other surfaces such as panels, tab pages, slots and buttons keep 75% (`surface.opacity`). No alpha gradient. Text, icons and borders do not inherit surface opacity. Borders have an independent directional gradient; use 1 px standard and 2 px active. Glow is a separate restrained effect (25% intensity, `surface.glowIntensity`); the outer dialog glow is subtler (12%, `surface.dialogGlowIntensity`) but remains visible. Calibrate glow visually in Godot.
 
 ## Typography and layout
-Rajdhani Semibold 600 for headings; Inter Regular 400 for body, Medium 500 for controls and values. Font sizes in tokens are initial reference sizes pending visual validation. Balanced layout: 24 px dialog padding, 16 px panel padding and section gap, 12 × 8 px inset panel padding, 24 px column gap, 8 px component gap, 64 px item slot with 8 px slot gap, 40 px button and tab height, 24 px dialog shoulder height, 4 px inactive tab recess. Dialogs keep a fixed size and position across tabs and interaction states; reserve space for optional status and warning messages instead of resizing. Surface opacity applies to each surface background fill itself, never to its content, and is never inherited from a parent (no parent modulate or fade at rest). Spacing scale 2, 4, 8, 12, 16, 24, 32, 48 px.
+Rajdhani Semibold 600 for headings; Inter Regular 400 for body, Medium 500 for controls and values. Font sizes in tokens are initial reference sizes pending visual validation. Dialogs keep a fixed size and position across tabs and interaction states; reserve space for optional status and warning messages instead of resizing. Surface opacity applies to each surface background fill itself, never to its content, and is never inherited from a parent (no parent modulate or fade at rest).
 
-Icon spacing: leading icons of 40 px controls such as buttons and tabs are 20 × 20 px (`icon.control`) with a 10 px leading and vertical inset (`layout.controlIconInset`) and a 10 px icon-to-label gap (`layout.iconGap`), so the icon has equal spacing on all four sides. The leading inset applies only to controls with a leading icon; text-only controls keep their symmetric horizontal padding. Section headers such as Backpack use a 20 px icon and the same 10 px gap. Dialog titles use a 24 px icon (`icon.title`) with a 12 px gap (`layout.titleIconGap`). Reference 1920 × 1080; validate smaller resolutions, ultrawide and UI scaling. Component-specific dimensions may be refined during reference design.
+### Layout grid
+All layout dimensions follow an 8 px base grid with a 4 px subgrid. Spacing scale (`spacing.*`): 4, 8, 16, 24, 32, 48, 64 px; prefer these values and use 4 px only for fine adjustments. Components reference spacing and layout tokens instead of hardcoded values; when a value is missing, add a shared token rather than a component-specific number.
+
+| Property | Value | Token |
+|---|---|---|
+| Dialog padding / column gap | 24 px | `layout.dialogPadding`, `layout.columnGap` |
+| Panel padding / section gap | 16 px | `layout.panelPadding`, `layout.sectionGap` |
+| Inset panel padding | 16 × 8 px | `layout.insetPaddingX`, `layout.insetPaddingY` |
+| Component gap | 8 px | `layout.componentGap` |
+| Item slot / slot gap | 64 / 8 px | `layout.slotSize`, `layout.slotGap` |
+| Button and tab height | 40 px | `layout.buttonHeight`, `layout.tabHeight` |
+| Icon button | 40 × 40 px | `layout.buttonHeight` |
+| Dialog shoulder height / inactive tab recess | 24 / 4 px | `layout.dialogShoulderHeight`, `layout.tabRecess` |
+| Leading control icon inset | 8 px | `layout.controlIconInset` |
+| Control icon-to-label gap | 8 px | `layout.iconGap` |
+| Section header icon / gap | 24 / 8 px | `icon.control`, `layout.iconGap` |
+| Dialog title icon / gap | 32 / 16 px | `icon.title`, `layout.titleIconGap` |
+| Resource amount icon / gap | 16 / 4 px | `icon.resource`, `layout.resourceIconGap` |
+| Text-only button horizontal padding | 16 px | `layout.buttonPaddingX` |
+| Text-only tab horizontal padding | 24 px | `layout.tabPaddingX` |
+
+A 40 px control with a 24 px leading icon therefore has exactly 8 px above, below and left of the icon and 8 px between icon and label. The leading inset applies only to controls with a leading icon; text-only controls keep symmetric horizontal padding.
+
+Exempt from the layout grid: typography (font sizes, line heights, baselines), border widths, icon stroke widths, glow effects, 45-degree cut sizes and optical corrections within icons. Vertical centering of text may produce non-grid offsets. Reference 1920 × 1080; validate smaller resolutions, ultrawide and UI scaling.
 
 ## Interaction
-Enabled: standard outline. Hover: primary outline and 10% cyan state layer. Pressed and selected: 2 px primary outline and 16% cyan state layer. Focused: 2 px primary outline and distinct focus ring. Disabled: muted outline and text. State layers are separate from base surface opacity. Ensure keyboard focus is distinguishable from selection.
+Interactive controls keep five technical states (Normal, Hover, Pressed, Focused, Disabled) but use four visual appearances:
+
+| Appearance | States | Visual |
+|---|---|---|
+| Normal | Normal | Standard outline, variant surface. |
+| Hover | Hover | Primary outline and 10% cyan state layer. |
+| Pressed / Focused | Pressed, Focused | 2 px primary outline, 16% cyan state layer, primary icon color. |
+| Disabled | Disabled | Muted outline, text and icon. |
+
+Focused uses exactly the Pressed appearance: no additional focus ring, focus outline or focus glow. Keyboard and controller focus stays visible through this appearance; mouse interaction does not leave controls highlighted merely because they retain technical focus (focus is shown only when it was moved by keyboard or controller). This applies to buttons, icon buttons, tabs, selects, toggles and item slots. Persistent selection (selected tab, selected item slot, checked options) is a separate state with its own treatment and is never expressed through the focus appearance. State layers are separate from base surface opacity.
 Motion XS/S/M/L: 100/150/200/300 ms. Prefer fades, no bounce or hover scaling. Pulse only meaningful indicators. Support reduced motion; actions must not wait for animations.
 
 ## Semantic colors
-Use semantic aliases to shared cyan, blue, violet, amber, green, red and neutral families. Cyan HP above 35%, amber above 20% through 35%, red at or below 20%. No separate mana/energy resource. Durability is independent. Shield color does not introduce a new mechanic. Amber for credits and quest objectives; violet for experience; neutral for materials and durability. Rarity: common neutral, uncommon green, rare blue, epic violet, legendary amber. Do not rely on color alone for meaning.
+Use semantic aliases to shared cyan, blue, violet, amber, green, red and neutral families. Cyan HP above 35%, amber above 20% through 35%, red at or below 20%. No separate mana/energy resource. Durability is independent. Shield color does not introduce a new mechanic. Amber for credits and quest objectives; violet for experience; muted blue-grey for salvage parts; neutral for materials and durability. Rarity: common neutral, uncommon green, rare blue, epic violet, legendary amber. Do not rely on color alone for meaning.
 
 ## Iconography
-Material Symbols Sharp, SVG, reference 24 px, weight 400, grade 0, default fill 0, selected fill 1 where meaningful. Sizes 12/18/24/36/48 px plus 20 px for control and section header icons (`icon.control`); optical size appropriate to rendered size where supported. Custom game-specific icons follow the same visual language; item and ability illustrations may be more detailed. Preserve upstream license notices.
+Material Symbols Sharp, SVG, reference 24 px, weight 400, grade 0, default fill 0, selected fill 1 where meaningful. Optical size appropriate to rendered size where supported. Custom game-specific icons follow the same visual language; item and ability illustrations may be more detailed. Preserve upstream license notices.
 
-Currency icon (custom, `credits_stack`): outline of three vertically stacked coins on the 24 px grid, drawn as three elliptical coin layers (top face plus two lower coin edges) with the Material Symbols weight 400 stroke (2 px at 24 px), sharp joins and no fill. It replaces the `CR` suffix wherever credits are shown.
+| Usage | Size | Token |
+|---|---|---|
+| Small / resource icon | 16 px | `icon.size.s`, `icon.resource` |
+| Standard control icon (buttons, tabs, section headers) | 24 px | `icon.size.m`, `icon.control` |
+| Dialog title icon | 32 px | `icon.size.l`, `icon.title` |
+| Large icon (item slot content) | 48 px | `icon.size.xl` |
+
+Custom design-system icons are canonical assets in [`ui/icons`](icons/) (24 × 24 viewBox, white stroke tinted at runtime, no fill). The game consumes them through the pinned design-revision sync; do not maintain independent copies.
+
+- Credits (`credits_stack.svg`): outline of three vertically stacked coins, drawn as three elliptical coin layers (top face plus two lower coin edges) with the Material Symbols weight 400 stroke (2 px at 24 px), sharp joins. Used for the credits resource and, at control size and color, for the Sell action.
+- Salvage Parts (`salvage_parts.svg`, variant D1a): minimalist microchip with a centered 12 × 12 unit square body, two pins on each side, no internal details, 1.5 px stroke with rounded caps and joins. It represents the resource only; the Salvage action keeps its own icon.
 
 ## Validation and ownership
 This repository owns design intent and tokens. Game resources should be generated from a pinned design revision; validate schema and drift in the implementation workflow. Use actual production views in an independent Godot UI showcase with mock data. Validate contrast over varied game backgrounds, layout and scaling, interaction states and reduced motion. Obtain visual product-owner approval before integrating the reference Fabricator into gameplay. Concept images are illustrative, not pixel-exact specifications.
