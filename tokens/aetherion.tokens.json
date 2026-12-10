@@ -873,7 +873,7 @@
     },
     "titleIconGap": {
       "$type": "dimension",
-      "$value": "{spacing.16}"
+      "$value": "{spacing.8}"
     },
     "resourceIconGap": {
       "$type": "dimension",

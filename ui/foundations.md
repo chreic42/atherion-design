@@ -26,7 +26,7 @@ All layout dimensions follow an 8 px base grid with a 4 px subgrid. Spacing scal
 | Leading control icon inset | 8 px | `layout.controlIconInset` |
 | Control icon-to-label gap | 8 px | `layout.iconGap` |
 | Section header icon / gap | 24 / 8 px | `icon.control`, `layout.iconGap` |
-| Dialog title icon / gap | 32 / 16 px | `icon.title`, `layout.titleIconGap` |
+| Dialog title icon / gap | 32 / 8 px | `icon.title`, `layout.titleIconGap` |
 | Resource amount icon / gap | 16 / 4 px | `icon.resource`, `layout.resourceIconGap` |
 | Text-only button horizontal padding | 16 px | `layout.buttonPaddingX` |
 | Text-only tab horizontal padding | 24 px | `layout.tabPaddingX` |
