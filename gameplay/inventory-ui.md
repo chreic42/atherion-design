@@ -15,7 +15,7 @@ Inventory manages collected items and resources, not equipped hardware. Use the 
 ## Layout and interaction
 
 - Item type and rarity filters on the left, inventory grid in the center, selected item details on the right.
-- Show occupied and total backpack slots, sorting, rarity-colored borders, item attributes, hardware compatibility and sale value.
+- Show occupied and total backpack slots, sorting, rarity-colored item icons in rarity-neutral slots (see the Item Slot component), item attributes, hardware compatibility and sale value.
 - Represent chips as electronic ICs and firmware as storage modules.
 - Support rearranging and dropping backpack items by drag and drop.
 - Chip and firmware configuration is available only at the engineer; salvage only at Hannes.
