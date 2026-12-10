@@ -16,11 +16,11 @@ A central robot model is surrounded by four hardware cards (Head, Torso, Legs, W
 | Fabricator | Hannes: selling, salvage and repairs. |
 | System Configuration | Engineer: install, remove and replace compatible chips; register and switch firmware; hardware upgrades; chip fusion. |
 
-Reuse the body overview across modes. The engineer adds access to inventory chips and the digital firmware library, highlights compatibility and previews attribute deltas. Exact editor layout remains open.
+Reuse the body overview for Systems, Configuration and Hardware Upgrades only. The engineer adds access to inventory chips and the digital firmware library, highlights compatibility and previews attribute deltas. The editor layout is defined below.
 
 Inventory remains a separate loot and resource screen. Remove skill-point indicators and skill-tree navigation; show newly unlocked abilities on level-up. Exact key bindings remain open.
 
-The original Systems visual direction was approved in chat; its six-component preview is superseded by the four-component layout. Remove Mana/Energy and excluded attributes from the HUD and Systems view. The Systems reference image is included above. The engineer configuration layout is approved below; the fabricator layout remains open.
+The original Systems visual direction was approved in chat; its six-component preview is superseded by the four-component layout. Remove Mana/Energy and excluded attributes from the HUD and Systems view. The Systems reference image is included above. The engineer configuration layout is approved below; the fabricator layout is defined in [Fabricator UI](fabricator-ui.md).
 
 ## Engineer — System Configuration
 
@@ -43,7 +43,7 @@ The preview predates the addition of the Hardware Upgrades tab; the three-tab sp
 
 The preview illustrates layout only. Energy, Cooling and Critical Damage shown in the image are not supported character attributes; use the six defined attributes from [Progression](progression.md). Example costs, materials and upgrade values are not balancing requirements.
 
-Reuse the Configuration layout with character attributes on the left, the robot and four hardware cards in the center, and upgrade details on the right. Selecting a component shows its current and next hardware level, base attribute changes, newly unlocked chip sockets (if applicable), credit and material costs, and an Upgrade action. Hardware upgrades are capped by character level and preserve installed chips and firmware. Exact costs, progression curves and detailed upgrade UI remain open.
+Reuse the Configuration layout with character attributes on the left, the robot and four hardware cards in the center, and upgrade details on the right. Selecting a component shows its current and next hardware level, base attribute changes, newly unlocked chip sockets (if applicable), credit and material costs, and Upgrade +1 and Upgrade Max actions with cumulative cost and resulting level preview. Hardware upgrades are capped by character level and preserve installed chips and firmware. Costs and progression curves are defined in [Balancing](balancing.md); detailed visual refinements remain open.
 
 ## Hannes — Fabricator
 
