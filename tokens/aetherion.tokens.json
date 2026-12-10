@@ -682,6 +682,18 @@
       "$type": "number",
       "$value": 0.25
     },
+    "dialogGlowIntensity": {
+      "$type": "number",
+      "$value": 0.12
+    },
+    "emphasisGradientStart": {
+      "$type": "color",
+      "$value": "{palette.surface.5}"
+    },
+    "emphasisGradientEnd": {
+      "$type": "color",
+      "$value": "{palette.surface.2}"
+    },
     "borderStart": {
       "$type": "color",
       "$value": "{palette.cyan.4}"

@@ -10,7 +10,7 @@ Hannes provides Sell, Salvage and Repair services. Hardware upgrades belong to t
 - Durability: cyan above 35%, amber above 20% through 35%, red at or below 20%.
 - Shared tab control with left-aligned Sell and Salvage tabs; the selected tab and the content page form one surface.
 - Left (dominant): shared Inventory backpack component, 24 square 64 px slots with 8 px gap in a 6 × 4 grid, occupied slot count. No pagination.
-- Right (narrower action column filling the remaining width): rarity filter and vertically arranged single and bulk action buttons for the active tab. Expected proceeds are shown as trailing values inside these buttons; no separate proceeds panels.
+- Right (narrower action column filling the remaining width): rarity filter and vertically arranged single and bulk action buttons for the active tab. Expected proceeds are shown as trailing values inside these buttons; no separate proceeds panels. Sell, Sell all, Salvage and Salvage all all use the Standard button variant with equal visual priority; the Fabricator has no Primary action.
 - Bottom of the page: reserved single-line status area for warnings and host messages; empty when there is nothing to report, never collapsing.
 - No paperdoll, equipment actions, weapon slots, character statistics or permanent item details. Use shared item tooltips.
 
