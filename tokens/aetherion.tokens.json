@@ -664,6 +664,10 @@
   "surface": {
     "opacity": {
       "$type": "number",
+      "$value": 0.75
+    },
+    "dialogOpacity": {
+      "$type": "number",
       "$value": 0.85
     },
     "gradientStart": {

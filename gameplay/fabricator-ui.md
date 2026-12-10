@@ -29,4 +29,4 @@ Stackable materials belong in the Inventory Materials tab, not the backpack. Exa
 
 ![Fabricator layout reference](./fabricator.ui.png)
 
-The image is a layout reference only and predates the dialog shoulders, page tabs and in-button proceeds. Use square slots, restrained glow, 85% surface opacity, compact dimensions and proceeds as trailing values of the single and bulk action buttons. Omit decorative dividers and placeholder materials. The written specification and design tokens take precedence. Follow [UI foundations](../ui/foundations.md) and [components](../ui/components.md).
+The image is a layout reference only and predates the dialog shoulders, page tabs and in-button proceeds. Use square slots, restrained glow, 85% dialog background opacity, compact dimensions and proceeds as trailing values of the single and bulk action buttons. Omit decorative dividers and placeholder materials. The written specification and design tokens take precedence. Follow [UI foundations](../ui/foundations.md) and [components](../ui/components.md).

@@ -4,7 +4,7 @@ All components inherit [Foundations](foundations.md) and [design tokens](../toke
 
 | Component | Design contract |
 |---|---|
-| Surface | Full clipped fill, diagonal color gradient, constant 85% opacity on the background only, independent border and glow. |
+| Surface | Full clipped fill, diagonal color gradient, constant 75% opacity on the background only, independent border and glow. Dialog backgrounds use 85%. |
 | Dialog | Cut M on all outer corners, directional border highlight. Two raised shoulders of equal height (`layout.dialogShoulderHeight`) along the upper edge, joined to the lower top edge by 45-degree slopes: the left shoulder holds icon and title and follows the title width; the right shoulder has a constant width and holds the close action without a permanent button outline. Dialog-specific status and actions sit in the body below, never in the title area. 24 px padding, fixed size across tabs and states, reserved single-line status area. |
 | Panel | Cut S or M, muted outline. Surface panels 16 px padding; inset panels 12 px horizontal and 8 px vertical padding. |
 | Button | Cut S on all four corners, standard 40 px height, shared interaction states; glow only for emphasis. Action buttons may carry an optional trailing value (for example expected proceeds): label left in the control style, value right-aligned in the value style and its semantic color; the value dims with the disabled state. |
