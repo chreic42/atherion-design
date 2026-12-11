@@ -21,15 +21,15 @@ Hannes and other fabricators offer Repair All, restoring condition to 100% for c
 
 ## Presentation
 
-Show exact condition in Systems and Fabricator. No permanent HUD condition bar. Show a small warning icon below 75%: yellow for Worn, orange for Damaged, red for Critical.
+Show exact condition in Systems and Fabricator. No permanent HUD condition bar. Show the permanent small shield icon defined in [Bottom HUD](bottom-hud.md), with condition-dependent color and exact condition in its tooltip.
 
 All numerical values are initial playtest targets. Validate repair costs against the campaign economy. Rounding and current-health adjustment when maximum Health changes remain open.
 
 ## Healing kits
 
-Start with two healing kits; maximum capacity is four. Each kit instantly restores 40% of maximum Health and has a 10-second cooldown. Default binding is Tab, configurable. Kits can be used in combat but not while Downed or at full Health.
+New characters start with four healing kits; initial maximum capacity is four. The HUD supports future capacities up to six. Each kit instantly restores 40% of maximum Health and has a 10-second cooldown. Default binding is Tab, configurable. Kits can be used in combat but not while Downed or at full Health.
 
-Kits drop occasionally from enemies and regularly from supply containers. Pick up only when capacity is available. Kits occupy no backpack slots. No purchases or automatic replenishment at Recovery Stations or on respawn.
+Kits drop occasionally from enemies and regularly from supply containers. Pick up only when capacity is available. Kits occupy no backpack slots. Healing kits may also be purchased from vendors; price and stock remain open. No automatic replenishment at Recovery Stations or on respawn.
 
 ## Passive regeneration
 
