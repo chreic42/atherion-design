@@ -1,29 +1,59 @@
 {
-  "width": 464,
-  "padding": "{layout.panelPadding}",
-  "portrait": 96,
-  "portraitCut": "{cut.s}",
-  "avatar": "aetherion-avatar.layout.yaml",
-  "gap": "{layout.sectionGap}",
+  "paddingX": "{layout.insetPaddingX}",
+  "paddingY": "{layout.insetPaddingY}",
+  "gap": "{spacing.8}",
   "titleSize": "{font.size.titleMedium}",
   "titleLineHeight": 21,
-  "textSize": "{font.size.bodySmall}",
-  "textLineHeight": 16,
+  "textSize": "{font.size.bodyMedium}",
+  "textLineHeight": 20,
+  "titleFont": "{font.heading}",
+  "titleWeight": "{font.semibold}",
+  "textFont": "{font.body}",
+  "textWeight": "{font.regular}",
+  "textColor": "{color.text}",
+  "surfaceStart": "{surface.gradientStart}",
+  "surfaceEnd": "{surface.gradientEnd}",
+  "surfaceOpacity": "{surface.opacity}",
+  "borderColor": "{color.outline}",
   "cut": "{cut.m}",
   "border": "{border.standard}",
-  "optionalResponses": true,
   "heightMode": "content",
+  "portrait": false,
+  "signal": {
+    "barWidth": 2,
+    "gap": 2,
+    "heights": [4, 8, 12],
+    "color": "{color.outline}"
+  },
   "variants": {
     "transmission": {
-      "width": 464,
-      "anchor": "top-left"
+      "widthMode": "fixed-responsive",
+      "width": 544,
+      "anchor": "top-left",
+      "margin": "{spacing.16}",
+      "overflow": "wrap-no-truncation"
     },
     "modal": {
+      "widthMode": "fixed-responsive",
       "width": 640,
       "anchor": "center",
-      "padding": "{layout.dialogPadding}",
-      "shoulderHeight": "{layout.dialogShoulderHeight}",
-      "responseAlignment": "text-column"
+      "verticalAnchor": "center-on-open-stable-top-through-progression",
+      "growth": "downward",
+      "margin": "{spacing.16}",
+      "overflow": "vertical-scroll",
+      "responseGap": "{spacing.8}",
+      "responseHeight": "{layout.buttonHeight}",
+      "responseCut": "{cut.s}",
+      "responseSize": "{font.size.labelLarge}",
+      "responseFont": "{font.body}",
+      "responseWeight": "{font.medium}",
+      "responseAlignment": "full-width"
     }
+  },
+  "preview": {
+    "speaker": "Operator",
+    "signal": true,
+    "lines": ["Communication preview.", "No story or quest changes."],
+    "responses": ["Ask a question", "End conversation"]
   }
 }

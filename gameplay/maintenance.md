@@ -17,7 +17,7 @@ Only hardware base Health, Armor and Damage are affected. Chips and firmware rem
 
 ## Repair
 
-Hannes and other fabricators offer Repair All, restoring condition to 100% for credits only. Initial cost: missing condition percentage points × average hardware level × 2 credits. Upgrades, body transfers and respawns do not repair hardware.
+KAI-7 and other fabricators offer Repair All, restoring condition to 100% for credits only. Initial cost: missing condition percentage points × average hardware level × 2 credits. Upgrades, body transfers and respawns do not repair hardware.
 
 ## Presentation
 

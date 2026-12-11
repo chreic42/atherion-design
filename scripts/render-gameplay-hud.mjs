@@ -34,7 +34,7 @@ const segmentedFile = sibling(files.group, group.battery);
 const segmented = layout(segmentedFile);
 const [batteryFile, key] = segmented.geometryFrom.split('#');
 const battery = layout(sibling(segmentedFile, batteryFile))[key];
-const avatarFile = sibling(files.conversation, conversation.avatar);
+const avatarFile = sibling(files.conversation, 'aetherion-avatar.layout.yaml');
 const avatar = layout(avatarFile);
 
 const color = name => token(`color.${name}`);
@@ -162,21 +162,33 @@ function avatarView() {
   return size(avatar.size, avatar.size, markup);
 }
 
-function conversationView() {
+function conversationView(interactive = false) {
   const d = conversation;
-  const portrait = avatarView();
-  assert(portrait.width <= d.portrait && portrait.height <= d.portrait, 'Avatar exceeds the portrait slot');
-  const lines = ['Connection established.', 'Channel is clear.'];
-  const h = 2 * d.padding + Math.max(d.portrait, d.titleLineHeight + d.gap + lines.length * d.textLineHeight);
-  const x = d.padding + d.portrait + d.gap;
-  const offset = d.padding + (d.portrait - portrait.width) / 2;
-  const markup = frame(0, 0, d.width, h, d.cut, d.border)
-    + frame(d.padding, d.padding, d.portrait, d.portrait, d.portraitCut, d.border)
-    + place('aetherion-avatar', offset, offset, portrait.markup)
-    + text(x, d.padding + d.titleLineHeight / 2, 'Aetherion', d.titleSize, { ...heading, fill: color('primary') })
-    + lines.map((line, i) => text(x, d.padding + d.titleLineHeight + d.gap + (i + 0.5) * d.textLineHeight,
-      line, d.textSize, { family: 'monospace' })).join('');
-  return size(d.width, h, markup);
+  const variant = interactive ? d.variants.modal : d.variants.transmission;
+  const { lines, responses, speaker } = d.preview;
+  const width = variant.width;
+  const bodyBottom = d.paddingY + d.titleLineHeight + d.gap + lines.length * d.textLineHeight;
+  const responseHeight = interactive ? d.gap + responses.length * variant.responseHeight
+    + (responses.length - 1) * variant.responseGap : 0;
+  const h = bodyBottom + responseHeight + d.paddingY;
+  const inset = d.border / 2;
+  let markup = `<path d="${cutPath(inset, inset, width - d.border, h - d.border, d.cut)}" fill="url(#hud-surface)" fill-opacity="${d.surfaceOpacity}" stroke="${d.borderColor}" stroke-width="${d.border}"/>`
+    + text(d.paddingX, d.paddingY + d.titleLineHeight / 2, speaker, d.titleSize,
+      { family: d.titleFont, weight: d.titleWeight, fill: d.textColor })
+    + lines.map((line, i) => text(d.paddingX, d.paddingY + d.titleLineHeight + d.gap + (i + 0.5) * d.textLineHeight,
+      line, d.textSize, { family: d.textFont, weight: d.textWeight, fill: d.textColor })).join('');
+  if (d.preview.signal) {
+    const s = d.signal;
+    const w = s.heights.length * s.barWidth + (s.heights.length - 1) * s.gap;
+    markup += s.heights.map((height, i) => `<rect x="${width - d.paddingX - w + i * (s.barWidth + s.gap)}" y="${d.paddingY + (d.titleLineHeight + Math.max(...s.heights)) / 2 - height}" width="${s.barWidth}" height="${height}" fill="${s.color}"/>`).join('');
+  }
+  if (interactive) markup += responses.map((response, i) => {
+    const y = bodyBottom + d.gap + i * (variant.responseHeight + variant.responseGap);
+    return frame(d.paddingX, y, width - 2 * d.paddingX, variant.responseHeight, variant.responseCut)
+      + text(width / 2, y + variant.responseHeight / 2, response, variant.responseSize,
+        { family: variant.responseFont, weight: variant.responseWeight, anchor: 'middle' });
+  }).join('');
+  return size(width, h, markup);
 }
 
 function encounterView(viewWidth = encounter.maxWidth + 2 * encounter.widthInset, left = encounter.widthInset, right = viewWidth - encounter.widthInset) {
@@ -228,7 +240,8 @@ function compose(resolution, scale, talking = false) {
   const qy = qx >= bx + b.width + quest.minGap ? h - quest.margin - q.height : my + m.height + quest.minGap;
   assert(overall.conversationAnchor === 'replace-group');
   const widgets = [['bottom', bx, by, b], ['minimap', mx, my, m], ['quest', qx, qy, q],
-    [talking ? 'conversation' : 'group', group.margin, group.margin, talking ? conversationView() : groupView()]];
+    [talking ? 'conversation' : 'group', talking ? conversation.variants.transmission.margin : group.margin,
+      talking ? conversation.variants.transmission.margin : group.margin, talking ? conversationView() : groupView()]];
   if (!talking) {
     const e = encounterView(w, group.margin + groupView().width + encounter.neighborClearance, mx - encounter.neighborClearance);
     widgets.push(['encounter', (w - e.width) / 2, encounter.top, e]);
@@ -262,6 +275,13 @@ function write(file, title, view, bleed = 0) {
   }
 }
 
+if (process.argv.includes('--conversation-only')) {
+  write('components/conversation-console.svg', 'Conversation Console: transmission, no response area', conversationView());
+  write('components/conversation-console-dialogue.svg', 'Conversation Console: modal response presentation, placeholder content', conversationView(true));
+  write('gameplay/hud-layout-conversation.svg', 'Gameplay HUD: transmission replaces group and hides encounter',
+    compose(overall.reference, overall.referenceScale, true));
+  console.log('Generated communication previews only; responsive validation deferred.');
+} else {
 const reference = compose(overall.reference, overall.referenceScale);
 const transmission = compose(overall.reference, overall.referenceScale, true);
 const maximum = compose(overall.reference, Math.max(...overall.scales));
@@ -278,6 +298,7 @@ write('components/segmented-progress-bar.svg', 'Horizontal HP battery: partial f
 write('components/segmented-progress-bar-vertical.svg', 'Vertical HP battery: critical state, reduced motion', batteryView(false, 0.17));
 write('components/aetherion-avatar.svg', 'Aetherion Avatar: still frame', avatarView());
 write('components/conversation-console.svg', 'Conversation Console: transmission, no response area', conversationView());
+write('components/conversation-console-dialogue.svg', 'Conversation Console: modal response presentation, placeholder content', conversationView(true));
 write('gameplay/encounter-hud.svg', 'Encounter HUD: Factory Walker, measured frame and bar; sample HP', encounterView());
 
 const resolutions = [overall.reference, ...overall.additionalResolutions];
@@ -295,4 +316,5 @@ for (const resolution of resolutions) {
     }
   }
 }
-console.log(`${check ? 'Verified' : 'Generated'} 11 previews; checked ${cases} HUD cases (${conflicts} diagnosed with overlaps).`);
+console.log(`${check ? 'Verified' : 'Generated'} 12 previews; checked ${cases} HUD cases (${conflicts} diagnosed with overlaps).`);
+}

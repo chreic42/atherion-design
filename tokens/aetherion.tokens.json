@@ -612,10 +612,6 @@
       "$type": "color",
       "$value": "{palette.neutral.3}"
     },
-    "skillPoints": {
-      "$type": "color",
-      "$value": "{palette.cyan.4}"
-    },
     "questObjective": {
       "$type": "color",
       "$value": "{palette.amber.3}"
@@ -669,6 +665,10 @@
     "dialogOpacity": {
       "$type": "number",
       "$value": 0.85
+    },
+    "backdropOpacity": {
+      "$type": "number",
+      "$value": 0.79
     },
     "gradientStart": {
       "$type": "color",

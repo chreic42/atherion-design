@@ -13,7 +13,7 @@ A central robot model is surrounded by four hardware cards (Head, Torso, Legs, W
 | Mode | Purpose |
 | --- | --- |
 | Systems | Read-only overview anywhere in the world. |
-| Fabricator | Hannes: selling, salvage and repairs. |
+| Fabricator | KAI-7: selling, salvage and repairs. |
 | System Configuration | Engineer: install, remove and replace compatible chips; register and switch firmware; hardware upgrades; chip fusion. |
 
 Reuse the body overview for Systems, Configuration and Hardware Upgrades only. The engineer adds access to inventory chips and the digital firmware library, highlights compatibility and previews attribute deltas. The editor layout is defined below.
@@ -45,9 +45,9 @@ The preview illustrates layout only. Energy, Cooling and Critical Damage shown i
 
 Reuse the Configuration layout with character attributes on the left, the robot and four hardware cards in the center, and upgrade details on the right. Selecting a component shows its current and next hardware level, base attribute changes, newly unlocked chip sockets (if applicable), credit and material costs, and Upgrade +1 and Upgrade Max actions with cumulative cost and resulting level preview. Hardware upgrades are capped by character level and preserve installed chips and firmware. Costs and progression curves are defined in [Balancing](balancing.md); detailed visual refinements remain open.
 
-## Hannes — Fabricator
+## KAI-7 — Fabricator
 
-Hannes uses a single tabless interface with Sell, Sell All, Salvage, Salvage All and Repair All. See [Fabricator UI](fabricator-ui.md). Hardware upgrades are exclusively handled by the engineer. Buying items remains an optional future extension.
+KAI-7 uses a single tabless interface with Sell, Sell All, Salvage, Salvage All and Repair All. See [Fabricator UI](fabricator-ui.md). Hardware upgrades are exclusively handled by the engineer. Buying items remains an optional future extension.
 
 ## Engineer — Chip Fusion
 

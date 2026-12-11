@@ -1,6 +1,6 @@
 # Fabricator UI
 
-Hannes provides Sell, Salvage and Repair services. Hardware upgrades belong to the Engineer. Equipment management belongs to Inventory.
+KAI-7 provides Sell, Salvage and Repair services. Hardware upgrades belong to the Engineer. Equipment management belongs to Inventory.
 
 ## Layout
 
@@ -32,8 +32,6 @@ Hannes provides Sell, Salvage and Repair services. Hardware upgrades belong to t
 
 Stackable materials belong in the Inventory Materials tab, not the backpack. Exact prices, salvage yields and repair costs remain open.
 
-## Visual reference
+## References
 
-![Fabricator layout reference](./fabricator.ui.png)
-
-The image is a layout reference only and predates the dialog shoulders, page tabs and in-button proceeds. Use square slots, restrained glow, 85% dialog background opacity, compact dimensions and proceeds as trailing values of the single and bulk action buttons. Omit decorative dividers and placeholder materials. The written specification and design tokens take precedence. Follow [UI foundations](../ui/foundations.md) and [components](../ui/components.md).
+The written specification and design tokens take precedence. Follow [UI foundations](../ui/foundations.md) and [components](../ui/components.md).
