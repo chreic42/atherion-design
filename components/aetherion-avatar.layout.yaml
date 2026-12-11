@@ -1,0 +1,9 @@
+{
+  "width": 80,
+  "height": 80,
+  "outerRadius": 36,
+  "innerRadius": 25,
+  "outerCount": 16,
+  "innerCount": 12,
+  "coreRadius": 5
+}
