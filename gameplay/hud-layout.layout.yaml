@@ -2,11 +2,11 @@
   "width": 1280,
   "height": 720,
   "reference": [
-    1920,
-    1080
+    "{reference.width}",
+    "{reference.height}"
   ],
   "scale": 1.5,
-  "margin": 24,
+  "margin": "{spacing.24}",
   "bottomWidth": 736,
   "bottomHeight": 140,
   "conversationWidth": 464,
