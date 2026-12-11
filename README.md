@@ -37,3 +37,5 @@ The Story Bible is the narrative source of truth. Implementation tickets referen
 - [UI layout specification workflow](workflows/ui-layout.md)
 
 Design work proceeds independently of v0.2 implementation.
+
+- [Level design — Editor First](guidelines/level-design.md)

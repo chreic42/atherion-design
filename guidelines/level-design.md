@@ -1,0 +1,15 @@
+# Level Design — Editor First
+
+These requirements apply to all campaign acts.
+
+- **Editor First:** Godot is the primary level authoring environment. Campaign terrain, roads, architecture, environment objects, props, lighting, encounter placement and dungeon entrances must be visible and editable in the editor.
+- **Static by Default:** Albedo, Europa, Earth and the space station, as well as story and quest dungeons, are authored and persisted as static Godot scenes. Their base geometry and authored placements must not require runtime generation.
+- **Procedural by Exception:** Runtime layout generation is reserved for explicitly procedural dungeons. Editor previews for those dungeons are optional.
+- **Development-time generation:** Tools may generate terrain, distribute objects, assemble buildings or generate dungeon layouts, provided the resulting content is saved as editable scenes.
+- **Reusable Assets:** Use shared scenes and parametric components. Their authored geometry must be visible in the editor.
+- **Version Controlled:** Persist authored levels and their required resources in the game repository.
+- **Separation of Geometry and Gameplay:** Static geometry does not prohibit dynamic enemies, randomized loot, doors, quest state or other runtime gameplay.
+
+Act I's Transfer Facility, Mining Complex, Communications Outpost and Transfer Station are static, editor-visible quest locations.
+
+Organize scenes into understandable groups for terrain, environment, roads, buildings, props, lighting, encounters, locations and navigation as appropriate. Exact node hierarchy and terrain technology are implementation decisions. Terrain3D is not mandated.
