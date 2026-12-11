@@ -34,3 +34,6 @@ Follow the [environment object kit](nature/README.md). Inventory and reuse exist
 
 ## WP5 — Essential props
 Follow the [Early Access essential props scope](industrial/essential-props.md). Reuse existing props, prioritize loot containers and lighting, and demonstrate the assets and lighting states in the showcase. Defer extensive decorative libraries.
+
+## WP6 — Building assemblies
+Follow the [building assembly scope](architecture/building-assemblies.md). Create four low-effort reusable templates for Acts I–III using shared architecture and essential props. Showcase the templates and representative cross-act variations, without requiring every combination.

@@ -12,3 +12,5 @@ Future categories: structural materials, structural modules, environment objects
 - [Environment objects](nature/README.md)
 
 - [Essential props](industrial/essential-props.md)
+
+- [Building assemblies](architecture/building-assemblies.md)
