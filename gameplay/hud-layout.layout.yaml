@@ -4,8 +4,35 @@
     "{reference.height}"
   ],
   "referenceScale": 150,
-  "scales": [100, 125, 150, 175, 200],
-  "additionalResolutions": [[1280, 720], [1280, 800], [1600, 900], [2560, 1440], [3440, 1440]],
+  "scales": [
+    100,
+    125,
+    150,
+    175,
+    200
+  ],
+  "additionalResolutions": [
+    [
+      1280,
+      720
+    ],
+    [
+      1280,
+      800
+    ],
+    [
+      1600,
+      900
+    ],
+    [
+      2560,
+      1440
+    ],
+    [
+      3440,
+      1440
+    ]
+  ],
   "views": {
     "bottom": "bottom-hud.layout.yaml",
     "minimap": "minimap.layout.yaml",
@@ -14,5 +41,10 @@
     "encounter": "encounter-hud.layout.yaml",
     "conversation": "../components/conversation-console.layout.yaml"
   },
-  "conversationAnchor": "replace-group"
+  "conversationAnchor": "replace-group",
+  "modalConversation": {
+    "anchor": "center",
+    "hideOtherHud": true,
+    "dimWorld": true
+  }
 }
