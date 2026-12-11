@@ -1,0 +1,13 @@
+{
+  "width": 116,
+  "height": 188,
+  "anchor": "top-left",
+  "margin": 24,
+  "players": 3,
+  "nameSize": 12,
+  "gap": 4,
+  "rowGap": 16,
+  "segmentWidth": 8,
+  "segmentHeight": 32,
+  "segmentGap": 4
+}
