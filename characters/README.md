@@ -10,10 +10,10 @@ The mostly mechanical-human mining settlement introduces everyday life outside O
 
 - [Johann](act-01/johann.md) — mechanical-human settlement leader
 - [Hannes](act-01/hannes.md) — mechanical-human smith / fabricator
-- [Andi](act-01/andi.md) — missing mechanical-human communications and power technician
+- [Andrea (Andi)](act-01/andrea.md) — missing mechanical-human communications and power technician
 - [Willi](act-01/willi.md) — elderly biological human who refuses mechanization for himself
 
-Character concept art is pending; add one image next to each profile once approved.
+Character concept artwork is included in each profile.
 
 ## Recurring campaign characters
 

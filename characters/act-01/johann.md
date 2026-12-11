@@ -1,6 +1,6 @@
 # Johann
 
-<!-- Character concept artwork pending. -->
+![Johann](./johann.png)
 
 ## Profile
 
@@ -31,7 +31,7 @@ Johann respects both biological and mechanical embodiment as personal choices. H
 
 ## Appearance
 
-Sturdy, weathered mechanical body built for demanding fieldwork rather than military combat. Worn ochre accents, utilitarian work layers, visible maintenance marks. Distinct from the player's combat chassis. Concept artwork to be added.
+Sturdy, weathered mechanical body built for demanding fieldwork rather than military combat. Worn ochre accents, utilitarian work layers, visible maintenance marks. Distinct from the player's combat chassis.
 
 ## Open Questions
 
