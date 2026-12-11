@@ -19,6 +19,7 @@ Natural paths should blend smoothly into their surroundings, following the exist
 | Material | Direction | Status |
 | --- | --- | --- |
 | Industrial | Existing technical tiles with restrained petrol accents | Existing |
+| Laboratory | Clean, precise technical flooring; reuse industrial flooring where suitable | New style; dedicated material if needed |
 | Residential | Warmer, quieter surfaces for civilian interiors | New |
 | Space Station | Cleaner, more refined technical surfaces | Optional |
 

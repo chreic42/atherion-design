@@ -15,6 +15,9 @@ Establish a reusable asset library and a development-only, walkable showcase for
 ## WP2 — Ground and floor materials
 Follow the [material catalog](ground-floor-materials.md). Inventory existing resources first, reuse them where suitable and consolidate shared resources without changing their approved appearance. Add missing Act I materials first, then remaining materials. Space station flooring is optional.
 
+## WP3 — Parametric architecture kit
+Follow the [architecture kit](architecture/README.md). Reuse existing modules and extend the showcase with individual modules and an assembled test room. Support independent architectural style and palette selection. Start with the existing Industrial appearance, then expand to Laboratory, Residential and Space Station as needed.
+
 ## Acceptance
 - Existing materials retain their visual appearance in gameplay.
 - Each completed material is reusable in levels and visible in the showcase.
@@ -24,4 +27,4 @@ Follow the [material catalog](ground-floor-materials.md). Inventory existing res
 - New categories can be added without redesigning the showcase.
 
 ## Out of scope
-Animated models, new bosses, full level redesign, production of structural modules and props. Exact technical implementation is delegated to development.
+Animated models, new bosses, full level redesign, production of props beyond the architecture kit. Exact technical implementation is delegated to development.
