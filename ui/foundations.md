@@ -63,7 +63,7 @@ Material Symbols Sharp, SVG, reference 24 px, weight 400, grade 0, default fill 
 
 Custom design-system icons are canonical assets in [`ui/icons`](icons/) (24 × 24 viewBox, white stroke tinted at runtime, no fill). The game consumes them through the pinned design-revision sync; do not maintain independent copies. Approved item icons are canonical assets in [`ui/icons/items`](icons/items/) (128 × 128 viewBox, light stroke tinted with the item rarity color at runtime, no fill): `chip.svg` represents component chips as an electronic IC with a chamfered corner and core, distinct from the Salvage Parts resource icon. The game sync copies them into its item icon folder; item icons not yet listed here remain game-owned until they are approved.
 
-- Credits (`credits_stack.svg`): outline of three vertically stacked coins, drawn as three elliptical coin layers (top face plus two lower coin edges) with the Material Symbols weight 400 stroke (2 px at 24 px), sharp joins. Used for the credits resource and, at control size and color, for the Sell action.
+- Credits (`credits_stack.svg`): outline of three vertically stacked coins, drawn as three evenly spaced elliptical coin layers (top face plus two lower coin edges) with the Material Symbols weight 400 stroke (2 px at 24 px), sharp joins. The visible stack matches the Salvage Parts icon's height, including the stroke. Used for the credits resource and, at control size and color, for the Sell action.
 - Salvage Parts (`salvage_parts.svg`, variant D1a): minimalist microchip with a centered 12 × 12 unit square body, two pins on each side, no internal details, 2 px stroke with rounded caps and joins. It represents the resource only; the Salvage action keeps its own icon.
 
 ## Validation and ownership
