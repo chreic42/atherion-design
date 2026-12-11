@@ -21,3 +21,18 @@ Follow [environment design](../../branding/environment-design.md). Architectural
 
 ## Showcase
 Extend the [Asset Showcase](../asset-library-showcase.md) with individual modules and a common assembled test room. Allow switching architectural style and palette independently, and compare under consistent lighting. Use actual production resources. Validate connections, scale, collisions, readability and existing appearance before expanding production.
+
+## Barriers & Partitions
+Initial scope:
+- Solid Wall: freestanding concrete or metal perimeter walls.
+- Glass Partition: transparent framed partitions.
+- Railing: safety barriers for platforms, ramps and stairs.
+- Security Gate: operable gates in perimeter walls.
+- Barricades & Bollards: road barriers and movable obstacles.
+- Energy Barrier: reuse existing force fields where suitable.
+
+Reuse existing parametric components where practical. Support configurable length, height, thickness, post spacing and material where applicable, including corners, ends and transitions. Glass transparency and active energy barriers must remain visually readable. Solid walls block movement and sight; transparent barriers block movement without obscuring sight. Projectile blocking remains open. Apply independent style and palette selection where suitable.
+
+Security Fence and Room Divider are deferred and excluded from initial scope.
+
+Extend the architecture showcase with exterior walls, gates and barriers and interior glass partitions. Demonstrate railings and energy barriers as well.
