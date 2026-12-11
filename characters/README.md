@@ -8,17 +8,17 @@ Use [the character template](template.md). Keep unresolved details explicitly op
 
 The mostly mechanical-human mining settlement introduces everyday life outside OmniX's direct command. Background inhabitants remain unnamed and non-interactive for the initial scope.
 
-- [Johann](johann.md) — mechanical-human settlement leader
-- [Hannes](hannes.md) — mechanical-human smith / fabricator
-- [Andi](andi.md) — missing mechanical-human communications and power technician
-- [Willi](willi.md) — elderly biological human who refuses mechanization for himself
+- [Johann](act-01/johann.md) — mechanical-human settlement leader
+- [Hannes](act-01/hannes.md) — mechanical-human smith / fabricator
+- [Andi](act-01/andi.md) — missing mechanical-human communications and power technician
+- [Willi](act-01/willi.md) — elderly biological human who refuses mechanization for himself
 
 Character concept art is pending; add one image next to each profile once approved.
 
 ## Recurring campaign characters
 
-- [Player](../actors/player.md)
-- [Elias Voss](elias-voss.md)
-- [Aetherion](../actors/aetherion.md)
+- [Player](../lore/actors/player.md)
+- [Elias Voss](global/elias-voss.md)
+- [Aetherion](../lore/actors/aetherion.md)
 
 Existing actor profiles remain canonical for now; extend them using the character template as needed.

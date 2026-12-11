@@ -24,7 +24,7 @@ The campaign has four acts: Mars, Europa, Earth and the space station. The centr
 
 ## Further documentation
 
-- [Campaign characters](characters/README.md)
+- [Campaign characters](../characters/README.md)
 - [Locations](locations/README.md)
 - [Campaign development](campaign/README.md)
 

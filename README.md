@@ -8,15 +8,15 @@ Shared visual references and design specifications. Production 3D assets belong 
 | --- | --- |
 | [Gameplay](gameplay/README.md) | Progression, equipment, loot, crafting and Systems UI |
 | [Campaign](lore/campaign/README.md) | Acts, questlines and campaign progression |
-| [Characters](lore/characters/README.md) | Character profiles and biographies |
+| [Characters](characters/README.md) | Character profiles and biographies |
 | [Story Bible](lore/README.md) | Narrative and worldbuilding |
-| [Actors](lore/actors/) | Factions and independent narrative actors |
+| [Actors](lore/actors) | Factions and independent narrative actors |
 | [Locations](lore/locations/README.md) | Worlds and locations |
-| [Guidelines](guidelines/) | Visual style and asset standards |
-| [Branding](branding/) | Visual identities and material palettes |
+| [Guidelines](guidelines) | Visual style and asset standards |
+| [Branding](branding) | Visual identities and material palettes |
 | [Environments](environments/README.md) | Environment concepts |
-| [Assets](assets/) | Asset references by category |
-| [Workflows](workflows/) | Design and asset creation workflows |
+| [Assets](assets) | Asset references by category |
+| [Workflows](workflows) | Design and asset creation workflows |
 
 ## Campaign and narrative
 

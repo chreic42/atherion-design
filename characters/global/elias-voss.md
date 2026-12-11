@@ -1,6 +1,6 @@
 # Elias Voss
 
-![Elias Voss](./elias-voss.png)
+![Elias Voss](elias-voss.png)
 
 ## Profile
 
@@ -54,4 +54,4 @@ Private luxury uses ivory and gold, distinct from OmniX corporate red and graphi
 
 Exact ages, birthplace, current body type, visible augmentation, extent of personality change caused by self-enhancement, and exact recovery plan.
 
-See [actor profile](../actors/elias-voss.md) and [German campaign story](../campaign/story-de.md).
+See [actor profile](../../lore/actors/elias-voss.md) and [German campaign story](../../lore/campaign/story-de.md).
