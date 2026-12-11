@@ -23,7 +23,7 @@
 ## Actions
 - Three groups in order: Q/W/E, Space, LMB/RMB (default bindings). Equal 48×48 logical px slots, 8 px within groups, 24 px between groups, 4 px chamfers. Separate by spacing, no additional group frames.
 - Preserve existing ability and dodge icons and individual colors. Overlapping bottom keycaps reflect actual bindings.
-- Ready: normal icon; active: cyan highlight; unavailable: dimmed; locked: dimmed with lock and unlock level in tooltip. Keep slot positions stable.
+- Ready: normal icon; active: cyan highlight; unavailable: dimmed; locked: use the dimmed disabled state, replacing the ability icon with a centered lock and a caption directly below it (e.g. `LVL6`, no space). Both remain inside the existing slot. Keep the keycap visible. Read the required level from progression configuration; restore the normal ability icon and state automatically when unlocked. The tooltip retains the ability description and unlock requirement. Keep slot positions stable.
 - Radial clockwise cooldown starting at 12 o'clock; dark remaining sector, thin cyan boundary and centered remaining time. Whole seconds at or above 10 seconds, one decimal below. Keycaps remain unaffected. No ready flash.
 
 ## Level and XP
