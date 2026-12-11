@@ -1,9 +1,9 @@
 {
   "width": 144,
   "height": 144,
-  "padding": 8,
-  "cut": 8,
-  "innerCut": 4,
+  "padding": "{spacing.8}",
+  "cut": "{cut.m}",
+  "innerCut": "{cut.s}",
   "anchor": "top-right",
-  "margin": 24
+  "margin": "{spacing.24}"
 }
