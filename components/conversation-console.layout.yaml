@@ -1,11 +1,12 @@
 {
   "width": 464,
-  "height": 128,
-  "padding": 16,
+  "padding": "{layout.panelPadding}",
   "portrait": 96,
-  "gap": 16,
-  "titleSize": 16,
-  "textSize": 12,
-  "cut": 8,
-  "optionalResponses": true
+  "gap": "{spacing.16}",
+  "titleSize": "{font.size.titleMedium}",
+  "textSize": "{font.size.bodySmall}",
+  "cut": "{cut.m}",
+  "optionalResponses": true,
+  "minHeight": 128,
+  "heightMode": "content"
 }
