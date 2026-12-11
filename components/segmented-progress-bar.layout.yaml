@@ -1,0 +1,10 @@
+{
+  "width": 116,
+  "height": 32,
+  "segmentWidth": 8,
+  "segmentHeight": 32,
+  "segmentGap": 4,
+  "count": 10,
+  "cut": 2,
+  "orientation": "horizontal"
+}

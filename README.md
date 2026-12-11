@@ -34,5 +34,6 @@ The Story Bible is the narrative source of truth. Implementation tickets referen
 - [Unbound identity](branding/unbound/identity.md)
 - [Environment design and material palettes](branding/environment-design.md)
 - [Asset creation workflow](workflows/asset-creation.md)
+- [UI layout specification workflow](workflows/ui-layout.md)
 
 Design work proceeds independently of v0.2 implementation.

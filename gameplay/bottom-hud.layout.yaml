@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "units": "logical-px",
+  "reference": {
+    "width": "{reference.width}",
+    "height": "{reference.height}",
+    "scale": 1.5
+  },
+  "anchor": {
+    "horizontal": "action-area-center",
+    "vertical": "bottom",
+    "margin": "{spacing.24}"
+  },
+  "surface": {
+    "width": 736,
+    "height": 140,
+    "leftShoulder": 148,
+    "rightShoulder": 164,
+    "topRise": "{spacing.32}",
+    "bottomRise": "{spacing.24}",
+    "cut": "{cut.m}",
+    "gradient": [
+      "{surface.gradientStart}",
+      "{surface.gradientEnd}"
+    ],
+    "opacity": "{surface.opacity}",
+    "stroke": "{color.outline}",
+    "strokeWidth": "{border.standard}"
+  },
+  "battery": {
+    "width": "{spacing.32}",
+    "segmentHeight": "{spacing.8}",
+    "gap": "{spacing.4}",
+    "count": 10,
+    "cut": "{cut.xs}",
+    "positions": [
+      [
+        8,
+        12
+      ],
+      [
+        696,
+        12
+      ]
+    ],
+    "empty": "{palette.surface.5}",
+    "health": "{color.health.normal}",
+    "xp": "{color.experience}"
+  },
+  "healing": {
+    "centerX": 104,
+    "y": 44,
+    "slot": "{spacing.24}",
+    "gap": "{spacing.8}",
+    "cut": "{cut.s}",
+    "previewCapacity": 6,
+    "previewAvailable": 4,
+    "rows": 2,
+    "available": "{color.feedback.success}",
+    "consumed": "{color.textDisabled}"
+  },
+  "durability": {
+    "position": [
+      92,
+      12
+    ],
+    "size": "{icon.size.m}",
+    "color": "{color.textMuted}"
+  },
+  "keycap": {
+    "height": "{spacing.16}",
+    "cut": "{cut.xs}",
+    "font": "{font.size.labelSmall}",
+    "paddingX": "{spacing.4}",
+    "overlap": "{spacing.8}",
+    "overflow": "abbreviate with full binding in tooltip",
+    "healingY": 108
+  },
+  "actions": {
+    "origin": [
+      180,
+      48
+    ],
+    "slot": "{spacing.48}",
+    "cut": "{cut.s}",
+    "gap": "{spacing.8}",
+    "groupGap": "{spacing.24}",
+    "groups": [
+      [
+        "Q",
+        "W",
+        "E"
+      ],
+      [
+        "SPACE"
+      ],
+      [
+        "LMB",
+        "RMB"
+      ]
+    ]
+  },
+  "level": {
+    "centerX": 626,
+    "y": 12,
+    "height": 28,
+    "font": "{font.size.titleLarge}"
+  },
+  "matrix": {
+    "issue": 127,
+    "origin": [
+      572,
+      48
+    ],
+    "rows": [
+      "Head",
+      "Torso",
+      "Legs",
+      "Weapon"
+    ],
+    "previewSlots": 5,
+    "chipSize": 12,
+    "chipCut": "{cut.none}",
+    "chipGap": "{spacing.4}",
+    "firmwareWidth": "{spacing.24}",
+    "firmwareGap": "{spacing.8}",
+    "firmwareCut": "{cut.xs}",
+    "rowGap": "{spacing.8}",
+    "colors": [
+      "{palette.cyan.2}",
+      "{color.feedback.warning}",
+      "{palette.surface.5}"
+    ],
+    "overflow": "derive matrix width from configured maximum; grow right shoulder outward and retain 16px XP gap"
+  },
+  "preview": {
+    "level": 37,
+    "health": 0.72,
+    "xp": 0.65,
+    "healingBinding": "TAB",
+    "occupied": [
+      3,
+      2,
+      1,
+      2
+    ],
+    "firmware": [
+      0,
+      1,
+      2,
+      2
+    ]
+  }
+}

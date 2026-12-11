@@ -1,0 +1,17 @@
+{
+  "width": 1280,
+  "height": 720,
+  "reference": [
+    1920,
+    1080
+  ],
+  "scale": 1.5,
+  "margin": 24,
+  "bottomWidth": 736,
+  "bottomHeight": 140,
+  "conversationWidth": 464,
+  "minimapSize": 144,
+  "questWidth": 224,
+  "groupWidth": 116,
+  "encounterWidth": "existing"
+}

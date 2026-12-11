@@ -1,0 +1,9 @@
+{
+  "width": 144,
+  "height": 144,
+  "padding": 8,
+  "cut": 8,
+  "innerCut": 4,
+  "anchor": "top-right",
+  "margin": 24
+}

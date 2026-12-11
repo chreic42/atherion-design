@@ -1,0 +1,9 @@
+{
+  "anchor": "top-center",
+  "width": "existing",
+  "height": "existing",
+  "cut": 8,
+  "border": 1,
+  "previewWidth": 640,
+  "previewHeight": 80
+}
