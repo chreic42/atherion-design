@@ -1,7 +1,9 @@
 {
   "anchor": "top-center",
   "maxWidth": 760,
-  "widthInset": "{spacing.16}",
+  "widthInset": "{spacing.24}",
+  "neighborClearance": "{spacing.16}",
+  "widthMode": "symmetric-clearance-about-viewport-center",
   "top": 14,
   "minHeight": 94,
   "paddingX": "{layout.panelPadding}",

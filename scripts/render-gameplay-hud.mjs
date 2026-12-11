@@ -179,9 +179,10 @@ function conversationView() {
   return size(d.width, h, markup);
 }
 
-function encounterView(viewWidth = encounter.maxWidth + 2 * encounter.widthInset) {
+function encounterView(viewWidth = encounter.maxWidth + 2 * encounter.widthInset, left = encounter.widthInset, right = viewWidth - encounter.widthInset) {
   const d = encounter;
-  const w = Math.min(d.maxWidth, viewWidth - 2 * d.widthInset);
+  const w = Math.min(d.maxWidth, 2 * Math.min(viewWidth / 2 - left, right - viewWidth / 2));
+  assert(w > 0, 'No horizontal space for a legible Encounter HUD; report to PO');
   const { headerHeight, statusLineHeight, phaseThresholds } = d.preview;
   const h = Math.max(d.minHeight, 2 * d.paddingY + headerHeight + d.healthBarHeight + statusLineHeight + 2 * d.rowGap);
   const y = d.paddingY + headerHeight + d.rowGap;
@@ -229,7 +230,7 @@ function compose(resolution, scale, talking = false) {
   const widgets = [['bottom', bx, by, b], ['minimap', mx, my, m], ['quest', qx, qy, q],
     [talking ? 'conversation' : 'group', group.margin, group.margin, talking ? conversationView() : groupView()]];
   if (!talking) {
-    const e = encounterView(w);
+    const e = encounterView(w, group.margin + groupView().width + encounter.neighborClearance, mx - encounter.neighborClearance);
     widgets.push(['encounter', (w - e.width) / 2, encounter.top, e]);
   }
 
@@ -268,7 +269,7 @@ assert.equal(reference.collisions.length, 0, 'Reference HUD has a collision');
 assert.equal(transmission.collisions.length, 0, 'Reference conversation HUD has a collision');
 write('gameplay/hud-layout.svg', 'Gameplay HUD: group, active encounter and quest; Bottom HUD contour only', reference);
 write('gameplay/hud-layout-conversation.svg', 'Gameplay HUD: transmission replaces group and hides encounter', transmission);
-write('gameplay/hud-layout-200.svg', 'Gameplay HUD at 200%: collision diagnostic; red outlines are not proposed UI', maximum);
+write('gameplay/hud-layout-200.svg', 'Gameplay HUD at 200%: centered Encounter HUD with symmetric neighbor clearance', maximum);
 write('gameplay/minimap.svg', 'Minimap: schematic terrain and placeholder marker art', minimapView());
 // Standalone text previews leave room for glyph overhang and shadows, outside the layout bounds.
 write('gameplay/quest-tracker.svg', 'Quest Tracker: wrapped example with no background', questView(), 4);
@@ -286,6 +287,7 @@ for (const resolution of resolutions) {
     for (const talking of [false, true]) {
       cases++;
       const view = compose(resolution, scale, talking);
+      assert.equal(view.collisions.length, 0, `HUD overlap at ${resolution.join('x')} @ ${scale}%`);
       if (!view.collisions.length) continue;
       conflicts++;
       console.log(`${resolution.join('x')} @ ${scale}% (${view.width}x${view.height} logical): `
