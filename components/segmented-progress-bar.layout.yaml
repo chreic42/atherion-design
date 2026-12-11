@@ -1,10 +1,14 @@
 {
   "width": 116,
   "height": 32,
-  "segmentWidth": 8,
-  "segmentHeight": 32,
-  "segmentGap": 4,
+  "segmentWidth": "{spacing.8}",
+  "segmentHeight": "{spacing.32}",
+  "segmentGap": "{spacing.4}",
   "count": 10,
-  "cut": 2,
-  "orientation": "horizontal"
+  "cut": "{cut.xs}",
+  "orientation": "horizontal",
+  "orientations": [
+    "horizontal",
+    "vertical"
+  ]
 }
