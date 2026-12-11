@@ -1,13 +1,14 @@
 {
   "width": 116,
-  "height": 188,
   "anchor": "top-left",
-  "margin": 24,
+  "margin": "{spacing.24}",
   "players": 3,
-  "nameSize": 12,
-  "gap": 4,
-  "rowGap": 16,
-  "segmentWidth": 8,
-  "segmentHeight": 32,
-  "segmentGap": 4
+  "nameSize": "{font.size.labelMedium}",
+  "gap": "{spacing.4}",
+  "rowGap": "{spacing.16}",
+  "segmentWidth": "{spacing.8}",
+  "segmentHeight": "{spacing.32}",
+  "segmentGap": "{spacing.4}",
+  "previewHeight": 176,
+  "heightMode": "content"
 }
