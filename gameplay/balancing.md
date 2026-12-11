@@ -19,7 +19,9 @@ Campaign completion targets level 30; the initial character and hardware level c
 | 2 | Resonance Strike |
 | 3 | Overhead Strike |
 | 5 | Stomp |
-| 8 | Plasma Overload |
+| 12 | Plasma Overload |
+
+Plasma Overload unlocks at level 12 in the current playtest baseline; validate pacing against the campaign.
 
 ## Hardware progression
 
