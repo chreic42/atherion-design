@@ -94,7 +94,7 @@ function batteryView(horizontal, fraction, id = 'battery') {
 const place = (id, x, y, markup) => `<g id="${id}" transform="translate(${x} ${y})">${markup}</g>`;
 
 function groupView() {
-  const rows = [['Hannes', 0.8], ['Mara', 0.34], ['Theo', 0]];
+  const rows = [['Hannes', 0.8], ['Mara with an …', 0.34], ['Theo', 0]];
   assert(rows.length === group.players);
   const health = rows.map(([, hp], i) => batteryView(true, hp, `ally-${i + 1}`));
   const { width, height } = health[0];
