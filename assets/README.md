@@ -10,3 +10,5 @@ Future categories: structural materials, structural modules, environment objects
 - [Parametric architecture kit](architecture/README.md)
 
 - [Environment objects](nature/README.md)
+
+- [Essential props](industrial/essential-props.md)

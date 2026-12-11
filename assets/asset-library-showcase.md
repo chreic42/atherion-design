@@ -31,3 +31,6 @@ Animated models, new bosses, full level redesign, production of props beyond the
 
 ## WP4 — Environment objects
 Follow the [environment object kit](nature/README.md). Inventory and reuse existing assets, prioritize Albedo rock geometry, and add individual samples plus a composed landscape to the showcase. Verify visual consistency and collision behavior. Vegetation is deferred until needed.
+
+## WP5 — Essential props
+Follow the [Early Access essential props scope](industrial/essential-props.md). Reuse existing props, prioritize loot containers and lighting, and demonstrate the assets and lighting states in the showcase. Defer extensive decorative libraries.
