@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="116" viewBox="0 0 32 116">
+<title>Vertical HP battery: critical state, reduced motion</title>
+<defs>
+  <linearGradient id="hud-surface" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#102B34"/>
+    <stop offset="1" stop-color="#050C10"/>
+  </linearGradient>
+  <linearGradient id="hud-border" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#16D9F0"/>
+    <stop offset="1" stop-color="#146474"/>
+  </linearGradient>
+</defs>
+<path d="M2 108H30L32 110V114L30 116H2L0 114V110Z" fill="#E05252"/>
+<path d="M2 96H30L32 98V102L30 104H2L0 102V98Z" fill="#173B45"/><clipPath id="battery-partial-segment"><rect x="0" y="98.4" width="32" height="5.6"/></clipPath><path d="M2 96H30L32 98V102L30 104H2L0 102V98Z" fill="#E05252" clip-path="url(#battery-partial-segment)"/>
+<path d="M2 84H30L32 86V90L30 92H2L0 90V86Z" fill="#173B45"/>
+<path d="M2 72H30L32 74V78L30 80H2L0 78V74Z" fill="#173B45"/>
+<path d="M2 60H30L32 62V66L30 68H2L0 66V62Z" fill="#173B45"/>
+<path d="M2 48H30L32 50V54L30 56H2L0 54V50Z" fill="#173B45"/>
+<path d="M2 36H30L32 38V42L30 44H2L0 42V38Z" fill="#173B45"/>
+<path d="M2 24H30L32 26V30L30 32H2L0 30V26Z" fill="#173B45"/>
+<path d="M2 12H30L32 14V18L30 20H2L0 18V14Z" fill="#173B45"/>
+<path d="M2 0H30L32 2V6L30 8H2L0 6V2Z" fill="#173B45"/>
+</svg>

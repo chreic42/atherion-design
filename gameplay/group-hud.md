@@ -1,5 +1,7 @@
 # Group HUD
 
-Top left, margin 24. Up to three other players; no local player, level or occupancy heading. Name Rajdhani semibold 12, gap 4 to horizontal HP battery, player gap 16. Battery 116×32, ten 8×32 segments, gap 4, XS cuts. Reuse health colors, partial fill, critical pulse and reduced motion. Retain recognizable downed status. Hide in solo and during conversation.
+Upper left. Show up to three other connected players in the same instance; hide when none are eligible or when [ConversationConsole](../components/conversation-console.md) is visible. No panel, local player, portrait, level or occupancy heading.
+
+Each row is a name in Rajdhani Semibold and one horizontal [SegmentedProgressBar](../components/segmented-progress-bar.md). The [layout](group-hud.layout.yaml) owns the name size and spacing; size the row from the name line box and battery, not from an independent card height. Keep each row's geometry when an ally is downed and retain recognizable SYSTEM FAILURE status. The label in the [preview](group-hud.svg) illustrates that state; it is not a new glyph specification. Verify long names against the real font in the production showcase.
 
 See [UI layout workflow](../workflows/ui-layout.md). All dimensions are logical pixels.

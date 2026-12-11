@@ -1,9 +1,10 @@
 {
-  "width": 144,
-  "height": 144,
-  "padding": "{spacing.8}",
+  "mapSize": 128,
+  "renderAspect": [6, 5],
+  "padding": "{layout.insetPaddingY}",
   "cut": "{cut.m}",
   "innerCut": "{cut.s}",
+  "border": "{border.standard}",
   "anchor": "top-right",
   "margin": "{spacing.24}"
 }

@@ -1,9 +1,13 @@
 {
-  "width": 80,
-  "height": 80,
+  "size": 80,
   "outerRadius": 36,
   "innerRadius": 25,
   "outerCount": 16,
   "innerCount": 12,
-  "coreRadius": 5
+  "coreRadius": 5,
+  "preview": {
+    "outerStroke": 3,
+    "innerStroke": 2,
+    "segmentFill": 0.65
+  }
 }

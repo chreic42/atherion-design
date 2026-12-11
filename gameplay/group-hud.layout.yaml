@@ -1,14 +1,11 @@
 {
-  "width": 116,
+  "battery": "../components/segmented-progress-bar.layout.yaml",
   "anchor": "top-left",
   "margin": "{spacing.24}",
   "players": 3,
   "nameSize": "{font.size.labelMedium}",
+  "nameLineHeight": 17,
   "gap": "{spacing.4}",
   "rowGap": "{spacing.16}",
-  "segmentWidth": "{spacing.8}",
-  "segmentHeight": "{spacing.32}",
-  "segmentGap": "{spacing.4}",
-  "previewHeight": 176,
   "heightMode": "content"
 }

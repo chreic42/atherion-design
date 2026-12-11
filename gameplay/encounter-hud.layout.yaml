@@ -1,9 +1,23 @@
 {
   "anchor": "top-center",
-  "width": "existing",
-  "height": "existing",
+  "maxWidth": 760,
+  "widthInset": "{spacing.16}",
+  "top": 14,
+  "minHeight": 94,
+  "paddingX": "{layout.panelPadding}",
+  "paddingY": 12,
+  "rowGap": 6,
+  "headerGap": 12,
+  "healthBarHeight": "{spacing.16}",
+  "nameSize": 18,
+  "valueSize": 13,
+  "statusSize": 12,
+  "statusMaxLines": 2,
   "cut": "{cut.m}",
   "border": "{border.standard}",
-  "previewWidth": 640,
-  "previewHeight": 80
+  "preview": {
+    "headerHeight": 26,
+    "statusLineHeight": 17,
+    "phaseThresholds": [0.7, 0.3]
+  }
 }

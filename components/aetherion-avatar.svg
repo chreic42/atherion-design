@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80"><title>components/aetherion-avatar — schematic preview</title><g transform="translate(40 40)" fill="none" stroke="#16D9F0"><circle r="36" stroke-width="3" stroke-dasharray="9 5"/><circle r="25" stroke-width="2" stroke-dasharray="8 5"/><circle r="5" fill="#16D9F0"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+<title>Aetherion Avatar: still frame</title>
+<defs>
+  <linearGradient id="hud-surface" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#102B34"/>
+    <stop offset="1" stop-color="#050C10"/>
+  </linearGradient>
+  <linearGradient id="hud-border" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#16D9F0"/>
+    <stop offset="1" stop-color="#146474"/>
+  </linearGradient>
+</defs>
+<g transform="translate(40 40)" fill="none" stroke="#16D9F0">
+    <circle r="36" stroke-width="3" stroke-dasharray="9.1892 4.948"/>
+    <circle r="25" stroke-width="2" stroke-dasharray="8.5085 4.5815"/>
+    <circle r="5" fill="#16D9F0"/>
+  </g>
+</svg>

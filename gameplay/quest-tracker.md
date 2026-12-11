@@ -1,5 +1,7 @@
 # Quest Tracker
 
-Bottom right, 24 px screen margin, aligned with Bottom HUD bottom edge, maximum width 224, minimum gap 16 to HUD. No frame or background. Title Rajdhani semibold 12, description Inter 11, objective Inter 11 amber, gap 4. Dark text shadow. Wrap text. No distance or MISSION heading. Fall back below minimap when space is insufficient.
+Show only while a quest is active. Anchor the right edge to the screen margin and align the bottom edge with the accepted Bottom HUD. If the full tracker cannot keep the minimum gap to the Bottom HUD, place it below the minimap, aligned to the same right edge. The [layout](quest-tracker.layout.yaml) owns the maximum width and gaps.
+
+Preserve quest and navigation behavior. Show the quest title (Rajdhani Semibold), description (Inter) and objective (Inter, semantic quest amber) with a dark text shadow. Wrap text to the column and derive height from the visible lines and gaps. No frame, background, distance or MISSION heading. The [preview](quest-tracker.svg) illustrates a wrapped description, not a line limit. Verify longer quest text in the production showcase.
 
 See [UI layout workflow](../workflows/ui-layout.md). All dimensions are logical pixels.

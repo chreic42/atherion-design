@@ -1,1 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144"><title>gameplay/minimap — schematic preview</title><path d="M8.5 0.5H135.5L143.5 8.5V135.5L135.5 143.5H8.5L0.5 135.5V8.5Z" fill="#081D24" stroke="#087F92"/><path d="M12 8H132L136 12V132L132 136H12L8 132V12Z" fill="#102B34" stroke="#087F92"/><path d="M24 96H60V48H112 M60 96V120H100" fill="none" stroke="#087F92" stroke-width="8"/><path d="M72 64l5 12-5-3-5 3Z" fill="#16D9F0"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 144 144">
+<title>Minimap: schematic terrain and placeholder marker art</title>
+<defs>
+  <linearGradient id="hud-surface" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#102B34"/>
+    <stop offset="1" stop-color="#050C10"/>
+  </linearGradient>
+  <linearGradient id="hud-border" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#16D9F0"/>
+    <stop offset="1" stop-color="#146474"/>
+  </linearGradient>
+</defs>
+<path d="M8.5 0.5H135.5L143.5 8.5V135.5L135.5 143.5H8.5L0.5 135.5V8.5Z" fill="url(#hud-surface)" fill-opacity="0.75" stroke="url(#hud-border)" stroke-width="1"/>
+<clipPath id="map-clip"><path d="M12 8H132L136 12V132L132 136H12L8 132V12Z"/></clipPath>
+<g clip-path="url(#map-clip)">
+  <path d="M12 8H132L136 12V132L132 136H12L8 132V12Z" fill="#050C10"/>
+  <svg x="8" y="8" width="128" height="128" viewBox="0 0 120 100" preserveAspectRatio="xMidYMid meet">
+    <rect width="120" height="100" fill="#102B34"/>
+    <path d="M12 80H47V34H100 M47 80V92H82" fill="none" stroke="#146474" stroke-width="8"/>
+    <path d="M92 0H120V100H110L85 79V51L92 39Z" fill="#050C10"/>
+    <path d="M60 41l9 9-9 9-9-9Z" fill="none" stroke="#568BFA" stroke-width="2"/>
+    <path d="M38 68l5 5-5 5-5-5Z" fill="#087F92"/>
+    <path d="M105 71l5 5-5 5-5-5Zm-3 2 6 6m0-6-6 6" fill="none" stroke="#E05252" stroke-width="1.5"/>
+    <path d="M77 18l5 5-5 5-5-5Z" fill="#FFAD48"/>
+  </svg>
+</g>
+<path d="M12 8H132L136 12V132L132 136H12L8 132V12Z" fill="none" stroke="#087F92" stroke-width="1"/>
+</svg>

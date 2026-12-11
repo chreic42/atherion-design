@@ -1,1 +1,43 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="116" height="188" viewBox="0 0 116 188"><title>gameplay/group-hud — schematic preview</title><text x="0" y="12" fill="#E4F0F2" font-family="Rajdhani,sans-serif" font-size="12">Hannes</text><path d="M2 16H6L8 18V46L6 48H2L0 46V18Z" fill="#16D9F0" stroke="none"/><path d="M14 16H18L20 18V46L18 48H14L12 46V18Z" fill="#16D9F0" stroke="none"/><path d="M26 16H30L32 18V46L30 48H26L24 46V18Z" fill="#16D9F0" stroke="none"/><path d="M38 16H42L44 18V46L42 48H38L36 46V18Z" fill="#16D9F0" stroke="none"/><path d="M50 16H54L56 18V46L54 48H50L48 46V18Z" fill="#16D9F0" stroke="none"/><path d="M62 16H66L68 18V46L66 48H62L60 46V18Z" fill="#16D9F0" stroke="none"/><path d="M74 16H78L80 18V46L78 48H74L72 46V18Z" fill="#16D9F0" stroke="none"/><path d="M86 16H90L92 18V46L90 48H86L84 46V18Z" fill="#16D9F0" stroke="none"/><path d="M98 16H102L104 18V46L102 48H98L96 46V18Z" fill="#16D9F0" stroke="none"/><path d="M110 16H114L116 18V46L114 48H110L108 46V18Z" fill="#102B34" stroke="none"/><text x="0" y="76" fill="#E4F0F2" font-family="Rajdhani,sans-serif" font-size="12">Mara</text><path d="M2 80H6L8 82V110L6 112H2L0 110V82Z" fill="#FFAD48" stroke="none"/><path d="M14 80H18L20 82V110L18 112H14L12 110V82Z" fill="#FFAD48" stroke="none"/><path d="M26 80H30L32 82V110L30 112H26L24 110V82Z" fill="#FFAD48" stroke="none"/><path d="M38 80H42L44 82V110L42 112H38L36 110V82Z" fill="#102B34" stroke="none"/><path d="M50 80H54L56 82V110L54 112H50L48 110V82Z" fill="#102B34" stroke="none"/><path d="M62 80H66L68 82V110L66 112H62L60 110V82Z" fill="#102B34" stroke="none"/><path d="M74 80H78L80 82V110L78 112H74L72 110V82Z" fill="#102B34" stroke="none"/><path d="M86 80H90L92 82V110L90 112H86L84 110V82Z" fill="#102B34" stroke="none"/><path d="M98 80H102L104 82V110L102 112H98L96 110V82Z" fill="#102B34" stroke="none"/><path d="M110 80H114L116 82V110L114 112H110L108 110V82Z" fill="#102B34" stroke="none"/><text x="0" y="140" fill="#E4F0F2" font-family="Rajdhani,sans-serif" font-size="12">Theo</text><path d="M2 144H6L8 146V174L6 176H2L0 174V146Z" fill="#E05252" stroke="none"/><path d="M14 144H18L20 146V174L18 176H14L12 174V146Z" fill="#102B34" stroke="none"/><path d="M26 144H30L32 146V174L30 176H26L24 174V146Z" fill="#102B34" stroke="none"/><path d="M38 144H42L44 146V174L42 176H38L36 174V146Z" fill="#102B34" stroke="none"/><path d="M50 144H54L56 146V174L54 176H50L48 174V146Z" fill="#102B34" stroke="none"/><path d="M62 144H66L68 146V174L66 176H62L60 174V146Z" fill="#102B34" stroke="none"/><path d="M74 144H78L80 146V174L78 176H74L72 174V146Z" fill="#102B34" stroke="none"/><path d="M86 144H90L92 146V174L90 176H86L84 174V146Z" fill="#102B34" stroke="none"/><path d="M98 144H102L104 146V174L102 176H98L96 174V146Z" fill="#102B34" stroke="none"/><path d="M110 144H114L116 146V174L114 176H110L108 174V146Z" fill="#102B34" stroke="none"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="199" viewBox="-4 -4 124 199">
+<title>Group HUD: downed label treatment is illustrative</title>
+<defs>
+  <linearGradient id="hud-surface" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#102B34"/>
+    <stop offset="1" stop-color="#050C10"/>
+  </linearGradient>
+  <linearGradient id="hud-border" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#16D9F0"/>
+    <stop offset="1" stop-color="#146474"/>
+  </linearGradient>
+</defs>
+<text x="0" y="8.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="12" fill="#E4F0F2">Hannes</text><g id="ally-hp-1" transform="translate(0 21)"><path d="M2 0H6L8 2V30L6 32H2L0 30V2Z" fill="#16D9F0"/>
+<path d="M14 0H18L20 2V30L18 32H14L12 30V2Z" fill="#16D9F0"/>
+<path d="M26 0H30L32 2V30L30 32H26L24 30V2Z" fill="#16D9F0"/>
+<path d="M38 0H42L44 2V30L42 32H38L36 30V2Z" fill="#16D9F0"/>
+<path d="M50 0H54L56 2V30L54 32H50L48 30V2Z" fill="#16D9F0"/>
+<path d="M62 0H66L68 2V30L66 32H62L60 30V2Z" fill="#16D9F0"/>
+<path d="M74 0H78L80 2V30L78 32H74L72 30V2Z" fill="#16D9F0"/>
+<path d="M86 0H90L92 2V30L90 32H86L84 30V2Z" fill="#16D9F0"/>
+<path d="M98 0H102L104 2V30L102 32H98L96 30V2Z" fill="#173B45"/>
+<path d="M110 0H114L116 2V30L114 32H110L108 30V2Z" fill="#173B45"/></g>
+<text x="0" y="77.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="12" fill="#E4F0F2">Mara</text><g id="ally-hp-2" transform="translate(0 90)"><path d="M2 0H6L8 2V30L6 32H2L0 30V2Z" fill="#FFAD48"/>
+<path d="M14 0H18L20 2V30L18 32H14L12 30V2Z" fill="#FFAD48"/>
+<path d="M26 0H30L32 2V30L30 32H26L24 30V2Z" fill="#FFAD48"/>
+<path d="M38 0H42L44 2V30L42 32H38L36 30V2Z" fill="#173B45"/><clipPath id="ally-2-partial-segment"><rect x="36" y="0" width="3.2" height="32"/></clipPath><path d="M38 0H42L44 2V30L42 32H38L36 30V2Z" fill="#FFAD48" clip-path="url(#ally-2-partial-segment)"/>
+<path d="M50 0H54L56 2V30L54 32H50L48 30V2Z" fill="#173B45"/>
+<path d="M62 0H66L68 2V30L66 32H62L60 30V2Z" fill="#173B45"/>
+<path d="M74 0H78L80 2V30L78 32H74L72 30V2Z" fill="#173B45"/>
+<path d="M86 0H90L92 2V30L90 32H86L84 30V2Z" fill="#173B45"/>
+<path d="M98 0H102L104 2V30L102 32H98L96 30V2Z" fill="#173B45"/>
+<path d="M110 0H114L116 2V30L114 32H110L108 30V2Z" fill="#173B45"/></g>
+<text x="0" y="146.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="12" fill="#E4F0F2">Theo</text><g id="ally-hp-3" transform="translate(0 159)"><path d="M2 0H6L8 2V30L6 32H2L0 30V2Z" fill="#173B45"/>
+<path d="M14 0H18L20 2V30L18 32H14L12 30V2Z" fill="#173B45"/>
+<path d="M26 0H30L32 2V30L30 32H26L24 30V2Z" fill="#173B45"/>
+<path d="M38 0H42L44 2V30L42 32H38L36 30V2Z" fill="#173B45"/>
+<path d="M50 0H54L56 2V30L54 32H50L48 30V2Z" fill="#173B45"/>
+<path d="M62 0H66L68 2V30L66 32H62L60 30V2Z" fill="#173B45"/>
+<path d="M74 0H78L80 2V30L78 32H74L72 30V2Z" fill="#173B45"/>
+<path d="M86 0H90L92 2V30L90 32H86L84 30V2Z" fill="#173B45"/>
+<path d="M98 0H102L104 2V30L102 32H98L96 30V2Z" fill="#173B45"/>
+<path d="M110 0H114L116 2V30L114 32H110L108 30V2Z" fill="#173B45"/></g><text x="58" y="175" dominant-baseline="central" text-anchor="middle" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#E4F0F2">SYSTEM FAILURE</text>
+</svg>

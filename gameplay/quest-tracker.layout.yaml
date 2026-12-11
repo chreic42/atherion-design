@@ -1,11 +1,12 @@
 {
-  "width": 224,
+  "maxWidth": 224,
   "anchor": "bottom-right",
   "margin": "{spacing.24}",
   "minGap": "{spacing.16}",
   "titleSize": "{font.size.labelMedium}",
+  "titleLineHeight": 17,
   "textSize": "{font.size.labelSmall}",
+  "textLineHeight": 14,
   "gap": "{spacing.4}",
-  "previewHeight": 64,
   "heightMode": "content"
 }

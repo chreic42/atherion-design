@@ -2,11 +2,15 @@
   "width": 464,
   "padding": "{layout.panelPadding}",
   "portrait": 96,
-  "gap": "{spacing.16}",
+  "portraitCut": "{cut.s}",
+  "avatar": "aetherion-avatar.layout.yaml",
+  "gap": "{layout.sectionGap}",
   "titleSize": "{font.size.titleMedium}",
+  "titleLineHeight": 21,
   "textSize": "{font.size.bodySmall}",
+  "textLineHeight": 16,
   "cut": "{cut.m}",
+  "border": "{border.standard}",
   "optionalResponses": true,
-  "minHeight": 128,
   "heightMode": "content"
 }

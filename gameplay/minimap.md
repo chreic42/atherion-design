@@ -1,5 +1,7 @@
 # Minimap
 
-Top right, 24 logical px from screen edges. Outer 144×144, padding 8, inner 128×128. M outer and S inner cuts, standard 1 px petrol outline. No title, footer or key hint. Preserve map coverage, markers and functionality; fit without distortion.
+Upper right. The [layout](minimap.layout.yaml) defines the square map inset, padding, cuts and outline; the outer size is the inset plus both sides of padding. No title, footer or key hint. Fit and center the existing 6:5 map render inside the square inset without stretching, cropping or changing camera coverage. Project markers into the fitted render bounds. Preserve the local player and quest markers, Fog of War and world map behavior.
+
+Show same-instance allies on the minimap and world map as small petrol diamonds, consistent with ally identification in Aetherion #87 and smaller than the local marker. Replace the diamond with a recognizable SYSTEM FAILURE symbol when downed. Ally markers are visible independently of Fog of War, without revealing terrain. Hide ally markers offline; no ally names, health, direction indicators or screen-edge markers. Other-instance markers remain deferred to Aetherion #115. The [preview](minimap.svg) uses schematic terrain and representative marker artwork, not production assets or positions.
 
 See [UI layout workflow](../workflows/ui-layout.md). All dimensions are logical pixels.

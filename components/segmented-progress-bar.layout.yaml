@@ -1,12 +1,6 @@
 {
-  "width": 116,
-  "height": 32,
-  "segmentWidth": "{spacing.8}",
-  "segmentHeight": "{spacing.32}",
-  "segmentGap": "{spacing.4}",
-  "count": 10,
-  "cut": "{cut.xs}",
-  "orientation": "horizontal",
+  "geometryFrom": "../gameplay/bottom-hud.layout.yaml#battery",
+  "previewOrientation": "horizontal",
   "orientations": [
     "horizontal",
     "vertical"

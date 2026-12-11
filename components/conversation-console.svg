@@ -1,1 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="464" height="128" viewBox="0 0 464 128"><title>components/conversation-console — schematic preview</title><path d="M8.5 0.5H455.5L463.5 8.5V119.5L455.5 127.5H8.5L0.5 119.5V8.5Z" fill="#081D24" stroke="#087F92"/><path d="M20 16H108L112 20V108L108 112H20L16 108V20Z" fill="#102B34" stroke="#087F92"/><g transform="translate(64 64)" fill="none" stroke="#16D9F0"><circle r="36" stroke-width="3" stroke-dasharray="9 5"/><circle r="25" stroke-width="2" stroke-dasharray="8 5"/><circle r="5" fill="#16D9F0"/></g><text x="128" y="32" fill="#16D9F0" font-family="Rajdhani,sans-serif" font-size="16">AETHERION</text><text x="128" y="56" fill="#E4F0F2" font-family="monospace,sans-serif" font-size="12">Connection established.</text><text x="128" y="72" fill="#E4F0F2" font-family="monospace,sans-serif" font-size="12">Awaiting your response. ▌</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="464" height="128" viewBox="0 0 464 128">
+<title>Conversation Console: transmission, no response area</title>
+<defs>
+  <linearGradient id="hud-surface" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#102B34"/>
+    <stop offset="1" stop-color="#050C10"/>
+  </linearGradient>
+  <linearGradient id="hud-border" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#16D9F0"/>
+    <stop offset="1" stop-color="#146474"/>
+  </linearGradient>
+</defs>
+<path d="M8.5 0.5H455.5L463.5 8.5V119.5L455.5 127.5H8.5L0.5 119.5V8.5Z" fill="url(#hud-surface)" fill-opacity="0.75" stroke="url(#hud-border)" stroke-width="1"/><path d="M20.5 16.5H107.5L111.5 20.5V107.5L107.5 111.5H20.5L16.5 107.5V20.5Z" fill="url(#hud-surface)" fill-opacity="0.75" stroke="url(#hud-border)" stroke-width="1"/><g id="aetherion-avatar" transform="translate(24 24)"><g transform="translate(40 40)" fill="none" stroke="#16D9F0">
+    <circle r="36" stroke-width="3" stroke-dasharray="9.1892 4.948"/>
+    <circle r="25" stroke-width="2" stroke-dasharray="8.5085 4.5815"/>
+    <circle r="5" fill="#16D9F0"/>
+  </g></g><text x="128" y="26.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="16" fill="#16D9F0">Aetherion</text><text x="128" y="61" dominant-baseline="central" text-anchor="start" font-family="monospace, sans-serif" font-weight="400" font-size="12" fill="#E4F0F2">Connection established.</text><text x="128" y="77" dominant-baseline="central" text-anchor="start" font-family="monospace, sans-serif" font-weight="400" font-size="12" fill="#E4F0F2">Channel is clear.</text>
+</svg>

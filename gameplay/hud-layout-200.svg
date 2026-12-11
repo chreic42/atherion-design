@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+<title>Gameplay HUD at 200%: collision diagnostic; red outlines are not proposed UI</title>
+<defs>
+  <linearGradient id="hud-surface" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#102B34"/>
+    <stop offset="1" stop-color="#050C10"/>
+  </linearGradient>
+  <linearGradient id="hud-border" x1="0" x2="1" y1="0" y2="1">
+    <stop stop-color="#16D9F0"/>
+    <stop offset="1" stop-color="#146474"/>
+  </linearGradient>
+</defs>
+<rect width="960" height="540" fill="#050C10"/>
+<g id="bottom" transform="translate(120 376)"><defs><linearGradient id="surface" x2="0" y2="1"><stop stop-color="#102B34"/><stop offset="1" stop-color="#050C10"/></linearGradient></defs><g fill-opacity="0.75">
+<path d="M8 0 H148 L180 32 H540 L572 0 H728 L736 8 V132 L728 140 H572 L548 116 H172 L148 140 H8 L0 132 V8 Z" fill="url(#surface)" stroke="#087F92" stroke-width="1"/>
+</g></g>
+<g id="minimap" transform="translate(792 24)"><path d="M8.5 0.5H135.5L143.5 8.5V135.5L135.5 143.5H8.5L0.5 135.5V8.5Z" fill="url(#hud-surface)" fill-opacity="0.75" stroke="url(#hud-border)" stroke-width="1"/>
+<clipPath id="map-clip"><path d="M12 8H132L136 12V132L132 136H12L8 132V12Z"/></clipPath>
+<g clip-path="url(#map-clip)">
+  <path d="M12 8H132L136 12V132L132 136H12L8 132V12Z" fill="#050C10"/>
+  <svg x="8" y="8" width="128" height="128" viewBox="0 0 120 100" preserveAspectRatio="xMidYMid meet">
+    <rect width="120" height="100" fill="#102B34"/>
+    <path d="M12 80H47V34H100 M47 80V92H82" fill="none" stroke="#146474" stroke-width="8"/>
+    <path d="M92 0H120V100H110L85 79V51L92 39Z" fill="#050C10"/>
+    <path d="M60 41l9 9-9 9-9-9Z" fill="none" stroke="#568BFA" stroke-width="2"/>
+    <path d="M38 68l5 5-5 5-5-5Z" fill="#087F92"/>
+    <path d="M105 71l5 5-5 5-5-5Zm-3 2 6 6m0-6-6 6" fill="none" stroke="#E05252" stroke-width="1.5"/>
+    <path d="M77 18l5 5-5 5-5-5Z" fill="#FFAD48"/>
+  </svg>
+</g>
+<path d="M12 8H132L136 12V132L132 136H12L8 132V12Z" fill="none" stroke="#087F92" stroke-width="1"/></g>
+<g id="quest" transform="translate(712 184)"><text x="0" y="8.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="12" fill="#E4F0F2" style="text-shadow: 0 1px 2px #050C10">Transfer Facility</text><text x="0" y="28" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#E4F0F2" style="text-shadow: 0 1px 2px #050C10">Restore the facility systems and locate</text><text x="0" y="42" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#E4F0F2" style="text-shadow: 0 1px 2px #050C10">the control room.</text><text x="0" y="60" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#FFAD48" style="text-shadow: 0 1px 2px #050C10">◆ Reach the control room</text></g>
+<g id="group" transform="translate(24 24)"><text x="0" y="8.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="12" fill="#E4F0F2">Hannes</text><g id="ally-hp-1" transform="translate(0 21)"><path d="M2 0H6L8 2V30L6 32H2L0 30V2Z" fill="#16D9F0"/>
+<path d="M14 0H18L20 2V30L18 32H14L12 30V2Z" fill="#16D9F0"/>
+<path d="M26 0H30L32 2V30L30 32H26L24 30V2Z" fill="#16D9F0"/>
+<path d="M38 0H42L44 2V30L42 32H38L36 30V2Z" fill="#16D9F0"/>
+<path d="M50 0H54L56 2V30L54 32H50L48 30V2Z" fill="#16D9F0"/>
+<path d="M62 0H66L68 2V30L66 32H62L60 30V2Z" fill="#16D9F0"/>
+<path d="M74 0H78L80 2V30L78 32H74L72 30V2Z" fill="#16D9F0"/>
+<path d="M86 0H90L92 2V30L90 32H86L84 30V2Z" fill="#16D9F0"/>
+<path d="M98 0H102L104 2V30L102 32H98L96 30V2Z" fill="#173B45"/>
+<path d="M110 0H114L116 2V30L114 32H110L108 30V2Z" fill="#173B45"/></g>
+<text x="0" y="77.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="12" fill="#E4F0F2">Mara</text><g id="ally-hp-2" transform="translate(0 90)"><path d="M2 0H6L8 2V30L6 32H2L0 30V2Z" fill="#FFAD48"/>
+<path d="M14 0H18L20 2V30L18 32H14L12 30V2Z" fill="#FFAD48"/>
+<path d="M26 0H30L32 2V30L30 32H26L24 30V2Z" fill="#FFAD48"/>
+<path d="M38 0H42L44 2V30L42 32H38L36 30V2Z" fill="#173B45"/><clipPath id="ally-2-partial-segment"><rect x="36" y="0" width="3.2" height="32"/></clipPath><path d="M38 0H42L44 2V30L42 32H38L36 30V2Z" fill="#FFAD48" clip-path="url(#ally-2-partial-segment)"/>
+<path d="M50 0H54L56 2V30L54 32H50L48 30V2Z" fill="#173B45"/>
+<path d="M62 0H66L68 2V30L66 32H62L60 30V2Z" fill="#173B45"/>
+<path d="M74 0H78L80 2V30L78 32H74L72 30V2Z" fill="#173B45"/>
+<path d="M86 0H90L92 2V30L90 32H86L84 30V2Z" fill="#173B45"/>
+<path d="M98 0H102L104 2V30L102 32H98L96 30V2Z" fill="#173B45"/>
+<path d="M110 0H114L116 2V30L114 32H110L108 30V2Z" fill="#173B45"/></g>
+<text x="0" y="146.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="12" fill="#E4F0F2">Theo</text><g id="ally-hp-3" transform="translate(0 159)"><path d="M2 0H6L8 2V30L6 32H2L0 30V2Z" fill="#173B45"/>
+<path d="M14 0H18L20 2V30L18 32H14L12 30V2Z" fill="#173B45"/>
+<path d="M26 0H30L32 2V30L30 32H26L24 30V2Z" fill="#173B45"/>
+<path d="M38 0H42L44 2V30L42 32H38L36 30V2Z" fill="#173B45"/>
+<path d="M50 0H54L56 2V30L54 32H50L48 30V2Z" fill="#173B45"/>
+<path d="M62 0H66L68 2V30L66 32H62L60 30V2Z" fill="#173B45"/>
+<path d="M74 0H78L80 2V30L78 32H74L72 30V2Z" fill="#173B45"/>
+<path d="M86 0H90L92 2V30L90 32H86L84 30V2Z" fill="#173B45"/>
+<path d="M98 0H102L104 2V30L102 32H98L96 30V2Z" fill="#173B45"/>
+<path d="M110 0H114L116 2V30L114 32H110L108 30V2Z" fill="#173B45"/></g><text x="58" y="175" dominant-baseline="central" text-anchor="middle" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#E4F0F2">SYSTEM FAILURE</text></g>
+<g id="encounter" transform="translate(100 14)"><path d="M8.5 0.5H751.5L759.5 8.5V86.5L751.5 94.5H8.5L0.5 86.5V8.5Z" fill="url(#hud-surface)" fill-opacity="0.75" stroke="url(#hud-border)" stroke-width="1"/><text x="16" y="25" dominant-baseline="central" text-anchor="start" font-family="sans-serif, sans-serif" font-weight="400" font-size="18" fill="#e1e3df">FACTORY WALKER</text><text x="744" y="25" dominant-baseline="central" text-anchor="end" font-family="sans-serif, sans-serif" font-weight="400" font-size="13" fill="#9aa7ac">2250 / 3000 HP</text><path d="M19 44H741L744 47V57L741 60H19L16 57V47Z" fill="#121c22" stroke="#617078"/>
+    <path d="M19 45H559.5L561.5 47V57L559.5 59H19L17 57V47Z" fill="#ce716b"/><path d="M521.6 39h8l-4 5Z" fill="#ffe6ac"/><path d="M525.6 44v16" stroke="#ffe6ac" stroke-width="3"/><path d="M230.4 39h8l-4 5Z" fill="#ffe6ac"/><path d="M234.4 44v16" stroke="#ffe6ac" stroke-width="3"/><text x="16" y="74.5" dominant-baseline="central" text-anchor="start" font-family="sans-serif, sans-serif" font-weight="400" font-size="12" fill="#9aa7ac">PHASE 1 | ARMORED</text></g>
+<rect x="792" y="24" width="68" height="85" fill="#E05252" fill-opacity="0.2" stroke="#E05252" stroke-dasharray="4 4"><title>minimap/encounter: 68 by 85 logical px overlap</title></rect>
+<rect x="100" y="24" width="40" height="85" fill="#E05252" fill-opacity="0.2" stroke="#E05252" stroke-dasharray="4 4"><title>group/encounter: 40 by 85 logical px overlap</title></rect>
+</svg>
