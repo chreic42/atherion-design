@@ -15,7 +15,7 @@ Shared visual references and design specifications. Production 3D assets belong 
 | [Guidelines](guidelines) | Visual style and asset standards |
 | [Branding](branding) | Visual identities and material palettes |
 | [Environments](environments/README.md) | Environment concepts |
-| [Assets](assets) | Asset references by category |
+| [Assets](assets/README.md) | Asset library, showcase and references |
 | [Workflows](workflows) | Design and asset creation workflows |
 
 ## Campaign and narrative

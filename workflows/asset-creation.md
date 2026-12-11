@@ -6,4 +6,4 @@
 4. Integrate into Godot and render standardized gameplay and orthographic previews.
 5. Review against references and iterate before approval.
 
-Evaluate a simple asset before scaling production. A development-only asset gallery is proposed. Keep production models in the game repository. Do not interrupt v0.2 development.
+Evaluate a simple asset before scaling production. A development-only [Asset Showcase](../assets/asset-library-showcase.md) is required for visual acceptance. Begin with ground and floor materials. Keep production models in the game repository. Do not interrupt v0.2 development.

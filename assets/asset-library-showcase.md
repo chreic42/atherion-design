@@ -1,0 +1,27 @@
+# Work Package: Asset Library & Showcase
+
+## Goal
+Establish a reusable asset library and a development-only, walkable showcase for visual acceptance under gameplay conditions.
+
+## WP1 — Showcase foundation
+- Accessible from the Developer Menu, with normal player movement and gameplay camera.
+- Clearly labeled, extensible sections for terrain and floor materials.
+- Approximately 10 × 10 m terrain samples, including representative paths and transitions.
+- Switchable daylight and artificial interior lighting.
+- Use actual shared game resources, not showcase-only copies.
+- Start with existing sand, sand paths and industrial floor tiles; preserve their appearance.
+- Keep the showcase independent of campaign progression and saves.
+
+## WP2 — Ground and floor materials
+Follow the [material catalog](ground-floor-materials.md). Inventory existing resources first, reuse them where suitable and consolidate shared resources without changing their approved appearance. Add missing Act I materials first, then remaining materials. Space station flooring is optional.
+
+## Acceptance
+- Existing materials retain their visual appearance in gameplay.
+- Each completed material is reusable in levels and visible in the showcase.
+- Terrain samples demonstrate their path variants and appropriate transitions.
+- Scale, tiling, readability and lighting can be inspected with the gameplay camera.
+- Provide gameplay screenshots for PO review.
+- New categories can be added without redesigning the showcase.
+
+## Out of scope
+Animated models, new bosses, full level redesign, production of structural modules and props. Exact technical implementation is delegated to development.
