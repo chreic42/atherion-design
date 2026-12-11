@@ -27,7 +27,7 @@
 
 Andrea is helpful, curious, and sometimes too willing to investigate a technical problem alone. The settlement depends on her to keep aging infrastructure running. As the responsible communications technician, she has the access credential needed to enter the outpost that Voss has instructed the player to reach.
 
-When the player arrives at the outpost, its access terminal points to the technician in the nearby settlement. Johann explains that Andi has gone missing at the mine. The intended story direction is to find her alive and make her return meaningful for the settlement; the precise cause of her disappearance and rescue sequence remain open.
+When the player arrives at the outpost, its access terminal points to the technician in the nearby settlement. Johann explains that Andi has gone missing at the mine. Andrea is alive and unharmed in a protected maintenance area. She identifies an automatic safety shutdown and prepares the restart while the player clears the hostile security units. After restoring power, she gives the player her access card and returns independently to the settlement, where she remains available for interaction. The security systems received new instructions of unknown origin.
 
 ## Appearance
 
@@ -35,6 +35,5 @@ Slimmer, agile mechanical chassis suited for diagnostics and maintenance rather 
 
 ## Open Questions
 
-- Why the mine malfunctioned and what precisely happened to Andi.
-- Whether her return is immediate or requires assistance.
+- Origin of the new security instructions.
 - Exact design and handling of the access card.

@@ -8,7 +8,7 @@
 | [IV](act-4-space-station.md) | Space station | Player and Aetherion cooperate to stop Voss. |
 | Endgame | Solar system | OmniX survives; self-determination remains contested. |
 
-Each act requires prerequisites for reaching the next. Consciousness transfer into prepared replacement bodies is a proposed travel mechanism; Europa may provide the only reachable remote transfer route to Earth. Equipment and progression must be retained across acts; software-based equipment is a possible explanation, not a final decision.
+Each act requires prerequisites for reaching the next. Interplanetary travel uses consciousness transfer into prepared replacement bodies. Four acts each feature three intermediate bosses and one major act boss (16 regular bosses total); optional bosses are possible. XP, levels, learned abilities and digital credits persist. At the Albedo–Europa transition physical inventory does not transfer; later-act equipment handling remains open. Europa may provide the only reachable remote transfer route to Earth.
 
 [Act I – Mars / Albedo](act-1-mars.md) defines the initial campaign outline. [Act II – Europa](act-2-europa.md) defines the research and medical campaign arc. Detailed quests, access requirements and transfer mechanics remain open.
 
