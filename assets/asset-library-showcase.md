@@ -28,3 +28,6 @@ Follow the [architecture kit](architecture/README.md). Reuse existing modules an
 
 ## Out of scope
 Animated models, new bosses, full level redesign, production of props beyond the architecture kit. Exact technical implementation is delegated to development.
+
+## WP4 — Environment objects
+Follow the [environment object kit](nature/README.md). Inventory and reuse existing assets, prioritize Albedo rock geometry, and add individual samples plus a composed landscape to the showcase. Verify visual consistency and collision behavior. Vegetation is deferred until needed.

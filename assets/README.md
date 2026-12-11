@@ -8,3 +8,5 @@ Design specifications and references for reusable game assets. Production resour
 Future categories: structural materials, structural modules, environment objects, industrial props and building assemblies. Animated assets are deferred.
 
 - [Parametric architecture kit](architecture/README.md)
+
+- [Environment objects](nature/README.md)
