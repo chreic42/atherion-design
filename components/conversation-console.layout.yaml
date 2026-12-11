@@ -12,5 +12,18 @@
   "cut": "{cut.m}",
   "border": "{border.standard}",
   "optionalResponses": true,
-  "heightMode": "content"
+  "heightMode": "content",
+  "variants": {
+    "transmission": {
+      "width": 464,
+      "anchor": "top-left"
+    },
+    "modal": {
+      "width": 640,
+      "anchor": "center",
+      "padding": "{layout.dialogPadding}",
+      "shoulderHeight": "{layout.dialogShoulderHeight}",
+      "responseAlignment": "text-column"
+    }
+  }
 }
