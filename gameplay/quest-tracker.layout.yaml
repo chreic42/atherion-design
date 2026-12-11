@@ -1,10 +1,11 @@
 {
   "width": 224,
-  "height": 64,
   "anchor": "bottom-right",
-  "margin": 24,
-  "minGap": 16,
-  "titleSize": 12,
-  "textSize": 11,
-  "gap": 4
+  "margin": "{spacing.24}",
+  "minGap": "{spacing.16}",
+  "titleSize": "{font.size.labelMedium}",
+  "textSize": "{font.size.labelSmall}",
+  "gap": "{spacing.4}",
+  "previewHeight": 64,
+  "heightMode": "content"
 }
