@@ -1,0 +1,10 @@
+{
+  "width": 224,
+  "height": 64,
+  "anchor": "bottom-right",
+  "margin": 24,
+  "minGap": 16,
+  "titleSize": 12,
+  "textSize": 11,
+  "gap": 4
+}
