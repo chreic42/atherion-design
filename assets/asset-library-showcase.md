@@ -32,6 +32,8 @@ Follow the [architecture kit](architecture/README.md). Reuse existing modules an
 Animated models, new bosses, full level redesign, production of props beyond the architecture kit. Exact technical implementation is delegated to development.
 
 ## WP4 — Environment objects
+**Status:** WP4.1 (extraction of the existing Albedo natural assets) completed and approved. WP4.2 (large rocks, rock formations, modular cliff walls and rock slopes) awaits visual design references.
+
 Follow the [environment object kit](nature/README.md). Inventory and reuse existing assets, prioritize Albedo rock geometry, and add individual samples plus a composed landscape to the showcase. Verify visual consistency and collision behavior. Vegetation is deferred until needed.
 
 ## WP5 — Essential props

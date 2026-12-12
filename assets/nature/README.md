@@ -22,6 +22,29 @@ Small decorative objects should not obstruct movement. Larger rocks and cliffs s
 ## Showcase
 Display individual assets and a composed natural landscape sample. Use production resources and demonstrate scale, material variants, combinations and collision behavior.
 
+## Status
+
+### WP4.1 — Extract existing natural assets (completed and approved)
+The existing Albedo natural assets are available as reusable, editor-editable scenes in `assets/components/nature/`, with meshes in `assets/components/nature/meshes/` and shared materials in `assets/materials/nature_*.tres`. They are demonstrated individually and in a composed landscape in the Asset Showcase. The Albedo campaign scene remains unchanged and keeps its embedded copies.
+
+| Asset | Variants | Collision |
+| --- | ---: | --- |
+| Small rocks (`rock_small_01`–`05`) | 5 | Convex |
+| Medium rocks (`rock_medium_01`–`03`) | 3 | Convex |
+| Large rock / landmark candidate (`rock_large_01`) | 1 | Convex |
+| Pebble clusters (`pebble_cluster_01`–`03`) | 3 | None |
+| Rubble strips (`rubble_strip_01`–`02`) | 2 | None |
+| Palms (`palm_01`–`05`) | 5 | Trunk only |
+| Scrub (`scrub_01`) | 1 | None |
+
+The textured sandstone is consolidated into the shared `nature_sandstone` material. Small and medium rocks, pebbles, palms, scrub and the sandstone material are approved as-is.
+
+### WP4.2 — Rock formations (planned)
+Requires visual design references from the PO before implementation.
+- Improve the large rock geometry and replace its flat colour material with textured sandstone.
+- Arrange rubble in more natural, irregular groups.
+- Add large boulders, landmark rock formations, modular cliff walls and rock slopes.
+
 ## Existing inventory
 Initial repository filename candidates (not a verified model inventory):
 - `assets/textures/world/albedo_decor_sandstone_albedo.png`
