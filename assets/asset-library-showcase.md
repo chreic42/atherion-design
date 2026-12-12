@@ -40,13 +40,16 @@ Follow the [Early Access essential props scope](industrial/essential-props.md). 
 ## WP6 — Building assemblies
 Follow the [building assembly scope](architecture/building-assemblies.md). Create four low-effort reusable templates for Acts I–III using shared architecture and essential props. Showcase the templates and representative cross-act variations, without requiring every combination.
 
-## WP7 — Industrial environment & depth
-Create one manually authored industrial test room in the showcase to evaluate visual continuation beyond playable space. Follow the [level design guidelines](../guidelines/level-design.md) and the Transfer Facility concept reference (image pending).
+## WP7 — Industrial environment
+**Status:** completed and approved (foundation, structural columns and beams, service floor, industrial pipes and background lights, demonstrated beneath the assembled industrial room in the Asset Showcase).
 
-- Elevated playable floor with visible foundation and a lower, non-playable technical environment.
-- Simple reusable supports, pipes and platforms; reuse existing assets where suitable.
-- Subdued surrounding geometry, atmospheric lighting and clear separation of playable space.
-- Evaluate with the proposed 42-degree gameplay camera and provide screenshots for PO review.
-- Preserve visibility of players, enemies, doors and adjacent routes.
+Surround the playable dungeon areas with a lightweight industrial environment that provides spatial depth and architectural context. Use the approved [industrial environment reference](industrial/industrial_environment_reference.png) as the maximum level of detail; a simpler implementation is preferred. Follow the [level design guidelines](../guidelines/level-design.md).
 
-This is a visual prototype, not a production environment kit. Defer automated placement, extensive decorative assets and campaign-wide rollout until visual acceptance. Keep the scene static and editor-visible.
+- Two levels only: the **Gameplay Level** (0 m) and the **Service Level** (initially −4 m, configurable depth).
+- One coherent environment per dungeon instead of isolated backgrounds for individual rooms. The lower floor continues beyond the playable area.
+- Visual detail, contrast and lighting stay subordinate to the playable area. Keep a clear separation between playable and non-playable space, and never obstruct the gameplay camera or combat readability.
+- Simple reusable components: foundation beneath playable floors, rectangular structural columns, horizontal and diagonal structural beams, a darker service floor based on the industrial floor, industrial pipes with occasional connection rings, and subdued warm background lights based on the wall lights.
+- Sparse supports and occasional large pipes. Reuse existing assets and materials; no new textures. Inaccessible environment components need no collision.
+- Demonstrated beneath and around the assembled industrial room in the Asset Showcase, under daylight and artificial lighting, with the 42-degree gameplay camera.
+
+Out of scope: new textures, additional underground levels, machinery, tanks, complex pipe networks, service catwalks and additional railings, animations, particles, fog and atmospheric effects, procedural environment generation and campaign scene migration. Keep the environment static and editor-visible.
