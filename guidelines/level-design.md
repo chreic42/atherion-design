@@ -13,3 +13,6 @@ These requirements apply to all campaign acts.
 Act I's Transfer Facility, Mining Complex, Communications Outpost and Transfer Station are static, editor-visible quest locations.
 
 Organize scenes into understandable groups for terrain, environment, roads, buildings, props, lighting, encounters, locations and navigation as appropriate. Exact node hierarchy and terrain technology are implementation decisions. Terrain3D is not mandated.
+
+## Incremental level design
+Follow the [Level Designer specification](../levels/README.md). Static and generated-static campaign layouts remain persistent and editor-visible; procedural runtime layouts are reserved for explicitly procedural content.

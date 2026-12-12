@@ -39,3 +39,5 @@ The Story Bible is the narrative source of truth. Implementation tickets referen
 Design work proceeds independently of v0.2 implementation.
 
 - [Level design — Editor First](guidelines/level-design.md)
+
+- [Level Designer](levels/README.md)
