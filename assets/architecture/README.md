@@ -30,7 +30,7 @@ Retain the existing 1 m layout grid and variable dimensions. The approved interi
 | Standard (default) | 2.5 m | 2.7 m |
 | Wide | 4.0 m | 4.2 m |
 
-Door width and height remain independently configurable. Larger dimensions are allowed for special rooms and industrial halls. Use one door per ordinary room connection. These defaults were visually reviewed in the interior demo with the unified 42-degree gameplay camera. Occluding wall transparency remains subject to visual tuning; test 10–15% opacity before fixing a default.
+Door width and height remain independently configurable. Larger dimensions are allowed for special rooms and industrial halls. Use one door per ordinary room connection. These defaults were visually reviewed in the interior demo with the unified 42-degree gameplay camera. Occluding walls fade to 10% opacity. Preserve the existing fade transition and opacity settings for other objects and units.
 
 ## Palette system
 Follow [environment design](../../branding/environment-design.md). Architectural styles and palettes are independent. Support primary, secondary, structural, accent, emissive and metal material roles where applicable. Neutral/Albedo, OmniX, Unbound, High Security and Neutral/Cool are candidate palettes; exact values remain open except established brand colors. Keep wear, dirt, lighting and signage independent. Do not bake faction colors into reusable geometry.
