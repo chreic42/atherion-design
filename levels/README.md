@@ -25,3 +25,6 @@ All modes share assets and gameplay components where practical. Quest dungeons m
 Define schema and validation, deterministic SVG renderer, independent layer visibility and Copilot handoff. Layers: terrain, ground, roads, environment, architecture, props, encounters, gameplay and annotations. Extend the model incrementally as real level designs require it. Full graphical HTML editing and external 3D preview are out of scope initially.
 
 The schema and renderer are not yet implemented. First target designs: Albedo overworld and Transfer Facility.
+
+## Required views
+Top View and Isometric View are equally required deterministic projections of the same YAML definition. Isometric View must match the actual gameplay camera orientation and represent terrain elevations and object heights. Preserve stable geometry and IDs across both views. Camera parameters must be verified against the game before implementation.

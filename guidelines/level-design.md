@@ -16,3 +16,6 @@ Organize scenes into understandable groups for terrain, environment, roads, buil
 
 ## Incremental level design
 Follow the [Level Designer specification](../levels/README.md). Static and generated-static campaign layouts remain persistent and editor-visible; procedural runtime layouts are reserved for explicitly procedural content.
+
+## Camera-aware layout and world boundaries
+Design for the actual gameplay camera. Keep players, enemies, NPCs and interactable objects visible during normal gameplay. Place tall buildings and rocks preferentially behind or beside playable areas, leaving the foreground open. Existing occluder transparency is a fallback, not a normal layout strategy. For Albedo, terrain should generally rise toward screen top/left and descend toward screen bottom/right. Prefer rising rock walls at rear boundaries and descending cliffs at foreground boundaries. All playable boundaries must prevent unintended traversal; visual terrain may extend beyond them. Verify visibility and navigation in Godot, especially in the settlement and combat areas.
