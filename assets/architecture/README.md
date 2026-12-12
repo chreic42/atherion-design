@@ -14,7 +14,23 @@ Extend the existing parametric walls, floors, automatic sliding doors and ramps 
 ## Modules
 Reuse walls, floors, automatic doors and ramps. Extend the kit with open passages, windows, railings, stairs, roofs/ceilings and supports as needed. Low walls and platforms should reuse existing parametric components where suitable. Share geometry across styles where practical; allow distinct geometry when the style requires it.
 
-Retain the existing 1 m layout grid and variable dimensions. Current generator values are 3.8 m wall height, 0.7 m wall thickness, 0.45 m floor thickness and commonly 4–5 m door spans. The standalone wall scene defaults to 4.2 m height; investigate before standardizing. These are existing reference values, not mandatory dimensions for every building.
+Retain the existing 1 m layout grid and variable dimensions. The approved interior defaults below supersede the historical wall and door dimensions. Floor thickness remains 0.45 m as an existing reference.
+
+## Approved interior dimensions
+| Element | Default |
+| --- | --- |
+| Wall height | 2.5 m |
+| Wall thickness | 0.4 m |
+| Door height including frame | Matches wall height |
+| Door depth | 0.28 m |
+
+| Door variant | Clear opening | Frame width |
+| --- | --- | --- |
+| Narrow (minimum) | 1.8 m | 2.0 m |
+| Standard (default) | 2.5 m | 2.7 m |
+| Wide | 4.0 m | 4.2 m |
+
+Door width and height remain independently configurable. Larger dimensions are allowed for special rooms and industrial halls. Use one door per ordinary room connection. These defaults were visually reviewed in the interior demo with the unified 42-degree gameplay camera. Occluding wall transparency remains subject to visual tuning; test 10–15% opacity before fixing a default.
 
 ## Palette system
 Follow [environment design](../../branding/environment-design.md). Architectural styles and palettes are independent. Support primary, secondary, structural, accent, emissive and metal material roles where applicable. Neutral/Albedo, OmniX, Unbound, High Security and Neutral/Cool are candidate palettes; exact values remain open except established brand colors. Keep wear, dirt, lighting and signage independent. Do not bake faction colors into reusable geometry.
