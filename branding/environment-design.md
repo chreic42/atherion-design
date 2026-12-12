@@ -18,3 +18,6 @@ Separate geometry, material palette, lighting, branding and wear. Reuse the same
 Cyan/petrol technical displays are a possible shared visual element. The four laboratory variants demonstrate the same room and equipment with different palettes. They are exploratory references, not fixed act assignments. An OmniX laboratory can exist on Mars, and repurposed facilities can mix palettes and branding.
 
 Exact palette values (except established corporate identity colors), act assignments, material implementation and asset details will be refined during production.
+
+## Architectural styles
+Industrial, Laboratory, Residential and Space Station are independent of palette selection. See the [parametric architecture kit](../assets/architecture/README.md). Neutral/Cool is an additional candidate palette for research and spaceflight; exact colors remain open.

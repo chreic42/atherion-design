@@ -1,0 +1,34 @@
+schema_version: 1
+source:
+  decision: "PO approved unified gameplay camera, 2026-12-12"
+  verification: "Visual playtest screenshots reviewed; exact runtime parameters not independently verified"
+projection:
+  type: perspective
+  keep_aspect: KEEP_HEIGHT
+  vertical_fov_deg: 35
+  reference_viewport_px: [1600, 900]
+  world_up: [0, 1, 0]
+  aim: player_body_origin
+  floor_below_body_origin_m: 0.9
+zoom:
+  default: 1.0
+  minimum: 0.30
+  maximum: 1.35
+  wheel_step: 0.10
+  meaning: vertical_fov_multiplier
+profiles:
+  shared_gameplay_default:
+    distance_m: 20
+    offset_xyz_m: [10.509651, 13.382612, 10.509651]
+    rotation_xyz_deg: [-42, 45, 0]
+    scope: all_gameplay_levels
+screen_directions_world_xyz:
+  top: [-0.707107, 0, -0.707107]
+  bottom: [0.707107, 0, 0.707107]
+  left: [-0.707107, 0, 0.707107]
+  right: [0.707107, 0, -0.707107]
+preview:
+  settled_camera: true
+  ignore_transient_shake_and_follow_lag: true
+  default_overworld_profile: shared_gameplay_default
+  note: "Use the same profile indoors and outdoors. Use a selectable player anchor for exact gameplay framing. No level-specific overrides."

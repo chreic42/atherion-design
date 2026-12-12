@@ -1,6 +1,6 @@
 # Hannes
 
-<!-- Character concept artwork pending. -->
+![Hannes](./hannes.png)
 
 ## Profile
 
@@ -31,7 +31,7 @@ He treats the player first as an unfamiliar customer and eventually as someone w
 
 ## Appearance
 
-Stocky, powerful but nonmilitary mechanical body with practical tool mounts, visible repair panels and muted orange/amber accents. Heavy working limbs distinguish him from Andi's slender service chassis and Johann's more restrained silhouette. Concept artwork to be added.
+Stocky, powerful but nonmilitary mechanical body with practical tool mounts, visible repair panels and muted orange/amber accents. Heavy working limbs distinguish him from Andi's slender service chassis and Johann's more restrained silhouette.
 
 ## Open Questions
 

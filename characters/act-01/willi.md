@@ -1,6 +1,6 @@
 # Willi
 
-<!-- Character concept artwork pending. -->
+![Willi](./willi.png)
 
 ## Profile
 
@@ -33,7 +33,7 @@ Potential tone reference, not approved dialogue: “Hannes says I need new knees
 
 ## Appearance
 
-Clearly elderly biological man with grey beard, weather-beaten face, practical sun-worn work clothes and old boots. Grounded silhouette contrasting with the mechanical inhabitants; no cartoonish caricature. Concept artwork to be added.
+Clearly elderly biological man with grey beard, weather-beaten face, practical sun-worn work clothes and old boots. Grounded silhouette contrasting with the mechanical inhabitants; no cartoonish caricature.
 
 ## Open Questions
 

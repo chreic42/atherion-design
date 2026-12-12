@@ -2,67 +2,91 @@
 
 ## Overview
 
-The player awakens, learns the core gameplay systems, encounters everyday life on Mars and gains trust in the Operator. The act ends with access to Europa. Target playtime: approximately 80–125 minutes for the main route (provisional).
+The player seeks answers about their transfer into a mechanical combat body and relies on the Operator for survival. Returning to a biological body is not a goal. Voss earns the player's trust while concealing his intentions. Aetherion initially does not know the player exists.
 
-| Section | Location | Main objective |
-| --- | --- | --- |
-| A | Transfer Facility | Escape the facility and defeat the first intermediate boss. |
-| B | Albedo desert | Reach the village through several combat encounters. |
-| C | Village / Hannes and engineer | Learn the equipment economy. |
-| D | Abandoned mining tunnels | Meet an Unbound sympathizer and collect medicinal cave fungi. |
-| E | Mining complex | Rescue a missing miner and restore contact with the Operator. |
-| F | Abandoned transfer station | Defeat the act boss and unlock travel to Europa. |
+Target main-route playtime: 75–110 minutes (provisional).
+
+## World layout
+
+A roughly square, explorable desert region with the mining settlement at its center.
+
+| Position | Location |
+| --- | --- |
+| Northwest | Transfer Facility |
+| Northeast | Communications Outpost |
+| Center | Mining Settlement |
+| Southwest | Mining Complex |
+| Southeast | Transfer Station |
+
+Story prerequisites gate access to relevant interiors. Shortcuts reduce backtracking; exact distances and layouts remain open.
 
 ## A – Transfer Facility
 
-Retain the existing awakening, combat introduction and encounter with Aetherion. The Operator provides guidance and appears trustworthy. An intermediate boss concludes the facility section.
+The player awakens in a mechanical combat body in the reconfiguration bay. The Operator communicates through local infrastructure, explains the transfer and claims this was the only available body. In reality Voss deliberately selected it. Security systems attack the player; Voss describes this as a malfunction and guides the escape.
 
-## B – Albedo desert
+Defeat the flying security drone (boss 1). Before departure, Voss supplies the communications outpost coordinates. Contact is lost outside the facility.
 
-Travel through the desert to the village, with enemy groups, exploration and abandoned industrial equipment. Contact with the Operator is interrupted outside the facility, potentially due to poor network coverage.
+## B – Communications Outpost (first visit)
 
-## C – Hannes, engineer and equipment
+Reach the outpost. Its external terminal reports that the station is operational but requires an access card. It identifies the responsible technician, Andrea, and provides the settlement coordinates. The player cannot enter yet.
 
-Meet Hannes, the village smith/fabricator. A short introductory quest chain teaches loot collection, selling, repair and salvage at Hannes, and hardware upgrades at the engineer. Tasks may involve collecting machine parts or defeating enemies. Previously collected items should count where applicable. Exact quest order and quantities remain open.
+## C – Mining Settlement
 
-## D – Medical supplies
+The former mining colony is largely self-reliant. Most residents are mechanical humans. The settlement is neither an organized resistance base nor explicitly loyal to OmniX.
 
-Meet a human in a biological body who provides medical care and sympathizes with Unbound. The character introduces the movement through practical mutual aid rather than political exposition. Whether the character was naturally born remains open.
+- [Johann](../../characters/act-01/johann.md): settlement leader. Explains that Andrea disappeared while investigating power disruptions at the mine.
+- [Hannes](../../characters/act-01/hannes.md): fabricator; trade, repair and salvage.
+- [Willi](../../characters/act-01/willi.md): elderly biological human who deliberately refuses mechanization; optional conversation.
+- [Andrea (Andi)](../../characters/act-01/andrea.md): communications and power technician.
+- Other residents are unnamed ambient characters without dialogue.
 
-Collect medicinal cave fungi in a small procedurally generated abandoned mining tunnel. This introduces dungeon exploration and collection objectives with relatively few enemies and no mandatory boss. No separate greenhouse environment is required.
+Johann and the player share an interest in finding Andrea: the settlement needs its power supply restored, and the player needs her access card. Hannes and Willi are independent of mandatory quest progression.
 
-## E – Missing miner
+## D – Mining Complex
 
-Rescue a missing or injured miner in a second, larger procedural mining dungeon. The miner may inhabit a damaged mechanical body. Industrial mining machinery and security drones provide combat encounters; a miniboss is optional.
+The active mine supplies power to the settlement. Automated security units have become hostile. Find Andrea alive and unharmed in a protected maintenance area. She has identified an automatic safety shutdown and cannot complete her work while the security units block access.
 
-Restoring an old network node is the proposed narrative bridge to renewed contact with the Operator. Exact rescue and communication mechanics remain open.
+Andrea prepares the restart while the player secures the central power facility and defeats the heavy industrial security robot (boss 2). Andrea restores power. No escort mission is required.
 
-## F – Abandoned transfer station
+The security systems are technically functional but have received new instructions of unknown origin. This is the first subtle contradiction of Voss's malfunction explanation. The actual source remains undisclosed.
 
-The Operator directs the player to an abandoned interplanetary transfer station as the route to Europa. The station combines communications and transfer infrastructure. Its history and reason for abandonment remain open.
+Andrea gives the player her communications access card and returns independently to the settlement, where she remains available for interaction.
 
-Defeat the act boss, potentially a heavy autonomous OmniX security mech, and restore the connection to Europa. The exact travel mechanism remains open; consciousness transfer into a prepared replacement body is the current proposal. Equipment and progression are retained.
+## E – Communications Outpost (second visit)
 
-## Optional side quest – Lost Shipment
+Use Andrea's access card, enter the compact station and defeat its stationary defense system (boss 3). Restore contact with Voss.
 
-Hannes asks the player to recover valuable spare parts or equipment from a third procedural mining dungeon. An optional heavy mining-machine miniboss and a free equipment upgrade as a reward are proposed. This dungeon is not required for campaign progression.
+Voss attributes the incidents to a potentially compromised AI and introduces the name Aetherion. He claims it is no longer under his control and poses a danger. He directs the player to Europa, supplies the Transfer Station coordinates and access credentials, and explains that a receiving body is prepared there.
 
-## Dungeon design
+The activated outpost enables ongoing Operator communication outside the station.
 
-Reuse a shared modular mining environment for all three dungeons. Vary size, lighting, decoration, enemy density and objectives rather than introducing separate environment asset sets.
+## F – Transfer Station
 
-| Dungeon | Size | Objective | Required |
-| --- | --- | --- | --- |
-| Abandoned tunnel | Small | Collect medicinal fungi | Yes |
-| Mining complex | Medium | Rescue miner | Yes |
-| Abandoned mine | Medium | Recover shipment | No |
+Enter with Voss's credentials. Fight through automated security and defeat the advanced humanoid combat droid guarding the transfer chamber (boss 4, act boss). It should feel like a peer of the player's combat body.
 
-Fixed seeds are a proposed way to keep campaign dungeon layouts reproducible for quests, balancing and playtests. Repeatable dungeons may use random seeds. Exact generation, persistence and multiplayer behavior remain implementation details.
+Allow the player to return to the settlement before committing to the transfer; a direct shortcut is proposed. Warn explicitly that physical inventory will not transfer. The player may sell or salvage items beforehand.
+
+Transfer the player's consciousness to a prepared mechanical combat body on Europa. The old body is deactivated. Fade to black and transition to Act II.
+
+## Progression and transfer
+
+- XP, levels, level-gated abilities and digital credits persist.
+- Physical inventory does not transfer; Europa provides a new body and basic supplies.
+- Albedo supports loot, inventory, healing charges, trading, salvage and repairs.
+- Chip installation and firmware upgrades are unavailable on Albedo: Hannes lacks the specialization for advanced combat bodies. Introduce these systems through a specialist on Europa.
+- Exact hardware progression and transfer rules for later acts remain to be defined.
+
+## Boss structure
+
+| Boss | Location | Design direction |
+| --- | --- | --- |
+| 1 | Transfer Facility | Flying security drone; introductory mechanics |
+| 2 | Mining Complex | Heavy industrial security robot; armor and ground attacks |
+| 3 | Communications Outpost | Stationary defense system; ranged attacks and area control |
+| 4 | Transfer Station | Advanced humanoid combat droid; mobile, player-like combat |
+
+Three intermediate bosses and one larger act boss. Detailed names, mechanics and encounter layouts remain open.
 
 ## Open details
 
-Quest names, NPC identity, dialogue, enemy composition, rewards, exact layouts, dungeon seeds, boss designs, station history and transfer mechanics will be refined later. This outline defines the initial scope, not implementation requirements.
-
-## Village progression services (3D body configuration)
-
-In questline 1.C, Hannes introduces repair and salvage. A new hardware/software engineer introduces permanent hardware upgrades, chip installation, fusion and firmware configuration. A first-chip tutorial quest is a possible introduction. The engineer's name and exact quest details remain open. See [Equipment system](../../gameplay/equipment-system.md) and [Systems UI](../../gameplay/systems-ui.md). This replaces any classical equipment replacement or skill-tree progression assumptions.
+Exact dialogue, memory loss details, security instruction origin, optional quests, rewards, dungeon layouts, station history, transfer UI and later-act inventory handling. Earlier mandatory medicinal fungi, missing miner and Albedo upgrade tutorial concepts are superseded by this outline.
