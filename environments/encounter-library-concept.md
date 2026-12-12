@@ -2,7 +2,7 @@
 
 Status: discussion checkpoint, not an approved production specification.
 
-Coordinate enemy families, modular buildings and procedural dungeon assets through encounter design. Reuse geometry across palettes and locations.
+Coordinate enemy families, modular buildings and procedural dungeon assets through encounter design. Reuse geometry across locations and factions.
 
 ## Proposed kits
 

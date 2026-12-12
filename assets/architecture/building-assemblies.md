@@ -11,7 +11,7 @@ Keep production effort low. Create four reusable building templates for Acts Iâ€
 
 Examples are illustrative, not mandatory campaign locations.
 
-Compose buildings from the [parametric architecture kit](README.md). Support variable dimensions, independent architectural styles and palettes, and reuse of essential props. Differentiate locations through materials, lighting, surroundings and signage rather than unique geometry. Start with one reusable template per type.
+Compose buildings from the [parametric architecture kit](README.md). Support variable dimensions, independent architectural styles, and reuse of essential props. Differentiate locations through materials, lighting, surroundings and signage rather than unique geometry. Start with one reusable template per type.
 
 Only provide accessible interiors where gameplay requires them. Keep furnishings minimal. Small accessible buildings remain in the exterior level, with roofs hidden when needed for gameplay visibility. Larger dungeons remain separate instances. Special facilities can extend these templates where necessary.
 

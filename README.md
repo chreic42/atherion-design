@@ -13,7 +13,7 @@ Shared visual references and design specifications. Production 3D assets belong 
 | [Actors](lore/actors) | Factions and independent narrative actors |
 | [Locations](lore/locations/README.md) | Worlds and locations |
 | [Guidelines](guidelines) | Visual style and asset standards |
-| [Branding](branding) | Visual identities and material palettes |
+| [Branding](branding) | Visual identities, environment materials and branding |
 | [Environments](environments/README.md) | Environment concepts |
 | [Assets](assets/README.md) | Asset library, showcase and references |
 | [Workflows](workflows) | Design and asset creation workflows |
@@ -32,7 +32,7 @@ The Story Bible is the narrative source of truth. Implementation tickets referen
 - [Aetherion identity](branding/aetherion/identity.md)
 - [OmniX identity](branding/omnix/identity.md)
 - [Unbound identity](branding/unbound/identity.md)
-- [Environment design and material palettes](branding/environment-design.md)
+- [Environment design, materials and branding](branding/environment-design.md)
 - [Asset creation workflow](workflows/asset-creation.md)
 - [UI layout specification workflow](workflows/ui-layout.md)
 

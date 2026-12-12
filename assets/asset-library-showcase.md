@@ -16,7 +16,9 @@ Establish a reusable asset library and a development-only, walkable showcase for
 Follow the [material catalog](ground-floor-materials.md). Inventory existing resources first, reuse them where suitable and consolidate shared resources without changing their approved appearance. Add missing Act I materials first, then remaining materials. Space station flooring is optional.
 
 ## WP3 — Parametric architecture kit
-Follow the [architecture kit](architecture/README.md). Reuse existing modules and extend the showcase with individual modules and an assembled test room. Support independent architectural style and palette selection. Start with the existing Industrial appearance, then expand to Laboratory, Residential and Space Station as needed.
+Follow the [architecture kit](architecture/README.md). Reuse existing modules and extend the showcase with individual modules and an assembled test room. Architectural styles define their own materials and colours; branding and markings are separate placeable elements. Start with the Industrial style (modular Left–Center–Right walls, windows, wall attachments and railings from external source textures), then expand to Laboratory, Residential and Space Station as needed. A Signage & Branding row shows the same neutral industrial wall as Neutral Industrial, OmniX Facility and Mining Facility, using separately placed logos, signs, directional signs and colour stripes with panel-aware placement.
+
+**Status:** Industrial Architecture Kit completed and approved (walls, low walls, windows, wall attachments, railings, ramps, platforms, doors, passages, signage and branding). Laboratory, Residential and Space Station styles remain planned.
 
 ## Acceptance
 - Existing materials retain their visual appearance in gameplay.

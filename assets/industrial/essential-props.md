@@ -10,4 +10,4 @@ Reuse existing props first. Limit new assets to gameplay, quests, orientation, c
 
 Mining dungeon: use lighting to support atmosphere and navigation. Emergency lighting before power restoration and regular lighting afterward are a proposed quest presentation.
 
-Defer extensive furniture, laboratory equipment, production machinery, pipe/cable kits and decorative props. Existing assets remain usable. Use shared palettes where appropriate. Showcase the essential assets and lighting states using production resources.
+Defer extensive furniture, laboratory equipment, production machinery, pipe/cable kits and decorative props. Existing assets remain usable. Use the materials of the respective architectural style where appropriate. Showcase the essential assets and lighting states using production resources.
