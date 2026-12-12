@@ -37,3 +37,14 @@ Follow the [Early Access essential props scope](industrial/essential-props.md). 
 
 ## WP6 — Building assemblies
 Follow the [building assembly scope](architecture/building-assemblies.md). Create four low-effort reusable templates for Acts I–III using shared architecture and essential props. Showcase the templates and representative cross-act variations, without requiring every combination.
+
+## WP7 — Industrial environment & depth
+Create one manually authored industrial test room in the showcase to evaluate visual continuation beyond playable space. Follow the [level design guidelines](../guidelines/level-design.md) and the Transfer Facility concept reference (image pending).
+
+- Elevated playable floor with visible foundation and a lower, non-playable technical environment.
+- Simple reusable supports, pipes and platforms; reuse existing assets where suitable.
+- Subdued surrounding geometry, atmospheric lighting and clear separation of playable space.
+- Evaluate with the proposed 42-degree gameplay camera and provide screenshots for PO review.
+- Preserve visibility of players, enemies, doors and adjacent routes.
+
+This is a visual prototype, not a production environment kit. Defer automated placement, extensive decorative assets and campaign-wide rollout until visual acceptance. Keep the scene static and editor-visible.
