@@ -1,0 +1,47 @@
+schema_version: 1
+source:
+  checkout: "Local v0.2 HEAD ab8dc8b"
+  verification: "Copilot read-only source inspection and ray-plane calculation; not runtime verified"
+  files:
+    - core/gameplay_runtime.tscn
+    - features/camera/IsometricCamera.cs
+    - world/testing/GeneratedLevelTest.cs
+    - core/CampaignDirector.cs
+    - project.godot
+projection:
+  type: perspective
+  keep_aspect: KEEP_HEIGHT
+  vertical_fov_deg: 35
+  reference_viewport_px: [1600, 900]
+  world_up: [0, 1, 0]
+  aim: player_body_origin
+  floor_below_body_origin_m: 0.9
+zoom:
+  default: 1.0
+  minimum: 0.30
+  maximum: 1.35
+  wheel_step: 0.10
+  meaning: vertical_fov_multiplier
+profiles:
+  shared_gameplay_default:
+    offset_xyz_m: [10, 12, 10]
+    rotation_xyz_deg: [-40.316, 45, 0]
+    ground_footprint_m: {top_width: 35.57, bottom_width: 16.30, depth: 22.55}
+    ground_footprint_area_m2: 584.68
+  transfer_facility_and_1_1_playtest:
+    offset_xyz_m: [7, 17, 7]
+    rotation_xyz_deg: [-59.787, 45, 0]
+    ground_footprint_m: {top_width: 28.44, bottom_width: 19.62, depth: 15.64}
+    ground_footprint_area_m2: 375.92
+screen_directions_world_xyz:
+  top: [-0.707107, 0, -0.707107]
+  bottom: [0.707107, 0, 0.707107]
+  left: [-0.707107, 0, 0.707107]
+  right: [0.707107, 0, -0.707107]
+preview:
+  settled_camera: true
+  ignore_transient_shake_and_follow_lag: true
+  default_overworld_profile: shared_gameplay_default
+  transfer_facility_profile: transfer_facility_and_1_1_playtest
+  note: "Overworld profile is a design default pending level-specific verification. Use a selectable player anchor for exact gameplay framing."
+known_issue: "Direct level reload may restore outgoing camera offset after incoming override; reported by Copilot, not runtime verified."

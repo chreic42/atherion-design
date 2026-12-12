@@ -28,3 +28,6 @@ The schema and renderer are not yet implemented. First target designs: Albedo ov
 
 ## Required views
 Top View and Isometric View are equally required deterministic projections of the same YAML definition. Isometric View must match the actual gameplay camera orientation and represent terrain elevations and object heights. Preserve stable geometry and IDs across both views. Camera parameters must be verified against the game before implementation.
+
+## Gameplay camera reference
+Use [camera profiles](camera-profiles.yaml) for perspective previews. Distinguish whole-level overview from exact gameplay framing at a selectable player anchor. Screen top/left correspond generally to negative X; screen bottom/right to positive X. Verify local occlusion in gameplay.
