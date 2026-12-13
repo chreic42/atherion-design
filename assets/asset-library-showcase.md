@@ -63,6 +63,10 @@ mining example.
 ## WP6 â€” Building assemblies
 Follow the [building assembly scope](architecture/building-assemblies.md). Create four low-effort reusable templates for Acts Iâ€“III using shared architecture and essential props. Showcase the templates and representative cross-act variations, without requiring every combination.
 
+**Status:** WP6.0 and WP6.1 are completed and approved for all four buildings. The separate `scenes/showcase_buildings.tscn` shows the Habitat (6 x 8 m), Workshop (10 x 12 m), Storage (8 x 12 m) and Technical Building (6 x 6 m) and the three access modes: Closed, Accessible (local smooth roof fade) and Separate Instance. The Props Showcase and campaign scenes are unchanged; the Asset Showcase branding stripes now render as painted surfaces. See [implementation status](architecture/building-assemblies.md#wp6-implementation-status).
+
+**WP6.1 / WP6.0:** all four buildings follow the approved [Industrial Outpost exterior](architecture/exterior_buildings_reference.png) of the Workshop prototype: cladding, straight 2.5 m vertical walls, a roof assembly that fades as one unit to exactly 0 or 1 (chamfered profiled roof and trim, upper walls, upper frames, ceiling light housings), and bevelled anthracite structural frames whose legs fade with their wall. Painted is the standard Colour Stripe appearance. See [WP6.1](architecture/building-assemblies.md#wp61-industrial-outpost-exterior).
+
 ## WP7 â€” Industrial environment
 **Status:** completed and approved (foundation, structural columns and beams, service floor, industrial pipes and background lights, demonstrated beneath the assembled industrial room in the Asset Showcase).
 
