@@ -39,6 +39,15 @@ Use the [environment object kit](nature/README.md) in campaign levels. The docum
 ## WP5 — Essential props
 Follow the [Early Access essential props scope](industrial/essential-props.md). Reuse existing props, prioritize loot containers and lighting, and demonstrate the assets and lighting states in the showcase. Defer extensive decorative libraries.
 
+**Status:** WP5.1 (Loot & Cargo Containers) completed and approved in the separate
+`scenes/showcase_props.tscn`: small cargo crate, large cargo container, equipment
+case, and the loot container in closed (cyan lit) and open (unlit) states.
+The approved industrial concepts/material references drive the reusable kit.
+Old placeholder samples are removed; spacious technical-equipment and lighting
+bays remain reserved. The original Asset Showcase and campaign scenes stay
+unchanged. No loot distribution, inventory integration or WP5.2 work is included;
+WP5.2 (Terminals & Technical Equipment) concepts are reviewed before implementation.
+
 ## WP6 — Building assemblies
 Follow the [building assembly scope](architecture/building-assemblies.md). Create four low-effort reusable templates for Acts I–III using shared architecture and essential props. Showcase the templates and representative cross-act variations, without requiring every combination.
 
