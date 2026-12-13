@@ -1,21 +1,13 @@
 # Death and respawn
 
-Death does not remove XP, levels, credits, inventory, chips, firmware or quest progress. Final death reduces hardware condition by 10 percentage points; successful co-op revival causes no death-related wear. See the future maintenance specification for detailed wear rules.
+## v0.2 recovery rules
 
-## Checkpoints
+At zero HP show SYSTEM FAILURE with a Reboot action. The incapacitated player cannot move, fight or use healing kits. Camera control remains available. Reboot is individual and host-authoritative in co-op. Other players continue playing, even if all players are incapacitated. No countdown, ally revival, spectator phase or automatic party reset.
 
-Automatically activate Recovery Stations at area entrances, settlements and hubs, dungeon entrances, major dungeon sections and before act bosses. Do not place checkpoints after every enemy group.
+Each instance defines a fixed respawn point: Transfer Facility starting area, Albedo village, dungeon entrance. Future instances define their own point. No checkpoint activation is required.
 
-## Solo
+Reboot restores full HP and at least two healing kits, and reduces hardware condition by 10 percentage points, clamped to zero. Preserve XP, levels, credits, inventory, chips, firmware and quest progress. Do not reset enemies, bosses, encounters or world interactions. Uncollected loot follows normal expiry.
 
-At death show SYSTEM FAILURE, the hardware wear consequence and a RESPAWN button. Respawn at the last activated checkpoint with full health. Reset the failed encounter completely; completed encounters remain completed.
+Offline and co-op use the same recovery rules. Shared travel also brings incapacitated players to the destination and restores them according to the normal recovery rules (#82/#84).
 
-## Co-op
-
-At zero HP enter Downed for up to 30 seconds. Downed players cannot fight or use abilities. Another player can revive them in 3 seconds, restoring 30% health. On timeout, enter spectator mode and apply final-death wear. If surviving players win, restore dead players after the encounter. If all players are downed or dead, the encounter fails and the group respawns at the checkpoint; apply final-death wear once per defeated player. No repeated respawning into an ongoing boss fight.
-
-## World state
-
-Reset failed encounters, including boss health and phase. Preserve completed encounters, opened doors, quest progress and collected loot. Uncollected loot follows normal despawn rules. Do not grant already received one-time rewards again after a reset.
-
-Campaign respawns are unlimited. Expedition-specific revival limits may be considered later. Exact spectator controls, post-victory restoration health and checkpoint presentation remain open.
+Ally revival is an optional future concept, not a release requirement.

@@ -69,7 +69,7 @@ Overhead Strike stuns; Stomp provides area control. Validate animation timing an
 
 ## Open balancing work
 
-Open design details: exact quest rewards, loot probabilities and yields, repair costs, firmware numerical effects, co-op participation and remaining respawn details, and expedition scaling and rewards. All defined numerical baselines require playtest validation.
+Open design details: exact quest rewards, loot probabilities and yields, repair costs, firmware numerical effects, and expedition scaling and rewards. All defined numerical baselines require playtest validation.
 
 
 ## XP progression
@@ -111,7 +111,7 @@ No automatic enemy level scaling during the campaign.
 | 7–9 | 25% |
 | 10+ | 10% |
 
-Quest XP is unaffected by level differences. Each eligible co-op participant receives full applicable enemy XP without splitting or last-hit requirements. Exact participation criteria remain open. Group difficulty is defined in Co-op balance below.
+Quest XP is unaffected by level differences. Each eligible co-op participant receives full applicable enemy XP without splitting or last-hit requirements. For v0.2, the Co-op balance rules below take precedence. Group difficulty is defined in Co-op balance below.
 
 Level-ups increase the hardware level cap, unlock abilities at defined milestones, and provide audiovisual feedback. No automatic attribute increases.
 
@@ -206,22 +206,20 @@ See [Loot and crafting](loot-and-crafting.md) for deterministic three-to-one rar
 See [Firmware](firmware.md) for the initial twelve functional modules. Numerical effects and internal cooldowns remain open.
 
 
-## Co-op balance
+## Co-op balance (v0.2)
 
-| Players | Regular enemy health | Regular enemy count | Boss health | Enemy damage |
-| --- | ---: | ---: | ---: | ---: |
-| 1 | 100% | 100% | 100% | 100% |
-| 2 | 160% | 115% | 180% | 100% |
-| 3 | 220% | 130% | 260% | 100% |
-| 4 | 280% | 145% | 340% | 100% |
+| Players | Enemy and boss maximum HP | Enemy count | Enemy damage |
+| --- | ---: | ---: | ---: |
+| 1 | 100% | 100% | 100% |
+| 2 | 175% | 100% | 100% |
+| 3 | 250% | 100% | 100% |
+| 4 | 325% | 100% | 100% |
 
-Scaling uses the player count in the instance at encounter start and remains fixed until the encounter ends. Dead players still count; joins and disconnects affect subsequent encounters. Increased enemy counts apply only to regular groups. Boss mechanics must support solo play. Region levels remain fixed; no player level downscaling.
+Retain encounter-start scaling; membership changes do not rescale an active encounter. Host effective tuning values apply to all clients. No automatic enemy level scaling.
 
-Loot is personal and visible only to its recipient. Credits, materials, chips and firmware are individually awarded or rolled. Eligible players receive full applicable XP without splitting. Quest progression is shared and rewards individual. Preserve existing quest reward eligibility rules.
+Each connected participating player within 30 m of a defeated enemy receives full base XP exactly once, including incapacitated players. No damage contribution requirement or XP splitting. No level-difference XP penalty in v0.2. Loot quality and probabilities remain unchanged; see [Loot and crafting](loot-and-crafting.md). Quest progression is shared and rewards individual.
 
-In co-op, reaching zero health enters a Downed state for up to 30 seconds. Another player can revive the downed player in 3 seconds, restoring 30% health. All players defeated means encounter failure. See [Death and respawn](death-and-respawn.md) for timeout, spectator and encounter reset rules.
-
-All scaling factors are provisional playtest targets. Validate combined health and enemy-count scaling, revive mechanics and reward economy.
+See [Death and respawn](death-and-respawn.md) for recovery. Validate all values through playtests.
 
 ## Endgame
 

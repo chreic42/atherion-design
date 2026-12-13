@@ -27,3 +27,7 @@ No additional material costs. Validate costs and socket efficiency through playt
 Firmware may be recovered from special enemies, bosses or their components and registered in the engineer's digital library. See [Firmware](firmware.md) for acquisition sources and duplicate handling. Exact drop rates remain open.
 
 Inventory retains a backpack for uninstalled chips, unregistered firmware and salvageable parts. Stackable materials and quest items should be separately organized. No classical equipment paperdoll in inventory.
+
+## v0.2 personal loot
+
+Loot rolls are individual, with unchanged solo drop probabilities and quality. Only the recipient sees and collects personal loot. Credits are individual. Host validates generation, pickup and expiry. Uncollected loot expires after 300 seconds by default; quest items are exempt. No dropping, sharing or trading in v0.2. Fabricator bulk actions follow the approved UI and rarity filter.

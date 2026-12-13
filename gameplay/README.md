@@ -1,5 +1,6 @@
 # Gameplay
 
+- [Multiplayer](multiplayer.md)
 - [Progression](progression.md)
 - [Equipment system](equipment-system.md)
 - [Loot and crafting](loot-and-crafting.md)
@@ -18,4 +19,4 @@ Core loop: explore, fight, collect components, salvage, upgrade hardware, config
 
 ## Specification authority
 
-Balancing defines numerical rules; Equipment system defines hardware and compatibility; Loot and crafting defines fusion and salvage; Firmware defines module behavior; Maintenance defines wear, repairs and healing kit rules; Death and respawn defines recovery and encounter resets; individual UI documents define layout and interaction; Endgame defines post-campaign progression. Lore documents define narrative and campaign. Prefer references over duplicate rules. Written specifications take precedence over illustrative previews.
+Balancing defines numerical rules; Equipment system defines hardware and compatibility; Loot and crafting defines fusion and salvage; Firmware defines module behavior; Maintenance defines wear, repairs and healing kit rules; Death and respawn defines individual recovery; Multiplayer defines session, character ownership and shared travel; individual UI documents define layout and interaction; Endgame defines post-campaign progression. Lore documents define narrative and campaign. Prefer references over duplicate rules. Written specifications take precedence over illustrative previews.
