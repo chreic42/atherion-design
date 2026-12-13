@@ -32,9 +32,9 @@ Follow the [architecture kit](architecture/README.md). Reuse existing modules an
 Animated models, new bosses, full level redesign, production of props beyond the architecture kit. Exact technical implementation is delegated to development.
 
 ## WP4 — Environment objects
-**Status:** WP4.1 (extraction of the existing Albedo natural assets) completed and approved. WP4.2 (large rocks, rock formations, modular cliff walls and rock slopes) awaits visual design references.
+**Status:** Completed and approved. The kit includes the extracted Albedo assets, large boulders, landmark formations, rubble clusters, natural ascending and descending cliffs, and rock slopes. The walkable Albedo, Europa and Earth showcase landscapes demonstrate Sandstone Light, Sandstone Red, Ice and Grey Rock with matching ground materials.
 
-Follow the [environment object kit](nature/README.md). Inventory and reuse existing assets, prioritize Albedo rock geometry, and add individual samples plus a composed landscape to the showcase. Verify visual consistency and collision behavior. Vegetation is deferred until needed.
+Use the [environment object kit](nature/README.md) in campaign levels. The documented limitations are accepted; refine terrain transitions during campaign level design rather than extending WP4. Additional vegetation is deferred until needed.
 
 ## WP5 — Essential props
 Follow the [Early Access essential props scope](industrial/essential-props.md). Reuse existing props, prioritize loot containers and lighting, and demonstrate the assets and lighting states in the showcase. Defer extensive decorative libraries.

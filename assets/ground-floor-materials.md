@@ -8,11 +8,13 @@ Use the existing sand, sand paths and industrial floor tiles as visual reference
 | --- | --- | --- | --- |
 | Sand | Compacted sand | Existing | Act I |
 | Dirt | Compacted dirt | New | Act I |
-| Ice | Worn / matte ice | New | Later |
+| Ice | Worn / matte ice | Ground approved in WP4; path pending | Later |
 | Grass | Worn earth path | New | Later |
 | Concrete | Asphalt or distinct paved path | New | Act I |
 
 Natural paths should blend smoothly into their surroundings, following the existing sand path example. Paved paths may have defined edges. Exact ice, grass and concrete path appearance remains subject to visual review. Dirt is also used in mining tunnels.
+
+WP4 also approved Grey Rock ground. Both Ice and Grey Rock ground are demonstrated in the [environment object showcase landscapes](nature/README.md).
 
 ## Floor materials
 
