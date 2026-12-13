@@ -100,3 +100,46 @@ and [industrial_exterior_roof_original.png](industrial_exterior_roof_original.pn
 - compatible with camera-dependent wall fading.
 
 There are no colour-specific textures and no palette system. Existing usages are migrated: all four buildings and the Asset Showcase branding walls render painted stripes. No campaign scene uses the component. Turning Painted off restores the former raised strip.
+
+## WP6.2 Dungeon entrances
+
+**Status:** completed and approved. Visual target: the approved [dungeon entrances reference](dungeon_entrances_reference.png).
+
+Three reusable, editor-editable entrance scenes. They are assembled from existing walls, structural frames, painted surfaces, automatic doors, WP5.3 lights, cliff and rock assets and floor materials. No new textures.
+
+| Entrance | Clear width x height | Walkable depth | Character |
+| --- | --- | --- | --- |
+| Industrial | 4 x 2.5 m | 4 m vestibule, 0.25 m façade recess | enclosed technical entrance: automatic door, exterior cladding, chamfered head wall, structural frame, painted accent panels, wall lights, short clad vestibule; rock fitted directly to the structural frame |
+| Mining | 4 x 3 m | 6 m | open tunnel with chamfered industrial support frames (accent bands) that carry the surrounding rock, natural rock, dirt floor, warm lights |
+| Natural Cave | 4 x 3 m | 6 m | irregular cave opening in generated low-poly rock; sandstone, grey rock or ice material |
+
+- All dimensions stay configurable: clear width, clear height, walkable depth, the dark recess behind it, and the size of the rock mass.
+- Also configurable in the Inspector:
+  - rock and floor materials;
+  - rock seed and roughness;
+  - pier, head and frame spacing, and the industrial façade recess in metres (default: 0.25 m);
+  - accent colour, using the same four accents and custom colour as the buildings;
+  - camera-dependent fading (off by default).
+- The rock mass and the reused cliff wings integrate into straight cliff formations without visible gaps. The portal face follows the cliff slope. At the industrial and cave portals, existing rubble clusters cover the base joints beside the opening; they are kept clear of the walkable floor. The mining tunnel has no rubble.
+- Industrial: the cladding's outer face sits 0.25 m behind the portal by default, with its structural frame in front, similarly to the first mining support frame. Rock fits directly to the frame's outer contour, with slight intersections but no gaps or flared overhang obscuring the façade, door or lights. The configurable recess does not shorten the original 4 m vestibule. The vestibule side walls start at the back face of the façade piers, so no wall face lies flush with the painted façade, the door reveals or the pier tops (avoids z-fighting beside the door).
+- Mining: the rock opening follows the outer contour of the support frames and slightly intersects them, so the frames visibly carry the rock. The clear tunnel is unchanged.
+- The walkable section has floor, wall, ceiling and end collision. The clear opening stays free.
+- From the gameplay camera, every entrance stays fully visible by default: rock mass, wings, ceilings, structural frames and façades do not fade, even while they hide the player inside. A `CameraFade` Inspector option re-enables the standard camera-dependent fading per entrance. Other assets keep their fading.
+- **Transition (prepared only):**
+  - each entrance carries the existing BuildingEntrance trigger with a target scene and spawn point;
+  - a destination kind (static scene or procedural dungeon) and a dungeon seed support future static and procedural dungeons;
+  - the request is local to the player who enters;
+  - no transition, dungeon generation or campaign integration is implemented yet.
+- **Building Showcase:** four examples on one cliff line:
+  - the Industrial Entrance in sandstone;
+  - the Mining Entrance in sandstone;
+  - a Natural Cave Entrance in grey rock;
+  - a Natural Cave Entrance in ice.
+
+  They are shown under daylight and artificial lighting. The buildings and the other showcases are unchanged.
+- **Deviations from the reference:** no crystals, icicles, mining machinery or decorative props. The industrial entrance is a short vestibule rather than a full facility. The caves use generated low-poly rock.
+- **Limitations:**
+  - transitions are not implemented;
+  - the rock mass has a flat top;
+  - automatic wing fitting assumes a straight cliff line;
+  - only the industrial entrance has a door.

@@ -63,9 +63,11 @@ mining example.
 ## WP6 â€” Building assemblies
 Follow the [building assembly scope](architecture/building-assemblies.md). Create four low-effort reusable templates for Acts Iâ€“III using shared architecture and essential props. Showcase the templates and representative cross-act variations, without requiring every combination.
 
-**Status:** WP6.0 and WP6.1 are completed and approved for all four buildings. The separate `scenes/showcase_buildings.tscn` shows the Habitat (6 x 8 m), Workshop (10 x 12 m), Storage (8 x 12 m) and Technical Building (6 x 6 m) and the three access modes: Closed, Accessible (local smooth roof fade) and Separate Instance. The Props Showcase and campaign scenes are unchanged; the Asset Showcase branding stripes now render as painted surfaces. See [implementation status](architecture/building-assemblies.md#wp6-implementation-status).
+**Status:** WP6.0, WP6.1 and WP6.2 are completed and approved. The separate `scenes/showcase_buildings.tscn` shows the Habitat (6 x 8 m), Workshop (10 x 12 m), Storage (8 x 12 m) and Technical Building (6 x 6 m), the three access modes (Closed, Accessible with local smooth roof fade, Separate Instance) and the four dungeon entrance examples. The Props Showcase and campaign scenes are unchanged; the Asset Showcase branding stripes now render as painted surfaces. See [implementation status](architecture/building-assemblies.md#wp6-implementation-status).
 
 **WP6.1 / WP6.0:** all four buildings follow the approved [Industrial Outpost exterior](architecture/exterior_buildings_reference.png) of the Workshop prototype: cladding, straight 2.5 m vertical walls, a roof assembly that fades as one unit to exactly 0 or 1 (chamfered profiled roof and trim, upper walls, upper frames, ceiling light housings), and bevelled anthracite structural frames whose legs fade with their wall. Painted is the standard Colour Stripe appearance. See [WP6.1](architecture/building-assemblies.md#wp61-industrial-outpost-exterior).
+
+**WP6.2 (completed and approved):** three reusable dungeon entrances (Industrial, Mining, Natural Cave) that integrate into cliff formations and prepare static or procedural dungeon transitions through the BuildingEntrance trigger. The Buildings Showcase shows the Industrial and Mining entrances in sandstone and the Natural Cave in grey rock and ice. See [WP6.2](architecture/building-assemblies.md#wp62-dungeon-entrances).
 
 ## WP7 â€” Industrial environment
 **Status:** completed and approved (foundation, structural columns and beams, service floor, industrial pipes and background lights, demonstrated beneath the assembled industrial room in the Asset Showcase).
@@ -80,3 +82,14 @@ Surround the playable dungeon areas with a lightweight industrial environment th
 - Demonstrated beneath and around the assembled industrial room in the Asset Showcase, under daylight and artificial lighting, with the 42-degree gameplay camera.
 
 Out of scope: new textures, additional underground levels, machinery, tanks, complex pipe networks, service catwalks and additional railings, animations, particles, fog and atmospheric effects, procedural environment generation and campaign scene migration. Keep the environment static and editor-visible.
+
+## Asset Library completion
+**Status:** the initial Asset Library (WP1–WP7) is completed and approved. The final review confirmed that buildings, dungeon entrances, architecture, props, rocks, cliffs and lighting are reusable PackedScene assets without showcase or campaign dependencies, and that all three showcases preserve clean asset references, so source changes propagate while intentional Inspector settings remain.
+
+Deferred to later campaign work (tracked in GitHub):
+- #140 Albedo level: instance the reusable nature assets instead of flattened copies (Albedo redesign).
+- #141 Level generator: save components as PackedScene instances (before further procedural dungeon development).
+- #142 Walker Bay: replace inline primitives with reusable assets (Transfer Facility redesign).
+- #143 Demo scenes: use instances for doors, props and spawn points (when next modified).
+
+Accepted limitations: WP5 prop scenes embed their generated meshes, so identical sub-meshes are duplicated per asset scene; the shared automatic door has hidden coplanar end faces that are never visible.
