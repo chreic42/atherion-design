@@ -34,7 +34,8 @@ The old placeholders are replaced by reusable production scenes:
 - Loot container: 1.20 x 0.70 x 0.70 m, cyan status elements, hollow lined interior
   and independently previewable closed/open lid states. The cyan emissive
   indicators are lit only while closed, so unopened loot is immediately
-  recognizable; opened containers use a non-emissive indicator finish.
+  recognizable; opened containers keep the same cyan colour and surface with
+  only the emission switched off.
 
 Frames, handles, lids, hinges, locks, guards and fasteners are actual low-poly
 geometry (approximately 3.1-3.3k triangles per prop). Shared metal/paint finishes,
