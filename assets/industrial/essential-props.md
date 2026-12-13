@@ -78,4 +78,58 @@ and on/off state are configurable. Warning symbols, hazard stripes and branding
 are separate from the base textures. Collision uses simple boxes.
 
 Visual only: static display graphics, with no interaction, animation, quest
-logic, power simulation or multiplayer synchronization. WP5.3 (Lighting) has not started; its visual concepts are approved separately first.
+logic, power simulation or multiplayer synchronization.
+
+## WP5.3 - Lighting
+
+**Status:** Completed and approved. Built from the approved
+[lighting reference](lighting_reference.png).
+
+Four reusable, editor-editable fixtures are shown in the `LightingSamples` bay
+of `scenes/showcase_props.tscn`. The WP5.1 and WP5.2 sections are unchanged.
+
+- Wall light: 0.46 x 0.32 x 0.22 m. Caged housing with a protective grille and
+  a top accent strip.
+- Ceiling light: 1.40 m long. Elongated fixture with a glowing diffuser and
+  accent end caps.
+- Floodlight: 1.10 x 2.00 x 0.80 m. Portable tripod with two directional heads
+  and a power pack, for mining and outdoor use.
+- Signal light: 0.30 x 0.46 x 0.31 m. Protected beacon with a cage on a wall
+  bracket.
+
+The style is low-poly and matches WP5.1 and WP5.2. The fixtures reuse the
+existing metal, frame and hazard materials. The only new material is an
+untextured lens. Inspector properties cover:
+
+- the accent (OmniX red, mining ochre, research petrol, neutral grey or custom);
+- light colour, independent of the accent;
+- intensity, range and on/off state;
+- optional shadows, off by default;
+- beam angle, for the ceiling light and floodlight only;
+- flash mode (steady, blink, pulse) and frequency.
+
+Visible lens emission always follows the actual light intensity. Parts have no
+coplanar surfaces. Collision uses simple boxes.
+
+The showcase demonstrates wall-mounted, ceiling-mounted and freestanding
+installations. It uses warm white, cool white, emergency red and amber lights,
+includes on and off states, and has a dark mining work face.
+
+Visual only: there are no switches, power links or gameplay triggers, and
+flashing is not network-synchronized.
+
+## WP5 completion
+
+**Status:** WP5 (WP5.1-WP5.3) is completed and approved by the PO. The PO
+accepted these limitations for later gameplay and level-design work:
+
+- **Visual only:** there is no loot distribution, inventory, interaction,
+  power, quest or multiplayer logic, and no campaign placement.
+- **Lighting:**
+  - blinking and pulsing are supported, but there is no random flicker mode;
+  - shadows are off by default;
+  - flash phase runs per instance.
+- **Fixture geometry:** the cage and grille bars are straight low-poly boxes,
+  and the signal beacon is built 1.35x larger so it reads at gameplay zoom.
+- **Showcase:** the ceiling lights hang from a gantry. The dark mining review
+  hid the shared showcase lights.

@@ -39,7 +39,10 @@ Use the [environment object kit](nature/README.md) in campaign levels. The docum
 ## WP5 â€” Essential props
 Follow the [Early Access essential props scope](industrial/essential-props.md). Reuse existing props, prioritize loot containers and lighting, and demonstrate the assets and lighting states in the showcase. Defer extensive decorative libraries.
 
-**Status:** WP5.1 (Loot & Cargo Containers) completed and approved in the separate
+**Status:** WP5 is completed and approved. The accepted limitations are recorded
+in the [essential props scope](industrial/essential-props.md#wp5-completion).
+
+WP5.1 (Loot & Cargo Containers) is completed and approved in the separate
 `scenes/showcase_props.tscn`: small cargo crate, large cargo container, equipment
 case, and the loot container in closed (cyan lit) and open (unlit) states.
 The approved industrial concepts/material references drive the reusable kit.
@@ -49,7 +52,13 @@ scenes stay unchanged. No loot distribution or inventory integration is included
 WP5.2 (Terminals & Technical Equipment) is completed and approved in the
 `TechnicalEquipment` bay: standing and wall terminals, generator and electrical
 cabinet, with Inspector accents (red, ochre, petrol, grey), cyan displays and
-configurable status lights. It is visual only. The lighting bay remains reserved.
+configurable status lights. It is visual only.
+
+WP5.3 (Lighting) is completed and approved in the `LightingSamples`
+bay. It contains wall, ceiling, floodlight and signal fixtures with Inspector
+accents, independent light colour, intensity, range, on/off state, optional
+shadows, beam angles and steady/blink/pulse modes. It also includes a dark
+mining example.
 
 ## WP6 â€” Building assemblies
 Follow the [building assembly scope](architecture/building-assemblies.md). Create four low-effort reusable templates for Acts Iâ€“III using shared architecture and essential props. Showcase the templates and representative cross-act variations, without requiring every combination.
