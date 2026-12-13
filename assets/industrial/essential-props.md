@@ -1,4 +1,4 @@
-# Essential Props — Early Access
+﻿# Essential Props â€” Early Access
 
 Reuse existing props first. Limit new assets to gameplay, quests, orientation, combat layout and recognizable locations.
 
@@ -23,7 +23,7 @@ The game scene `scenes/showcase_props.tscn` supports standalone F6 launch and
 Developer Menu access under World > Playtest > Showcases. It reuses the existing
 showcase controller, gameplay runtime, camera, controls and daylight/artificial
 lighting switch. The existing Asset Showcase and campaign scenes are unchanged.
-Containers and the reserved technical-equipment bays are each 22 x 22 m; a
+Containers and technical-equipment bays are each 22 x 22 m; a
 48 x 22 m bay is reserved for lighting. All scenery is saved and editor-visible.
 
 The old placeholders are replaced by reusable production scenes:
@@ -51,6 +51,31 @@ reference sheet as a box texture. The game repository's `docs/props-showcase.md`
 documents production scenes, regeneration, editor controls, earlier inventory
 and focused validation.
 
-No loot distribution, opening interaction, inventory integration, campaign
-placement or WP5.2 work is included. WP5.2 visual concepts are reviewed
-separately before implementation.
+No loot distribution, opening interaction, inventory integration or campaign
+placement is included.
+
+## WP5.2 - Terminals & Technical Equipment
+
+**Status:** Completed and approved. Implemented from the approved
+[technical equipment reference](technical_equipment_reference.png).
+
+Four reusable, editor-editable scenes are presented in the `TechnicalEquipment`
+bay of `scenes/showcase_props.tscn`; the WP5.1 section is unchanged:
+
+- Standing terminal: 0.60 x 0.50 x 1.40 m, tilted cyan console and keyboard deck.
+- Wall terminal: 0.50 x 0.15 x 0.60 m, wall-mounted with keypad and side vents.
+- Generator: 2.00 x 1.20 x 1.20 m, skid, engine block, roll cage, cooling vents.
+- Electrical cabinet: 1.00 x 0.50 x 1.80 m, twin louvred doors and warning symbol.
+
+Neutral industrial metal reuses the WP5.1 container materials. Frames, panels,
+handles, vents and structural details are actual low-poly geometry
+(approximately 1.2-2.6k triangles). Inspector properties set the accent
+(OmniX red, mining ochre, research petrol, neutral grey or custom). Displays
+use dark petrol glass with bright cyan interface elements (cyan by default,
+independent of the accent). Overlapping parts have no coplanar faces, which
+prevents Z-fighting. Status-light colour
+and on/off state are configurable. Warning symbols, hazard stripes and branding
+are separate from the base textures. Collision uses simple boxes.
+
+Visual only: static display graphics, with no interaction, animation, quest
+logic, power simulation or multiplayer synchronization. WP5.3 (Lighting) has not started; its visual concepts are approved separately first.

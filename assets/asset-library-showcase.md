@@ -1,22 +1,22 @@
-# Work Package: Asset Library & Showcase
+﻿# Work Package: Asset Library & Showcase
 
 ## Goal
 Establish a reusable asset library and a development-only, walkable showcase for visual acceptance under gameplay conditions.
 
-## WP1 — Showcase foundation
+## WP1 â€” Showcase foundation
 - Accessible from the Developer Menu, with normal player movement and gameplay camera.
 - Clearly labeled, extensible sections for terrain and floor materials.
-- Approximately 10 × 10 m terrain samples, including representative paths and transitions.
+- Approximately 10 Ã— 10 m terrain samples, including representative paths and transitions.
 - Switchable daylight and artificial interior lighting.
 - Use actual shared game resources, not showcase-only copies.
 - Start with existing sand, sand paths and industrial floor tiles; preserve their appearance.
 - Keep the showcase independent of campaign progression and saves.
 
-## WP2 — Ground and floor materials
+## WP2 â€” Ground and floor materials
 Follow the [material catalog](ground-floor-materials.md). Inventory existing resources first, reuse them where suitable and consolidate shared resources without changing their approved appearance. Add missing Act I materials first, then remaining materials. Space station flooring is optional.
 
-## WP3 — Parametric architecture kit
-Follow the [architecture kit](architecture/README.md). Reuse existing modules and extend the showcase with individual modules and an assembled test room. Architectural styles define their own materials and colours; branding and markings are separate placeable elements. Start with the Industrial style (modular Left–Center–Right walls, windows, wall attachments and railings from external source textures), then expand to Laboratory, Residential and Space Station as needed. A Signage & Branding row shows the same neutral industrial wall as Neutral Industrial, OmniX Facility and Mining Facility, using separately placed logos, signs, directional signs and colour stripes with panel-aware placement.
+## WP3 â€” Parametric architecture kit
+Follow the [architecture kit](architecture/README.md). Reuse existing modules and extend the showcase with individual modules and an assembled test room. Architectural styles define their own materials and colours; branding and markings are separate placeable elements. Start with the Industrial style (modular Leftâ€“Centerâ€“Right walls, windows, wall attachments and railings from external source textures), then expand to Laboratory, Residential and Space Station as needed. A Signage & Branding row shows the same neutral industrial wall as Neutral Industrial, OmniX Facility and Mining Facility, using separately placed logos, signs, directional signs and colour stripes with panel-aware placement.
 
 **Status:** Industrial Architecture Kit completed and approved (walls, low walls, windows, wall attachments, railings, ramps, platforms, doors, passages, signage and branding). Laboratory, Residential and Space Station styles remain planned.
 
@@ -31,32 +31,35 @@ Follow the [architecture kit](architecture/README.md). Reuse existing modules an
 ## Out of scope
 Animated models, new bosses, full level redesign, production of props beyond the architecture kit. Exact technical implementation is delegated to development.
 
-## WP4 — Environment objects
+## WP4 â€” Environment objects
 **Status:** Completed and approved. The kit includes the extracted Albedo assets, large boulders, landmark formations, rubble clusters, natural ascending and descending cliffs, and rock slopes. The walkable Albedo, Europa and Earth showcase landscapes demonstrate Sandstone Light, Sandstone Red, Ice and Grey Rock with matching ground materials.
 
 Use the [environment object kit](nature/README.md) in campaign levels. The documented limitations are accepted; refine terrain transitions during campaign level design rather than extending WP4. Additional vegetation is deferred until needed.
 
-## WP5 — Essential props
+## WP5 â€” Essential props
 Follow the [Early Access essential props scope](industrial/essential-props.md). Reuse existing props, prioritize loot containers and lighting, and demonstrate the assets and lighting states in the showcase. Defer extensive decorative libraries.
 
 **Status:** WP5.1 (Loot & Cargo Containers) completed and approved in the separate
 `scenes/showcase_props.tscn`: small cargo crate, large cargo container, equipment
 case, and the loot container in closed (cyan lit) and open (unlit) states.
 The approved industrial concepts/material references drive the reusable kit.
-Old placeholder samples are removed; spacious technical-equipment and lighting
-bays remain reserved. The original Asset Showcase and campaign scenes stay
-unchanged. No loot distribution, inventory integration or WP5.2 work is included;
-WP5.2 (Terminals & Technical Equipment) concepts are reviewed before implementation.
+Old placeholder samples are removed. The original Asset Showcase and campaign
+scenes stay unchanged. No loot distribution or inventory integration is included.
 
-## WP6 — Building assemblies
-Follow the [building assembly scope](architecture/building-assemblies.md). Create four low-effort reusable templates for Acts I–III using shared architecture and essential props. Showcase the templates and representative cross-act variations, without requiring every combination.
+WP5.2 (Terminals & Technical Equipment) is completed and approved in the
+`TechnicalEquipment` bay: standing and wall terminals, generator and electrical
+cabinet, with Inspector accents (red, ochre, petrol, grey), cyan displays and
+configurable status lights. It is visual only. The lighting bay remains reserved.
 
-## WP7 — Industrial environment
+## WP6 â€” Building assemblies
+Follow the [building assembly scope](architecture/building-assemblies.md). Create four low-effort reusable templates for Acts Iâ€“III using shared architecture and essential props. Showcase the templates and representative cross-act variations, without requiring every combination.
+
+## WP7 â€” Industrial environment
 **Status:** completed and approved (foundation, structural columns and beams, service floor, industrial pipes and background lights, demonstrated beneath the assembled industrial room in the Asset Showcase).
 
 Surround the playable dungeon areas with a lightweight industrial environment that provides spatial depth and architectural context. Use the approved [industrial environment reference](industrial/industrial_environment_reference.png) as the maximum level of detail; a simpler implementation is preferred. Follow the [level design guidelines](../guidelines/level-design.md).
 
-- Two levels only: the **Gameplay Level** (0 m) and the **Service Level** (initially −4 m, configurable depth).
+- Two levels only: the **Gameplay Level** (0 m) and the **Service Level** (initially âˆ’4 m, configurable depth).
 - One coherent environment per dungeon instead of isolated backgrounds for individual rooms. The lower floor continues beyond the playable area.
 - Visual detail, contrast and lighting stay subordinate to the playable area. Keep a clear separation between playable and non-playable space, and never obstruct the gameplay camera or combat readability.
 - Simple reusable components: foundation beneath playable floors, rectangular structural columns, horizontal and diagonal structural beams, a darker service floor based on the industrial floor, industrial pipes with occasional connection rings, and subdued warm background lights based on the wall lights.
