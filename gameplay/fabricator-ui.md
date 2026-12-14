@@ -19,7 +19,7 @@ KAI-7 provides Sell, Salvage and Repair services. Hardware upgrades belong to th
 - Salvage / Salvage all: irreversibly convert eligible items into Scrap.
 - Bulk actions apply atomically to all eligible items matching the active filter. Salvage all requires confirmation with count, Scrap yield and irreversible removal; cancellation changes nothing. Show affected counts and proceeds (inside the action buttons) before execution.
 - Repair all: repair hardware; show the cost as a negative trailing credits Resource Amount on the status row button.
-- Disable unavailable actions. Exclude quest items, installed chips and registered firmware.
+- Disable unavailable actions. Exclude quest items, installed chips and all firmware.
 - Buyback is a possible future extension, not part of the current scope.
 
 ## Maximum rarity filter
@@ -30,7 +30,7 @@ KAI-7 provides Sell, Salvage and Repair services. Hardware upgrades belong to th
 - Items above the selected rarity are shown as unavailable in the backpack and cannot be selected; a selection that no longer matches is cleared.
 - Bulk actions only affect eligible items matching the filter. The item counts and transaction amounts in the action buttons reflect the filtered items only.
 
-Scrap is a single stackable resource in the Inventory Materials tab, not the backpack. Firmware has no rarity; its handling under a restricted rarity filter remains to be specified. Exact prices, salvage yields and repair costs remain open.
+Scrap is a single stackable resource in the Inventory Materials tab, not the backpack. Firmware belongs exclusively to the digital Firmware Library and never appears in Fabricator filters or transactions. Exact prices, salvage yields and repair costs remain open.
 
 ## References
 
