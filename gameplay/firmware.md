@@ -19,6 +19,6 @@ Firmware provides functional specialization rather than numerical progression. O
 
 Main quests provide basic firmware, side quests alternatives, elites random drops, minibosses thematic modules and act bosses special targeted rewards. Exact locations and drop guarantees remain open.
 
-Firmware pickups automatically unlock modules in the character's permanent digital Firmware Library. No physical inventory item, backpack slot, capacity limit or manual registration. Installation, switching and deactivation are free at the engineer. Firmware cannot be sold or salvaged. Duplicate reward handling remains open; never create duplicate library entries.
+Firmware pickups automatically unlock modules in the character's permanent digital Firmware Library. No physical inventory item, backpack slot, capacity limit or manual registration. Installation, switching and deactivation are free at the engineer. Firmware cannot be sold or salvaged. Exclude already unlocked modules from the recipient's firmware loot pool. If no eligible module remains, skip the firmware drop; do not grant replacement currency. Revalidate on pickup to prevent duplicate unlocks.
 
 Initial campaign target: twelve modules, three per component, four simultaneously active. Effects are alternatives, not linear upgrades. Exact damage, triggers, internal cooldowns and acquisition rates require balancing.
