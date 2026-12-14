@@ -6,9 +6,11 @@ Offline and private listen-server co-op for up to four players, using shared aut
 
 ## Character ownership
 
-Multiple local characters, each with exactly one own campaign. Create, select, rename and delete from the main menu; remember the last selected character. No artificial slot limit, classes or appearance editor. Creating a character never overwrites another; confirm deletion. Final UI preview requires PO approval (#116).
+Multiple local characters, each with one own campaign. Use the approved [character management layout](../ui/character-management.svg) (#116). The Active Character dropdown shows name and level and switches directly. An equally high Users icon button opens the 440 design px Manage Characters dialog: a scrollable list with individual delete actions and a final ghost row for Create Character. There is no rename action, class selection, appearance editor or artificial slot limit.
 
-Character progression (identity, name, XP, level, inventory, equipment, credits, materials, unlocked abilities and durability) is separate from campaign state (quests, fog, doors, bosses and scene). Continue and Host use the selected character's own campaign; Join uses that character in the host's world without changing its own campaign state. Guest rewards carry back to offline play. No simultaneous use of the same character or legacy save migration before Early Access.
+Create opens a name dialog prefilled with Hannes (nonblank, up to 20 characters) and selects the new character. Delete requires confirmation naming the character and warning that its campaign will also be deleted. Deleting the active character selects the next row, wrapping at the end; deleting the last leaves the selection empty and disables gameplay actions. Remember the selection across restarts.
+
+Character progression (stable identity independent of name, XP, level, inventory, equipment, credits, materials, unlocked abilities and durability) is separate from campaign state (quests, fog, doors, bosses and scene). Continue and Host use the selected character's own campaign; Join uses that character in the host's world without changing its own campaign state. A guest without a personal campaign can join and retain rewards without acquiring the host's campaign. Guest rewards carry back to offline play. The Squad HUD and campaign nameplates use the same character name. No simultaneous use of the same character or legacy save migration before Early Access.
 
 ## Session and persistence
 
