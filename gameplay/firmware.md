@@ -19,6 +19,6 @@ Firmware provides functional specialization rather than numerical progression. O
 
 Main quests provide basic firmware, side quests alternatives, elites random drops, minibosses thematic modules and act bosses special targeted rewards. Exact locations and drop guarantees remain open.
 
-Registration, installation, switching and deactivation are free at the engineer. Registered modules remain permanently available in the digital library. Duplicate physical modules can be sold or salvaged at KAI-7.
+Firmware pickups automatically unlock modules in the character's permanent digital Firmware Library. No physical inventory item, backpack slot, capacity limit or manual registration. Installation, switching and deactivation are free at the engineer. Firmware cannot be sold or salvaged. Duplicate reward handling remains open; never create duplicate library entries.
 
 Initial campaign target: twelve modules, three per component, four simultaneously active. Effects are alternatives, not linear upgrades. Exact damage, triggers, internal cooldowns and acquisition rates require balancing.
