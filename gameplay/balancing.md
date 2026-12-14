@@ -189,7 +189,7 @@ Use credits and Scrap as the only general economy resources. Target net obtainab
 | Earth | 25 | 44,720 | 1,788 |
 | Space Station | 30 | 36,400 | 1,456 |
 
-Budgets are provisional conversions of the previous combined material budgets, not newly balanced targets. Credits and Scrap come from enemies, containers and quests; Scrap also from salvage, credits also from sales. Chips and unregistered firmware are special physical drops. Elites favor chips and firmware; minibosses and act bosses may provide targeted rewards. No separate damaged hardware or electronic assemblies.
+Budgets are provisional conversions of the previous combined material budgets, not newly balanced targets. Credits and Scrap come from enemies, containers and quests; Scrap also from salvage, credits also from sales. Chips are special physical drops; firmware drops automatically unlock modules in the digital library without consuming inventory capacity. Elites favor chips and firmware; minibosses and act bosses may provide targeted rewards. No separate damaged hardware or electronic assemblies.
 
 Roll each eligible category independently per recipient. Configure drop chances and amounts, automatic pickup radius (initial 1.5 m) and ordinary loot lifetime (initial 300 s) through F10; host values apply. Exact probabilities, yields and prices remain open. See [Loot and crafting](loot-and-crafting.md).
 
