@@ -29,7 +29,7 @@ All numerical values are initial playtest targets. Validate repair costs against
 
 New characters start with four healing kits; initial maximum capacity is four. The HUD supports future capacities up to six. Each kit instantly restores 40% of maximum Health and has a 10-second cooldown. Default binding is Tab, configurable. Kits can be used in combat but not while Downed or at full Health.
 
-Kits drop occasionally from enemies and regularly from supply containers. Pick up only when capacity is available. Kits occupy no backpack slots. Healing kits may also be purchased from vendors; price and stock remain open. No automatic replenishment at Recovery Stations or on respawn.
+Kits drop occasionally from enemies and regularly from supply containers. Automatically pick up within the configured loot radius only when capacity is available. Kits occupy no backpack slots. Healing kits may also be purchased from vendors; price and stock remain open. No automatic replenishment at Recovery Stations or on respawn.
 
 ## Passive regeneration
 
