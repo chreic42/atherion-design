@@ -7,8 +7,8 @@ Credits and Scrap are the only general economy resources. Scrap is a single stac
 - Roll each eligible loot category independently per recipient. Credits and Scrap may both drop, either may drop, or neither may drop. Chips, firmware and healing kits also have independent chances where eligible. Explicit quest and targeted rewards retain their defined guarantees.
 - Ordinary enemies primarily provide credits and Scrap, with occasional chips. Elites favor chips and firmware; minibosses and act bosses may provide targeted special rewards. Exact probabilities, amounts and yields remain open for balancing.
 - Automatically collect eligible loot when a living owner approaches within 1.5 m (initial F10-configurable radius). No interaction click or confirmation. Provide brief pickup feedback.
-- Credits and Scrap enter their balances without backpack slots. Healing kits enter the charge store only if capacity permits. Each uninstalled chip and unregistered firmware item occupies one of 24 backpack slots; leave it on the ground if full. Quest items use a separate unlimited store.
-- Sell eligible physical items for credits or salvage them into Scrap at KAI-7. Exclude installed chips, registered firmware and quest items. Preserve maximum-rarity filtering and atomic bulk actions. Firmware has no rarity; do not assign it a fabricated rarity.
+- Credits and Scrap enter their balances without backpack slots. Healing kits enter the charge store only if capacity permits. Each uninstalled chip occupies one of 24 backpack slots; leave it on the ground if full. Firmware automatically unlocks in the unlimited digital Firmware Library without consuming a slot. Quest items use a separate unlimited store.
+- Sell eligible physical items for credits or salvage them into Scrap at KAI-7. Exclude installed chips, all firmware and quest items. Preserve maximum-rarity filtering and atomic bulk actions. Firmware has no rarity and is never a Fabricator item.
 
 ## Chip fusion
 
@@ -30,9 +30,9 @@ Input chips are consumed, fusion costs credits, and the exact result is previewe
 No additional material costs. Validate costs and socket efficiency through playtests.
 
 
-Firmware may be recovered from special enemies, bosses or their components and registered in the engineer's digital library. See [Firmware](firmware.md) for acquisition sources and duplicate handling. Exact drop rates remain open.
+Firmware may be recovered from special enemies, bosses or their components and automatically unlocked in the character's digital library. See [Firmware](firmware.md) for acquisition sources and duplicate handling. Exact drop rates remain open.
 
-Inventory retains a backpack for uninstalled chips and unregistered firmware. Scrap and quest items are stored separately. No classical equipment paperdoll in inventory.
+Inventory retains a backpack for uninstalled chips. Scrap and quest items are stored separately. No classical equipment paperdoll in inventory.
 
 ## v0.2 personal loot
 
