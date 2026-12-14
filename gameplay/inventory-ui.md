@@ -11,7 +11,7 @@ Inventory manages collected items and resources, not equipped hardware. It reuse
 
 | Tab | Contents |
 | --- | --- |
-| Backpack | Uninstalled chips and unregistered firmware. 24 slots in a 6 × 4 grid. |
+| Backpack | Uninstalled chips. 24 slots in a 6 × 4 grid. |
 | Materials | Automatically stacked Scrap; no backpack slots consumed. |
 | Quest Items | Quest items; no inventory capacity limit. |
 
@@ -26,4 +26,4 @@ Credits (resource amount) sit right-aligned in the free end of the tab row, belo
 ## Deferred
 
 - Sorting, drag-and-drop rearrangement and dropping items need host-authoritative inventory operations. The Sort button stays disabled until they are implemented.
-- Chip and firmware representation and hardware compatibility follow the [Equipment system](equipment-system.md) with functional installation and configuration deferred to v0.4. Chip and firmware configuration is available only at the engineer; salvage only at KAI-7.
+- Chip representation, separate digital Firmware Library and hardware compatibility follow the [Equipment system](equipment-system.md) with functional installation and configuration deferred to v0.4. Chip and firmware configuration is available only at the engineer; salvage only at KAI-7.
