@@ -1,7 +1,30 @@
 # Firmware
 
-Firmware provides numerical specialization of individual chips. Generation 1–4 provides zero to three firmware sockets respectively, one module per socket. A digital library is the intended collection model. Installation and configuration are planned merchant services.
+Firmware provides numerical specialization of individual chips. Gen 1–4 provide 0–3 sockets respectively, one module per socket.
 
-Exact attributes, compatibility, stacking, acquisition, library reuse, and pricing details remain open. Firmware uses Credits rather than Scrap; whether acquisition, installation or both cost Credits remains open. Primary-chip firmware survives fusion; library unlocks are never lost through fusion. Preinstalled firmware on dropped chips is an optional playtest decision. Prefer existing combat attributes and individual ability cooldowns over new mechanics. Introduce customization gradually through loot progression.
+## Initial modules
 
-The existing functional firmware implementation is transitional and remains unchanged until the firmware/software redesign. Its identifiers must not be silently reassigned.
+| Module | Bonus (provisional) |
+| --- | --- |
+| Health | +10 HP |
+| Armor | +3 |
+| Damage | +2 |
+| Critical Chance | +2 percentage points |
+| Health Regeneration | +0.5 percentage points of maximum HP per second |
+| Movement Speed | +5% |
+
+All modules are compatible with all chip types. Duplicate modules may be installed on the same chip and stack across equipped chips. Preserve existing combat rules and attribute caps; validate extreme combinations during balancing. No firmware tiers, rarity, random rolls or new functional effects.
+
+## Library and configuration
+
+- Unlock each module once through loot or purchase. Unlocks persist in the character's digital library, with unlimited reuse. No backpack slots, sale or salvage.
+- KAI-7 installs and replaces firmware for Credits; removal is free. Replacement charges only the new installation. Prices and acquisition distribution are configurable provisional balancing values.
+- Configure equipped and backpack chips directly. Only equipped chips contribute bonuses.
+- Primary-chip firmware survives fusion; material-chip firmware is consumed with the chip. Library unlocks remain available.
+- Preinstalled firmware on dropped chips remains optional and is not required for initial implementation.
+
+All transactions and persistence follow existing host-authoritative character rules. Invalid or unaffordable actions must not change state or charge Credits.
+
+The previous functional firmware is transitional; do not silently reassign its identifiers. Software redesign is separate.
+
+See [Fabricator UI](fabricator-ui.md).

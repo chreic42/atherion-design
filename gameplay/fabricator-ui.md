@@ -41,11 +41,24 @@ Scrap is a single stackable resource in the Inventory Materials tab, not the bac
 - Execute directly without an additional confirmation. Disable unavailable actions, including caps, missing or incompatible chips and insufficient Scrap. Do not display concrete upgrade values without a valid input pair.
 - Replace the primary chip in its backpack position and consume the material chip atomically. Preserve primary firmware and library unlocks. Follow [Equipment system](equipment-system.md).
 - No automatic material selection, batch fusion or extra filters. Use existing geometric chip icons, Arabic generation numbers, Roman revisions and English labels. No permanent details panel.
-- Firmware tab content requires separate approval; do not implement it as part of fusion. Preserve existing merchant services.
+- Firmware is a separate approved service; preserve existing merchant services.
 
 ![Approved fusion layout](chip-fusion-ui.png)
 
 The preview is a layout reference only: retain exactly 24 slots (6 × 4), existing geometric icons and the correct Scrap symbol. Omit the preview's repeated heading, colored upgrade headings and separate cost labels. Example costs are not final. Shared tokens and written rules take precedence.
+
+## Firmware tab
+
+- Keep the shared dialog, status row and tabs. Show six equipped chip slots vertically beside the existing 6 × 4 backpack. Select either an equipped or backpack chip by clicking; no equipment changes in this tab.
+- Right column: selected chip icon, name, generation and revision, followed by its firmware sockets and the six-module library.
+- Automatically select the first empty socket, or the first socket if all are occupied. Clicking another socket selects it; clearly highlight the selected socket. Show installed module and bonus or empty state. Remove installed firmware using the socket's X action.
+- Each library row shows module name, bonus and a Standard Install or Unlock button with trailing negative Credits Resource Amount. Unlock purchases library access; installation is a separate action. Replacing occupied firmware charges only the new installation.
+- Disable unavailable or unaffordable actions. Gen 1 chips have no sockets and cannot receive firmware. Unlock remains a library purchase independent of socket availability.
+- Preserve existing geometric icons, shared components and tokens. No firmware drag and drop, extra shop dialog or Primary action.
+
+![Approved firmware layout](firmware-ui.png)
+
+The preview is a layout reference: retain 24 backpack slots (6 × 4), use the Credits stacked-coins icon for firmware prices, and enable affordable Unlock actions. Example prices are provisional. Written rules and shared tokens take precedence.
 
 ## References
 
