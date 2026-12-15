@@ -5,8 +5,8 @@ Six permanent components, each with exactly one chip socket, available from the 
 | Component | Shape | Base chip attribute |
 | --- | --- | --- |
 | Head | Triangle | Armor |
-| Torso | Horizontal rectangle | Health |
-| Arms | Square | Damage |
+| Torso | Square | Health |
+| Arms | Horizontal rectangle | Damage |
 | Legs | Vertical rectangle | Armor |
 | Core | Hexagon | Health |
 | Weapon | Trapezoid | Damage |
@@ -19,4 +19,6 @@ Gen 1/2/3/4 provide 0/1/2/3 firmware sockets respectively. Firmware modifies num
 
 KAI-7 provides selling, salvage, repairs, healing kit purchases, fusion and firmware services. Purchasing may be separated later. See [Fabricator UI](fabricator-ui.md). Preserve progression across body transfers; mechanism remains open.
 
-The accepted v0.2 prototype uses geometric icons and F10 revision selection. Early Access uses six reusable 2D chip graphics with transparent backgrounds, consistent perspective, dark metallic housings and subtle gold contacts. Housing silhouettes match the component shapes above. Generation colors and Roman revision labels are dynamic. Inventory, equipment slots and Fabricator reuse the graphics; the gameplay HUD retains simplified geometric symbols. World loot uses a shared pickup effect with generation color and chip graphic, retaining existing mouse pickup behavior. No individual 3D chip models are required. Final HUD design requires approval; fusion and firmware service layouts are approved.
+The accepted v0.2 prototype uses geometric icons and F10 revision selection. Early Access uses six reusable 2D chip graphics with transparent backgrounds, orthogonal top-down processor styling, dark metallic housings, gold electrical contacts and subtle circuit traces. Housing silhouettes match the component shapes above. Generation colors and Roman revision labels are dynamic. Inventory, equipment slots and Fabricator reuse the graphics; the gameplay HUD retains simplified geometric symbols. World loot uses a shared pickup effect with generation color and chip graphic, retaining existing mouse pickup behavior. No individual 3D chip models are required. Final HUD design requires approval; fusion and firmware service layouts are approved.
+
+Approved [chip artwork sheet](../ui/icons/items/chip-design.png): top row Head, Arms, Torso; bottom row Legs, Core, Weapon. Prepare six individual transparent 256 × 256 px graphics with separate generation-color masks. Preserve neutral metal and gold contacts; tint only the designated accent areas using existing generation tokens. Overlay Roman revision I–V dynamically in Rajdhani. Validate readability at 64 × 64 px.
