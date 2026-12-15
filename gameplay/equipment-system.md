@@ -1,30 +1,22 @@
 # Equipment system
 
-## Permanent hardware
+Six permanent components, each with exactly one chip socket, available from the beginning. No hardware levels or socket unlock progression.
 
-The player retains permanent equipment components instead of replacing them with random weapons or armor drops. The four permanent components are Head, Torso, Legs and Weapon. Mobility/Boots are merged into Legs; Amulet/Resonance is removed.
-
-Each component has its own hardware level, capped by character level. Upgrades improve base attributes and unlock additional chip sockets at selected milestones. Installed chips and firmware survive upgrades. Deterministic base progression is the preferred direction; initial attribute targets and socket milestones are defined in [Balancing](balancing.md). Per-component linear increases are defined there.
-
-## Chips
-
-Chips are reusable physical items with numerical attributes, quality and potentially randomized values. Stronger chips can replace existing ones; character level alone should not invalidate older chips. Compatibility restricts some chips to specific components. For example, movement speed, dodge cooldown and dodge distance are suitable Legs attributes; armor may be available across multiple components. Initial compatibility is defined below; chips have no item level or level requirement. Initial stacking and rarity ranges are defined in [Balancing](balancing.md).
-
-## Firmware
-
-Each hardware component supports at most one active firmware modification. Firmware changes functionality rather than merely adding numerical bonuses. Collected firmware is automatically unlocked in a permanent digital library, consumes no backpack slots and can be reinstalled. See [Firmware](firmware.md) for the initial roster and acquisition model. Exclusive boss drops, guaranteed rewards and drop rates remain undecided.
-
-## Services
-
-KAI-7 (Fabricator) handles mechanical repairs, selling and salvage. A new hardware/software engineer in Albedo handles hardware upgrades, chip installation, removal, replacement, fusion, firmware configuration. Removed chips return to inventory. Configuration is read-only away from service NPCs. Chip and firmware configuration is free. Hardware upgrade costs are defined in [Balancing](balancing.md), fusion costs in [Loot and crafting](loot-and-crafting.md). Optional reroll mechanics remain open.
-
-## Initial attribute compatibility
-
-| Hardware | Base attributes | Compatible chip attributes |
+| Component | Shape | Base chip attribute |
 | --- | --- | --- |
-| Head | Armor | Armor, Critical Chance |
-| Torso | Armor, Health | Armor, Health, Health Regeneration |
-| Legs | Armor | Armor, Movement Speed, Dodge Distance, Dodge cooldown, Stomp cooldown |
-| Weapon | Damage | Damage, Critical Chance, Overhead Strike cooldown, Plasma Overload cooldown |
+| Head | Triangle | Armor |
+| Torso | Horizontal rectangle | Health |
+| Arms | Square | Damage |
+| Legs | Vertical rectangle | Armor |
+| Core | Hexagon | Health |
+| Weapon | Trapezoid | Damage |
 
-Cooldown modifiers target individual abilities, not a global cooldown stat. Chips modify numerical values; firmware modifies behavior. Initial modifier ranges and stacking limits are defined in [Balancing](balancing.md).
+Chips are physical, reusable, component-specific items. Each has Generation 1–4 and Revision I–V, with deterministic base values. No Common chips, random rolls, hybrid chips or item level requirements. All drops start at Rev I. Higher generations can drop directly. Generation affects only firmware socket count; revision alone determines the base chip attribute.
+
+Players equip, remove and swap chips directly in Inventory. Empty sockets grant no chip bonus. Generation and revision fusion are deterministic merchant services planned for v0.4. Two chips of identical component, generation and revision plus Scrap produce one chip with the chosen axis increased by one; the other axis remains unchanged. Gen 4 and Rev V are the respective caps. The primary chip retains its installed firmware; the material chip is consumed and its installed firmware is not transferred. Unlocked library entries remain available. No failure chance or additional Credit cost. Direct higher-generation drops mitigate exponential fusion requirements. Exact Scrap costs remain open.
+
+Gen 1/2/3/4 provide 0/1/2/3 firmware sockets respectively. Firmware modifies numerical attributes; software provides active and passive abilities. See [Firmware](firmware.md) and [Software](software.md).
+
+KAI-7 retains selling, salvage and repairs. Merchant assignment and UI for new upgrade and firmware services remain open. Preserve progression across body transfers; mechanism remains open.
+
+The accepted v0.2 prototype uses geometric icons and F10 revision selection. Final chip assets use six reusable low-poly models with replaceable generation colors and revision labels. Final HUD and service designs require approval.

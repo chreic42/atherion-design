@@ -6,7 +6,7 @@
 
 ## Layout
 - Compact centered continuous petrol surface with a flat action area and raised shoulders with 45° transitions above and below; right shoulder is 16 px wider in the matrix variant. Center the action area, not the outer contour. Use shared UI foundations, tokens, chamfers and restrained glow.
-- Left shoulder: health, durability and healing charges. Right shoulder: level and XP; hardware matrix only in #127. For #123 reserve the matrix area without rendering slots, preserving the approved contour.
+- Left shoulder: health, durability and healing charges. Right shoulder: level and XP; six equipment icons in the reserved matrix area.
 - No horizontal HP or XP bars, MP or skill-point indicators.
 
 ## Battery geometry
@@ -29,9 +29,9 @@
 ## Level and XP
 - Prominent level number with LVL label. Violet vertical XP battery with exactly 10 equal segments and partial fill. No pulse. Exact XP values in tooltip only.
 
-## Hardware matrix (#127 only)
-- Four unlabeled rows: Head, Torso, Legs, Weapon. Slot count follows progression configuration; five is the preview count, not a verified gameplay limit. Fully filled petrol active, amber available, dark petrol locked. No outlines, glow or animation. Provide accessible state details and tooltips.
-- Maintain 16 px between firmware and XP; grow right shoulder outward if configured count requires it. Durability-induced hardware failures are an open gameplay idea, not a requirement.
+## Equipment indicators
+
+Six compact icons in a 3 × 2 prototype arrangement. Shape identifies component; grey means empty and generation color means equipped. No revision labels. Final size and geometry remain open; the existing generated matrix preview is obsolete for this area only.
 
 ## Reference interpretation
 The generated SVG is the geometry reference; action icons and preview state are illustrative. Actual font metrics and dynamic keycap widths must be validated in Godot. Written requirements and shared design tokens take precedence (including durability placement, segment count, group spacing, compact scale and restrained glow). Credits, minimap, quest display and environment shown are contextual only and outside this scope. Preserve gameplay and multiplayer behavior.

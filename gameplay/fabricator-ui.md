@@ -1,6 +1,6 @@
 # Fabricator UI
 
-KAI-7 provides Sell, Salvage and Repair services. Hardware upgrades belong to the Engineer. Equipment management belongs to Inventory.
+KAI-7 provides Sell, Salvage and Repair services. Chip upgrade services and their merchant assignment remain open. Equipment management belongs to Inventory.
 
 ## Layout
 
@@ -24,7 +24,7 @@ KAI-7 provides Sell, Salvage and Repair services. Hardware upgrades belong to th
 
 ## Maximum rarity filter
 
-- Labelled "Maximum rarity". Options: All rarities (default), Common, Uncommon, Rare, Epic, Legendary.
+- Labelled "Maximum rarity". Existing filter remains unchanged in the prototype. Final chip filter uses Gen 1–4 (Uncommon through Legendary); Common is not a chip generation.
 - A selected rarity includes all items up to and including that rarity (for example Rare includes Common, Uncommon and Rare). All rarities and Legendary therefore include every item.
 - Identical semantics on the Sell and Salvage tabs; the filter persists when switching tabs.
 - Items above the selected rarity are shown as unavailable in the backpack and cannot be selected; a selection that no longer matches is cleared.

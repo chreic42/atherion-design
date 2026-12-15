@@ -1,6 +1,6 @@
 # Inventory UI
 
-Inventory manages collected items and resources, not equipped hardware. It reuses the Fabricator dialog styling and shared components: Dialog, Tab Control, Backpack Grid, Item Slot and Icon Button. No equipment paperdoll, character attributes, filters, equipment comparison or equip/unequip actions.
+Inventory manages equipment, collected items and resources using shared UI components. No paperdoll or separate equipment dialog.
 
 ## Structure
 
@@ -19,11 +19,8 @@ Credits (resource amount) sit right-aligned in the free end of the tab row, belo
 
 ## Backpack
 
-- Left: Backpack Grid without a heading or icon; a right-aligned row above the grid shows occupied / total slots and a ghost Sort Icon Button.
-- Right, separated by a vertical divider: selected item details with icon (rarity-colored), name (rarity-colored, emphasized with semibold heading font at `{font.size.headlineMedium}`), rarity and category, attribute rows and sale value. Without a selection, show a short hint centered horizontally and vertically in the details area. Overflowing details scroll inside the column instead of growing the dialog.
-- Clicking a slot selects it; clicking the selected slot clears the selection. Slots are rarity-neutral (see the Item Slot component).
+Left: six vertical equipment slots. Right: existing 6 × 4 backpack grid. Empty equipment slots show grey component shapes; occupied slots and backpack chips show generation color and Roman revision. Use tooltips for attributes; no detail panel, equip buttons, drag highlighting or dimming.
 
-## Deferred
+Drag and drop to equip, unequip, move or swap. Reject incompatible destinations and cancel outside the inventory. Operations are atomic and host-authoritative; preserve slot positions across save/load. Sorting and dropping items remain separate scope.
 
-- Sorting, drag-and-drop rearrangement and dropping items need host-authoritative inventory operations. The Sort button stays disabled until they are implemented.
-- Chip representation, separate digital Firmware Library and hardware compatibility follow the [Equipment system](equipment-system.md) with functional installation and configuration deferred to v0.4. Chip and firmware configuration is available only at the engineer; salvage only at KAI-7.
+Final rendered reference remains pending; the accepted prototype defines current behavior.

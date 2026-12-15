@@ -31,7 +31,7 @@ Higher tiers offer stronger enemies, additional mechanics and better loot chance
 
 ## Progression
 
-Initial character and hardware level cap: 30. Retain five chip sockets per component. Focus on chip optimization, additional firmware, build combinations and expedition difficulty rather than indefinite numerical progression. Existing equipment should not automatically become obsolete. Cosmetic rewards may follow later.
+Initial character level cap: 30. Retain six components with one chip each. Focus on chip optimization, additional firmware and software, build combinations and expedition difficulty rather than indefinite numerical progression. Existing equipment should not automatically become obsolete. Cosmetic rewards may follow later.
 
 ## Roadmap
 
