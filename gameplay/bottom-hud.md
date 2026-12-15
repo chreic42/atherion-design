@@ -38,7 +38,8 @@
 - Equipped: generation-colored outline and subtly tinted dark interior; centered white Roman revision I–V in Rajdhani. Empty: neutral grey shape without numeral.
 - No additional slot frames, socket indicators or animations. Detailed processor artwork remains outside the HUD.
 - Preserve level, XP battery and remaining HUD layout. Validate all revisions at supported UI scales.
-- Approved PNG supersedes the generated SVG for equipment indicators only; written shape mapping takes precedence. Update the layout and generated reference during implementation.
+- Approved PNG supersedes the generated SVG for equipment indicators only; written shape mapping takes precedence.
+- Implementation (`equipment` block in `bottom-hud.layout.yaml`, rendered into `bottom-hud.svg`): grid origin (586, 48), centered under the level label with a 30 px gap to the XP battery. Shapes fill the 24 px cell; 2 px (`border.active`) outlines in the generation color (Gen 1–4: uncommon, rare, epic, legendary rarity tokens); interior `color.surfaceHigh` tinted 22 % toward the generation color. Revision numerals: Rajdhani SemiBold 11 px, `color.text` with a 2 px black outline, centered on the shape's vertex centroid (lower in the Head triangle). Empty: solid neutral grey `#69777E` shape (fill and outline), no numeral.
 
 ## Reference interpretation
 The generated SVG is the geometry reference; action icons and preview state are illustrative. Actual font metrics and dynamic keycap widths must be validated in Godot. Written requirements and shared design tokens take precedence (including durability placement, segment count, group spacing, compact scale and restrained glow). Credits, minimap, quest display and environment shown are contextual only and outside this scope. Preserve gameplay and multiplayer behavior.

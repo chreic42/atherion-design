@@ -106,49 +106,185 @@
     "height": 28,
     "font": "{font.size.titleLarge}"
   },
-  "matrix": {
+  "equipment": {
     "issue": 127,
     "origin": [
-      572,
+      586,
       48
     ],
-    "rows": [
+    "columns": 3,
+    "rows": 2,
+    "size": "{spacing.24}",
+    "gap": "{spacing.4}",
+    "note": "80 x 52 px grid centred under the level label; retains a 30 px gap to the XP battery",
+    "order": [
       "Head",
       "Torso",
+      "Arms",
       "Legs",
+      "Core",
       "Weapon"
     ],
-    "previewSlots": 5,
-    "chipSize": 12,
-    "chipCut": "{cut.none}",
-    "chipGap": "{spacing.4}",
-    "firmwareWidth": "{spacing.24}",
-    "firmwareGap": "{spacing.8}",
-    "firmwareCut": "{cut.xs}",
-    "rowGap": "{spacing.8}",
-    "colors": [
-      "{palette.cyan.2}",
-      "{color.feedback.warning}",
-      "{palette.surface.5}"
+    "shapes": {
+      "Head": [
+        [
+          0.5,
+          0.02
+        ],
+        [
+          1,
+          0.96
+        ],
+        [
+          0,
+          0.96
+        ]
+      ],
+      "Torso": [
+        [
+          0.06,
+          0.06
+        ],
+        [
+          0.94,
+          0.06
+        ],
+        [
+          0.94,
+          0.94
+        ],
+        [
+          0.06,
+          0.94
+        ]
+      ],
+      "Arms": [
+        [
+          0,
+          0.2
+        ],
+        [
+          1,
+          0.2
+        ],
+        [
+          1,
+          0.8
+        ],
+        [
+          0,
+          0.8
+        ]
+      ],
+      "Legs": [
+        [
+          0.18,
+          0
+        ],
+        [
+          0.82,
+          0
+        ],
+        [
+          0.82,
+          1
+        ],
+        [
+          0.18,
+          1
+        ]
+      ],
+      "Core": [
+        [
+          0.25,
+          0.06
+        ],
+        [
+          0.75,
+          0.06
+        ],
+        [
+          1,
+          0.5
+        ],
+        [
+          0.75,
+          0.94
+        ],
+        [
+          0.25,
+          0.94
+        ],
+        [
+          0,
+          0.5
+        ]
+      ],
+      "Weapon": [
+        [
+          0.22,
+          0.12
+        ],
+        [
+          0.78,
+          0.12
+        ],
+        [
+          1,
+          0.88
+        ],
+        [
+          0,
+          0.88
+        ]
+      ]
+    },
+    "outlineWidth": "{border.active}",
+    "interior": "{color.surfaceHigh}",
+    "interiorTint": 0.22,
+    "generationColors": [
+      "{color.rarity.uncommon}",
+      "{color.rarity.rare}",
+      "{color.rarity.epic}",
+      "{color.rarity.legendary}"
     ],
-    "overflow": "derive matrix width from configured maximum; grow right shoulder outward and retain 16px XP gap"
+    "empty": "#69777E",
+    "revisionFont": {
+      "family": "Rajdhani",
+      "weight": 600,
+      "size": 11,
+      "color": "{color.text}",
+      "outline": 2
+    },
+    "revisionCenter": "vertex centroid of the shape (Head numeral sits lower)"
   },
   "preview": {
     "level": 37,
     "health": 0.72,
     "xp": 0.65,
     "healingBinding": "TAB",
-    "occupied": [
-      3,
-      2,
-      1,
-      2
-    ],
-    "firmware": [
-      0,
-      1,
-      2,
-      2
+    "equipment": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      null,
+      [
+        4,
+        4
+      ],
+      [
+        3,
+        3
+      ],
+      [
+        1,
+        5
+      ]
     ]
   }
 }

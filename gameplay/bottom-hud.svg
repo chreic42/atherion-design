@@ -86,30 +86,17 @@
 <path d="M90 108 H118 L120 110 V122 L118 124 H90 L88 122 V110 Z" fill="#061318" stroke="#435D65" stroke-width="1"/>
 <text x="104" y="116" text-anchor="middle" dominant-baseline="central" font-family="Inter,sans-serif" font-weight="500" font-size="11" fill="#E4F0F2">TAB</text>
 <text x="626" y="26" text-anchor="middle" dominant-baseline="central" font-family="Rajdhani,sans-serif" font-weight="600" font-size="22" fill="#E4F0F2">LVL 37</text>
-<path d="M572 48 H584 L584 48 V60 L584 60 H572 L572 60 V48 Z" fill="#087F92" stroke="none" stroke-width="1"/>
-<path d="M588 48 H600 L600 48 V60 L600 60 H588 L588 60 V48 Z" fill="#087F92" stroke="none" stroke-width="1"/>
-<path d="M604 48 H616 L616 48 V60 L616 60 H604 L604 60 V48 Z" fill="#087F92" stroke="none" stroke-width="1"/>
-<path d="M620 48 H632 L632 48 V60 L632 60 H620 L620 60 V48 Z" fill="#FFAD48" stroke="none" stroke-width="1"/>
-<path d="M636 48 H648 L648 48 V60 L648 60 H636 L636 60 V48 Z" fill="#173B45" stroke="none" stroke-width="1"/>
-<path d="M658 48 H678 L680 50 V58 L678 60 H658 L656 58 V50 Z" fill="#087F92" stroke="none" stroke-width="1"/>
-<path d="M572 68 H584 L584 68 V80 L584 80 H572 L572 80 V68 Z" fill="#087F92" stroke="none" stroke-width="1"/>
-<path d="M588 68 H600 L600 68 V80 L600 80 H588 L588 80 V68 Z" fill="#087F92" stroke="none" stroke-width="1"/>
-<path d="M604 68 H616 L616 68 V80 L616 80 H604 L604 80 V68 Z" fill="#FFAD48" stroke="none" stroke-width="1"/>
-<path d="M620 68 H632 L632 68 V80 L632 80 H620 L620 80 V68 Z" fill="#173B45" stroke="none" stroke-width="1"/>
-<path d="M636 68 H648 L648 68 V80 L648 80 H636 L636 80 V68 Z" fill="#173B45" stroke="none" stroke-width="1"/>
-<path d="M658 68 H678 L680 70 V78 L678 80 H658 L656 78 V70 Z" fill="#FFAD48" stroke="none" stroke-width="1"/>
-<path d="M572 88 H584 L584 88 V100 L584 100 H572 L572 100 V88 Z" fill="#087F92" stroke="none" stroke-width="1"/>
-<path d="M588 88 H600 L600 88 V100 L600 100 H588 L588 100 V88 Z" fill="#FFAD48" stroke="none" stroke-width="1"/>
-<path d="M604 88 H616 L616 88 V100 L616 100 H604 L604 100 V88 Z" fill="#173B45" stroke="none" stroke-width="1"/>
-<path d="M620 88 H632 L632 88 V100 L632 100 H620 L620 100 V88 Z" fill="#173B45" stroke="none" stroke-width="1"/>
-<path d="M636 88 H648 L648 88 V100 L648 100 H636 L636 100 V88 Z" fill="#173B45" stroke="none" stroke-width="1"/>
-<path d="M658 88 H678 L680 90 V98 L678 100 H658 L656 98 V90 Z" fill="#173B45" stroke="none" stroke-width="1"/>
-<path d="M572 108 H584 L584 108 V120 L584 120 H572 L572 120 V108 Z" fill="#087F92" stroke="none" stroke-width="1"/>
-<path d="M588 108 H600 L600 108 V120 L600 120 H588 L588 120 V108 Z" fill="#087F92" stroke="none" stroke-width="1"/>
-<path d="M604 108 H616 L616 108 V120 L616 120 H604 L604 120 V108 Z" fill="#FFAD48" stroke="none" stroke-width="1"/>
-<path d="M620 108 H632 L632 108 V120 L632 120 H620 L620 120 V108 Z" fill="#173B45" stroke="none" stroke-width="1"/>
-<path d="M636 108 H648 L648 108 V120 L648 120 H636 L636 120 V108 Z" fill="#173B45" stroke="none" stroke-width="1"/>
-<path d="M658 108 H678 L680 110 V118 L678 120 H658 L656 118 V110 Z" fill="#173B45" stroke="none" stroke-width="1"/>
+<path d="M598 49.44 L609 70.12 L587 70.12 Z" fill="#234e4a" stroke="#65C99A" stroke-width="2"/>
+<text x="598" y="63.22666666666667" text-anchor="middle" dominant-baseline="central" font-family="Rajdhani,sans-serif" font-weight="600" font-size="11" fill="#E4F0F2" stroke="#000" stroke-width="2" paint-order="stroke">I</text>
+<path d="M616.32 50.32 L635.68 50.32 L635.68 69.68 L616.32 69.68 Z" fill="#1f4060" stroke="#568BFA" stroke-width="2"/>
+<text x="626" y="60" text-anchor="middle" dominant-baseline="central" font-family="Rajdhani,sans-serif" font-weight="600" font-size="11" fill="#E4F0F2" stroke="#000" stroke-width="2" paint-order="stroke">II</text>
+<path d="M643 53.4 L665 53.4 L665 66.6 L643 66.6 Z" fill="#69777E" stroke="#69777E" stroke-width="2"/>
+<path d="M590.96 77 L605.04 77 L605.04 99 L590.96 99 Z" fill="#454838" stroke="#FFAD48" stroke-width="2"/>
+<text x="598" y="88" text-anchor="middle" dominant-baseline="central" font-family="Rajdhani,sans-serif" font-weight="600" font-size="11" fill="#E4F0F2" stroke="#000" stroke-width="2" paint-order="stroke">IV</text>
+<path d="M620.5 78.32 L631.5 78.32 L637 88 L631.5 97.68 L620.5 97.68 L615 88 Z" fill="#30405b" stroke="#A18CE5" stroke-width="2"/>
+<text x="626" y="88" text-anchor="middle" dominant-baseline="central" font-family="Rajdhani,sans-serif" font-weight="600" font-size="11" fill="#E4F0F2" stroke="#000" stroke-width="2" paint-order="stroke">III</text>
+<path d="M647.84 79.64 L660.16 79.64 L665 96.36 L643 96.36 Z" fill="#234e4a" stroke="#65C99A" stroke-width="2"/>
+<text x="654" y="88" text-anchor="middle" dominant-baseline="central" font-family="Rajdhani,sans-serif" font-weight="600" font-size="11" fill="#E4F0F2" stroke="#000" stroke-width="2" paint-order="stroke">V</text>
 <path d="M184 48 H224 L228 52 V92 L224 96 H184 L180 92 V52 Z" fill="#102B34" stroke="#087F92" stroke-width="1"/>
 <g transform="translate(180 48)">
 <path d="M12 35 L31 10 L38 16 L19 37 Z M10 28 L23 39" fill="none" stroke="#16D9F0" stroke-width="2"/>
