@@ -15,7 +15,7 @@ Chips are physical, reusable, component-specific items. Each has Generation 1–
 
 Players equip, remove and swap chips directly in Inventory. Empty sockets grant no chip bonus. Generation and revision fusion are deterministic merchant services planned for v0.4. Two chips of identical component, generation and revision plus Scrap produce one chip with the chosen axis increased by one; the other axis remains unchanged. Gen 4 and Rev V are the respective caps. The primary chip retains its installed firmware; the material chip is consumed and its installed firmware is not transferred. Unlocked library entries remain available. No failure chance or additional Credit cost. Direct higher-generation drops mitigate exponential fusion requirements. Exact Scrap costs remain open.
 
-Gen 1/2/3/4 provide 0/1/2/3 firmware sockets respectively. Firmware modifies numerical attributes; software provides active and passive abilities. See [Firmware](firmware.md) and [Software](software.md).
+Gen 1/2/3/4 provide 0/1/2/3 firmware sockets respectively. Firmware modifies numerical attributes; software narratively explains automatic level-based ability unlocks. See [Firmware](firmware.md) and [Software](software.md).
 
 KAI-7 provides selling, salvage, repairs, healing kit purchases, fusion and firmware services. Purchasing may be separated later. See [Fabricator UI](fabricator-ui.md). Preserve progression across body transfers; mechanism remains open.
 

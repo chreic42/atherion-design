@@ -1,7 +1,18 @@
 # Software
 
-Software provides character-wide active and passive abilities, distinct from numerical firmware. A digital library is the intended collection model.
+Software is the narrative explanation for automatic character-level ability unlocks, not a separate progression or equipment system for Early Access.
 
-Retain the existing ability roster and level unlocks until the software design is approved. Library acquisition, configuration, active/passive limits and interaction with level unlocks remain open. Functional effects from the former firmware concept are candidates, not approved requirements.
+| Level | Default binding | Ability |
+| --- | --- | --- |
+| 1 | LMB | Standard Attack |
+| 1 | RMB | Resonance Strike |
+| 1 | Space | Dodge |
+| 3 | Q | Overhead Strike |
+| 5 | W | Stomp |
+| 12 | E | Plasma Overload |
 
-See [Progression](progression.md).
+New abilities become available automatically at the required level. Accompany new unlocks with a brief Aetherion system message, e.g. "Software update complete. Overhead Strike is now available." Locked HUD slots retain their required-level indication.
+
+No software library, passive modules, purchases, upgrades, loadout selection or separate merchant/UI page. Alternative abilities and passive software are possible post-Early-Access extensions, not current requirements.
+
+See [Progression](progression.md) and [Balancing](balancing.md).
