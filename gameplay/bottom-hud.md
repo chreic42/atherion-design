@@ -31,7 +31,14 @@
 
 ## Equipment indicators
 
-Six compact icons in a 3 × 2 prototype arrangement. Shape identifies component; grey means empty and generation color means equipped. No revision labels. Final size and geometry remain open; the existing generated matrix preview is obsolete for this area only.
+![Approved equipment HUD reference](equipment-hud.png)
+
+- Six simplified geometric indicators in a 3 × 2 grid, 24 × 24 logical px each, 4 px gaps (80 × 52 px total).
+- Top row: Head triangle, Torso square, Arms horizontal rectangle. Bottom row: Legs vertical rectangle, Core hexagon, Weapon trapezoid.
+- Equipped: generation-colored outline and subtly tinted dark interior; centered white Roman revision I–V in Rajdhani. Empty: neutral grey shape without numeral.
+- No additional slot frames, socket indicators or animations. Detailed processor artwork remains outside the HUD.
+- Preserve level, XP battery and remaining HUD layout. Validate all revisions at supported UI scales.
+- Approved PNG supersedes the generated SVG for equipment indicators only; written shape mapping takes precedence. Update the layout and generated reference during implementation.
 
 ## Reference interpretation
 The generated SVG is the geometry reference; action icons and preview state are illustrative. Actual font metrics and dynamic keycap widths must be validated in Godot. Written requirements and shared design tokens take precedence (including durability placement, segment count, group spacing, compact scale and restrained glow). Credits, minimap, quest display and environment shown are contextual only and outside this scope. Preserve gameplay and multiplayer behavior.
