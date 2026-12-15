@@ -111,17 +111,15 @@ function groupView() {
 }
 
 function minimapView() {
-  const { padding: p, mapSize: map } = minimap;
+  const { size: w, cut, border } = minimap;
+  assert.equal(minimap.fit, 'cover');
   const [aspectX, aspectY] = minimap.renderAspect;
   const sampleWidth = 120;
   const sampleHeight = number(sampleWidth * aspectY / aspectX);
-  const w = map + 2 * p;
-  const inner = cutPath(p, p, map, map, minimap.innerCut);
-  return size(w, w, frame(0, 0, w, w, minimap.cut, minimap.border) + `
-<clipPath id="map-clip"><path d="${inner}"/></clipPath>
+  const outline = cutPath(border / 2, border / 2, w - border, w - border, cut);
+  return size(w, w, `<clipPath id="map-clip"><path d="${cutPath(0, 0, w, w, cut)}"/></clipPath>
 <g clip-path="url(#map-clip)">
-  <path d="${inner}" fill="${color('surfaceLowest')}"/>
-  <svg x="${p}" y="${p}" width="${map}" height="${map}" viewBox="0 0 ${sampleWidth} ${sampleHeight}" preserveAspectRatio="xMidYMid meet">
+  <svg width="${w}" height="${w}" viewBox="0 0 ${sampleWidth} ${sampleHeight}" preserveAspectRatio="xMidYMid slice">
     <rect width="${sampleWidth}" height="${sampleHeight}" fill="${color('surfaceHigh')}"/>
     <path d="M12 80H47V34H100 M47 80V92H82" fill="none" stroke="${color('outlineMuted')}" stroke-width="${token('spacing.8')}"/>
     <path d="M92 0H120V100H110L85 79V51L92 39Z" fill="${color('surfaceLowest')}"/>
@@ -131,19 +129,23 @@ function minimapView() {
     <path d="M77 18l5 5-5 5-5-5Z" fill="${color('questObjective')}"/>
   </svg>
 </g>
-<path d="${inner}" fill="none" stroke="${color('outline')}" stroke-width="${minimap.border}"/>`);
+<path d="${outline}" fill="none" stroke="${color('outline')}" stroke-width="${border}"/>`);
 }
 
 function questView() {
-  const { maxWidth: width, titleLineHeight, textLineHeight, gap } = quest;
-  const description = ['Restore the facility systems and locate', 'the control room.'];
+  const { textWidth, paddingX: px, paddingY: py, titleLineHeight, textLineHeight, gap } = quest;
+  const description = ['Restore the facility systems', 'and locate the control room.'];
   const objective = '◆ Reach the control room';
-  const descY = titleLineHeight + gap;
+  const width = textWidth + 2 * px;
+  const descY = py + titleLineHeight + gap;
   const objectiveY = descY + description.length * textLineHeight + gap;
-  const markup = text(0, titleLineHeight / 2, 'Transfer Facility', quest.titleSize, { ...heading, shadow: true })
-    + description.map((line, i) => text(0, descY + (i + 0.5) * textLineHeight, line, quest.textSize, { shadow: true })).join('')
-    + text(0, objectiveY + textLineHeight / 2, objective, quest.textSize, { fill: color('questObjective'), shadow: true });
-  return size(width, objectiveY + textLineHeight, markup);
+  const height = objectiveY + textLineHeight + py;
+  const outline = cutPath(quest.border / 2, quest.border / 2, width - quest.border, height - quest.border, quest.cut);
+  const markup = `<path d="${outline}" fill="url(#hud-surface)" fill-opacity="${token('surface.opacity')}" stroke="${color('outline')}" stroke-width="${quest.border}"/>`
+    + text(px, py + titleLineHeight / 2, 'Transfer Facility', quest.titleSize, heading)
+    + description.map((line, i) => text(px, descY + (i + 0.5) * textLineHeight, line, quest.textSize)).join('')
+    + text(px, objectiveY + textLineHeight / 2, objective, quest.textSize, { fill: color('questObjective') });
+  return size(width, height, markup);
 }
 
 function avatarView() {
@@ -292,7 +294,7 @@ write('gameplay/hud-layout-conversation.svg', 'Gameplay HUD: transmission replac
 write('gameplay/hud-layout-200.svg', 'Gameplay HUD at 200%: centered Encounter HUD with symmetric neighbor clearance', maximum);
 write('gameplay/minimap.svg', 'Minimap: schematic terrain and placeholder marker art', minimapView());
 // Standalone text previews leave room for glyph overhang and shadows, outside the layout bounds.
-write('gameplay/quest-tracker.svg', 'Quest Tracker: wrapped example with no background', questView(), 4);
+write('gameplay/quest-tracker.svg', 'Quest Tracker: wrapped example on the production petrol panel', questView(), 4);
 write('gameplay/group-hud.svg', 'Group HUD: downed label treatment is illustrative', groupView(), 4);
 write('components/segmented-progress-bar.svg', 'Horizontal HP battery: partial fill', batteryView(segmented.previewOrientation === 'horizontal', 0.72));
 write('components/segmented-progress-bar-vertical.svg', 'Vertical HP battery: critical state, reduced motion', batteryView(false, 0.17));

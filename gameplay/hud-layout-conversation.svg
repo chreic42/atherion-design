@@ -14,11 +14,9 @@
 <g id="bottom" transform="translate(280 556)"><defs><linearGradient id="surface" x2="0" y2="1"><stop stop-color="#102B34"/><stop offset="1" stop-color="#050C10"/></linearGradient></defs><g fill-opacity="0.75">
 <path d="M8 0 H148 L180 32 H540 L572 0 H728 L736 8 V132 L728 140 H572 L548 116 H172 L148 140 H8 L0 132 V8 Z" fill="url(#surface)" stroke="#087F92" stroke-width="1"/>
 </g></g>
-<g id="minimap" transform="translate(1112 24)"><path d="M8.5 0.5H135.5L143.5 8.5V135.5L135.5 143.5H8.5L0.5 135.5V8.5Z" fill="url(#hud-surface)" fill-opacity="0.75" stroke="url(#hud-border)" stroke-width="1"/>
-<clipPath id="map-clip"><path d="M12 8H132L136 12V132L132 136H12L8 132V12Z"/></clipPath>
+<g id="minimap" transform="translate(1080 24)"><clipPath id="map-clip"><path d="M8 0H168L176 8V168L168 176H8L0 168V8Z"/></clipPath>
 <g clip-path="url(#map-clip)">
-  <path d="M12 8H132L136 12V132L132 136H12L8 132V12Z" fill="#050C10"/>
-  <svg x="8" y="8" width="128" height="128" viewBox="0 0 120 100" preserveAspectRatio="xMidYMid meet">
+  <svg width="176" height="176" viewBox="0 0 120 100" preserveAspectRatio="xMidYMid slice">
     <rect width="120" height="100" fill="#102B34"/>
     <path d="M12 80H47V34H100 M47 80V92H82" fill="none" stroke="#146474" stroke-width="8"/>
     <path d="M92 0H120V100H110L85 79V51L92 39Z" fill="#050C10"/>
@@ -28,8 +26,8 @@
     <path d="M77 18l5 5-5 5-5-5Z" fill="#FFAD48"/>
   </svg>
 </g>
-<path d="M12 8H132L136 12V132L132 136H12L8 132V12Z" fill="none" stroke="#087F92" stroke-width="1"/></g>
-<g id="quest" transform="translate(1032 629)"><text x="0" y="8.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="12" fill="#E4F0F2" style="text-shadow: 0 1px 2px #050C10">Transfer Facility</text><text x="0" y="28" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#E4F0F2" style="text-shadow: 0 1px 2px #050C10">Restore the facility systems and locate</text><text x="0" y="42" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#E4F0F2" style="text-shadow: 0 1px 2px #050C10">the control room.</text><text x="0" y="60" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="11" fill="#FFAD48" style="text-shadow: 0 1px 2px #050C10">◆ Reach the control room</text></g>
+<path d="M8.5 0.5H167.5L175.5 8.5V167.5L167.5 175.5H8.5L0.5 167.5V8.5Z" fill="none" stroke="#087F92" stroke-width="1"/></g>
+<g id="quest" transform="translate(1000 216)"><path d="M8.5 0.5H247.5L255.5 8.5V90.5L247.5 98.5H8.5L0.5 90.5V8.5Z" fill="url(#hud-surface)" fill-opacity="0.75" stroke="#087F92" stroke-width="1"/><text x="16" y="18.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="16" fill="#E4F0F2">Transfer Facility</text><text x="16" y="42" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="14" fill="#E4F0F2">Restore the facility systems</text><text x="16" y="60" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="14" fill="#E4F0F2">and locate the control room.</text><text x="16" y="82" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="14" fill="#FFAD48">◆ Reach the control room</text></g>
 <g id="conversation" transform="translate(16 16)"><path d="M8.5 0.5H535.5L543.5 8.5V76.5L535.5 84.5H8.5L0.5 76.5V8.5Z" fill="url(#hud-surface)" fill-opacity="0.75" stroke="#087F92" stroke-width="1"/><text x="16" y="18.5" dominant-baseline="central" text-anchor="start" font-family="Rajdhani, sans-serif" font-weight="600" font-size="16" fill="#E4F0F2">Operator</text><text x="16" y="47" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="14" fill="#E4F0F2">Communication preview.</text><text x="16" y="67" dominant-baseline="central" text-anchor="start" font-family="Inter, sans-serif" font-weight="400" font-size="14" fill="#E4F0F2">No story or quest changes.</text><rect x="518" y="20.5" width="2" height="4" fill="#087F92"/><rect x="522" y="16.5" width="2" height="8" fill="#087F92"/><rect x="526" y="12.5" width="2" height="12" fill="#087F92"/></g>
 
 </svg>

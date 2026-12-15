@@ -1,12 +1,16 @@
 {
-  "maxWidth": 224,
+  "textWidth": 224,
+  "paddingX": "{layout.insetPaddingX}",
+  "paddingY": "{layout.insetPaddingY}",
+  "cut": "{cut.m}",
+  "border": "{border.standard}",
   "anchor": "bottom-right",
   "margin": "{spacing.24}",
   "minGap": "{spacing.16}",
-  "titleSize": "{font.size.labelMedium}",
-  "titleLineHeight": 17,
-  "textSize": "{font.size.labelSmall}",
-  "textLineHeight": 14,
+  "titleSize": "{font.size.titleMedium}",
+  "titleLineHeight": 21,
+  "textSize": "{font.size.bodyMedium}",
+  "textLineHeight": 18,
   "gap": "{spacing.4}",
   "heightMode": "content"
 }

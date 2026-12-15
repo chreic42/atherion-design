@@ -1,9 +1,8 @@
 {
-  "mapSize": 160,
+  "size": 176,
   "renderAspect": [6, 5],
-  "padding": "{layout.insetPaddingY}",
+  "fit": "cover",
   "cut": "{cut.m}",
-  "innerCut": "{cut.s}",
   "border": "{border.standard}",
   "anchor": "top-right",
   "margin": "{spacing.24}"
