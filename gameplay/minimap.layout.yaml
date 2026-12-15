@@ -1,5 +1,5 @@
 {
-  "mapSize": 128,
+  "mapSize": 160,
   "renderAspect": [6, 5],
   "padding": "{layout.insetPaddingY}",
   "cut": "{cut.m}",
