@@ -52,15 +52,15 @@ The preview is a layout reference only: retain exactly 24 slots (6 × 4), existi
 - Keep the shared dialog, status row and tabs; outer size remains identical across tabs and selections. No backpack in Firmware.
 - Left column: six permanent equipment components in a vertical list. Show chip shape in generation color, name, generation, revision and socket occupancy indicators. Empty equipment components use the neutral empty state. Show only actually available sockets (0–3); distinguish occupied and free sockets. Select equipped chips by clicking; no equip/unequip actions.
 - Right header: selected chip icon, name, generation and revision on the left; Active Bonuses on the right. Aggregate base and installed firmware bonuses by attribute for this chip only, with up to four distinct attributes. Update immediately after changes. Reserve sufficient header space without resizing the dialog.
-- Below header: reserve a single row for three equal-width compact firmware sockets. Hide unavailable sockets without changing individual slot width. Show installed module and bonus or empty state; integrate removal X into occupied sockets.
+- Below header: reserve one row for three equal-width compact firmware sockets at the existing occupied height (46 UI pixels). Empty and occupied sockets have identical dimensions and vertically centered content. Hide unavailable sockets without resizing the remaining sockets or reclaiming the reserved row height. Selecting a chip or socket, installing, replacing and removing firmware must not shift the library. Show installed module and bonus or empty state; integrate removal X into occupied sockets.
 - Automatically select the first empty socket, or the first socket if all are occupied. Clicking another socket selects it; clearly highlight selection.
-- Firmware Library fills remaining space. Uniform rows with subtle surfaces, module name, bonus and equal-width right-aligned Standard Install or Unlock buttons with trailing negative Credits Resource Amount. Avoid wrapping attribute names. Use shared scrollbar only when needed; only the library scrolls, while header and sockets remain visible.
+- Firmware Library fills remaining space. Use uniform, borderless row surfaces to distinguish entries without framing the buttons. Vertically center the module name, bonus and button in each row, with consistent column spacing. Keep equal-width right-aligned Standard Install or Unlock buttons with trailing negative Credits Resource Amount. Avoid wrapping attribute names. Use shared scrollbar only when needed; only the library scrolls, while header and sockets remain visible.
 - Unlock purchases library access independently of socket availability; installation is separate. Replacement charges only the new installation. Disable unavailable or unaffordable actions, including installation without an equipped chip and valid socket. Gen 1 cannot receive firmware.
 - Preserve shared components, tokens and geometric icons. No firmware drag and drop, extra shop dialog or Primary action.
 
 ![Approved firmware layout](firmware-ui.png)
 
-The preview is a layout reference: show only available socket indicators, use correct generation colors and empty states, and show the scrollbar only on overflow. Example prices are provisional. Written rules and shared tokens take precedence.
+The preview is a layout reference: use the fixed socket dimensions and borderless library rows specified above, show only available socket indicators, use correct generation colors and empty states, and show the scrollbar only on overflow. Example prices are provisional. Written rules and shared tokens take precedence.
 
 ## References
 
