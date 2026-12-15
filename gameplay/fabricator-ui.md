@@ -36,15 +36,16 @@ Scrap is a single stackable resource in the Inventory Materials tab, not the bac
 
 - Retain the shared dialog, status row and 6 × 4 backpack. Replace the right action column with two chip slots labelled Primary Chip and Material Chip, and two upgrade actions.
 - Manually select both chips by drag and drop from the backpack. Only matching component, generation and revision are valid. Selection alone does not consume items.
-- Show Generation Upgrade with generation and firmware socket change, and Revision Upgrade with revision and base attribute change. Show the Scrap cost for each action using the shared Scrap resource icon.
-- Execute directly with a Standard Fuse button, without an additional confirmation. Disable unavailable actions, including caps, missing or incompatible chips and insufficient Scrap. Do not display concrete upgrade values without a valid input pair.
+- Begin the action column with a short instruction; do not repeat the tab name as a heading. Use standard text color for both upgrade headings; reserve rarity colors for chip generations.
+- Show Generation Upgrade with generation and firmware socket change, and Revision Upgrade with revision and base attribute change. Each Standard Fuse button contains its Scrap cost as a trailing negative Resource Amount using the shared Scrap icon, consistent with Repair all.
+- Execute directly without an additional confirmation. Disable unavailable actions, including caps, missing or incompatible chips and insufficient Scrap. Do not display concrete upgrade values without a valid input pair.
 - Replace the primary chip in its backpack position and consume the material chip atomically. Preserve primary firmware and library unlocks. Follow [Equipment system](equipment-system.md).
 - No automatic material selection, batch fusion or extra filters. Use existing geometric chip icons, Arabic generation numbers, Roman revisions and English labels. No permanent details panel.
 - Firmware tab content requires separate approval; do not implement it as part of fusion. Preserve existing merchant services.
 
 ![Approved fusion layout](chip-fusion-ui.png)
 
-The preview is a layout reference only: retain exactly 24 slots (6 × 4), existing geometric icons and the correct Scrap symbol. Example costs are not final. Shared tokens and written rules take precedence.
+The preview is a layout reference only: retain exactly 24 slots (6 × 4), existing geometric icons and the correct Scrap symbol. Omit the preview's repeated heading, colored upgrade headings and separate cost labels. Example costs are not final. Shared tokens and written rules take precedence.
 
 ## References
 
