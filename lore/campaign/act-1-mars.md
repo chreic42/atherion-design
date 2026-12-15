@@ -8,19 +8,26 @@ Target main-route playtime: 75–110 minutes (provisional).
 
 ## World layout
 
-A roughly square, explorable desert region with the mining settlement at its center.
+A 250 × 250 m explorable Martian rock basin with the mining settlement at its center. Rock masses frame the north and sides; the foreground remains open for camera visibility.
 
-| Position | Location |
-| --- | --- |
-| Northwest | Transfer Facility |
-| Northeast | Communications Outpost |
-| Center | Mining Settlement |
-| Southwest | Mining Complex |
-| Southeast | Transfer Station |
+| No. | Position | Location |
+| --- | --- | --- |
+| 1 | Northwest | Manufacturing Facility |
+| 2 | North | Communications Outpost |
+| 3 | Center | Mining Settlement |
+| 4 | Southwest | Mining Dungeon I (Mining Complex) |
+| 5 | Northeast | Mining Dungeon II (optional) |
+| 6 | Southeast | Transfer Station |
 
-Story prerequisites gate access to relevant interiors. Shortcuts reduce backtracking; exact distances and layouts remain open.
+Main quest route: 1 → 2 → 3 → 4 → 2 → 6. Mine II is optional.
 
-## A – Transfer Facility
+Approved path connections (undirected): 1–2, 1–3, 2–3, 3–4, 3–5, 3–6. No direct path between 4 and 6. The settlement is the central hub.
+
+The three story facilities are handcrafted underground interiors accessed through existing reusable entrances in rock formations. The communications outpost has a small aboveground annex with satellite dish and antenna assets (#148, #149 in the game repository). Both mines use natural cave entrances and procedural interiors. Reuse the existing building and nature kits.
+
+Story prerequisites gate access to relevant interiors. Exact path geometry, entrance coordinates and encounter placement remain open.
+
+## A – Manufacturing Facility
 
 The player awakens in a mechanical combat body in the reconfiguration bay. The Operator communicates through local infrastructure, explains the transfer and claims this was the only available body. In reality Voss deliberately selected it. Security systems attack the player; Voss describes this as a malfunction and guides the escape.
 
@@ -80,7 +87,7 @@ Transfer the player's consciousness to a prepared mechanical combat body on Euro
 
 | Boss | Location | Design direction |
 | --- | --- | --- |
-| 1 | Transfer Facility | Flying security drone; introductory mechanics |
+| 1 | Manufacturing Facility | Flying security drone; introductory mechanics |
 | 2 | Mining Complex | Heavy industrial security robot; armor and ground attacks |
 | 3 | Communications Outpost | Stationary defense system; ranged attacks and area control |
 | 4 | Transfer Station | Advanced humanoid combat droid; mobile, player-like combat |
