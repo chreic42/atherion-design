@@ -15,8 +15,7 @@ Campaign completion targets level 30; the initial character level cap is 30. See
 
 | Level | Ability |
 | --- | --- |
-| 1 | Standard Attack, Dodge |
-| 2 | Resonance Strike |
+| 1 | Standard Attack, Resonance Strike, Dodge |
 | 3 | Overhead Strike |
 | 5 | Stomp |
 | 12 | Plasma Overload |
@@ -47,7 +46,7 @@ Historical character baseline targets, without chips; revalidate against the acc
 | Movement Speed (m/s) | 6 | 6 | 6 | 6 |
 | Health Regeneration (% of maximum Health/s) | 2% | 2% | 2% | 2% |
 
-Initial armor damage reduction: Armor / (Armor + 100). Critical damage remains fixed at 150%; passive regeneration starts five seconds after combat ends. Base regeneration is 2% of maximum Health per second ; future firmware modifiers remain open. Software may enable specific in-combat healing effects. See [Maintenance](maintenance.md) for healing kits and repairs.
+Initial armor damage reduction: Armor / (Armor + 100). Critical damage remains fixed at 150%; passive regeneration starts five seconds after combat ends. Base regeneration is 2% of maximum Health per second ; future firmware modifiers remain open. No passive software effects are planned for Early Access. See [Maintenance](maintenance.md) for healing kits and repairs.
 
 ## Initial ability targets
 
@@ -159,7 +158,7 @@ Credits and Scrap remain the general economy resources. Previous hardware upgrad
 
 ## Firmware and software
 
-Numerical modifiers, functional effects and acquisition rates remain open.
+Firmware bonuses and acquisition are defined in [Firmware](firmware.md) and remain subject to balancing. Software is limited to narrative automatic ability unlocks; see [Software](software.md).
 
 ## Co-op balance (v0.2)
 

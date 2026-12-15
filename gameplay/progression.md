@@ -2,7 +2,7 @@
 
 Character XP and levels unlock abilities automatically. The classical skill tree, Resonance Matrix as a skill tree, and skill points are removed. Existing attacks and dodge remain; initial unlock levels and ability balance are defined in [Balancing](balancing.md).
 
-Chip generation and revision provide deterministic equipment progression. Firmware provides numerical specialization; software provides functional specialization. The initial level cap is 30; see [Endgame](endgame.md). Body transfers must preserve equipment and library progression; the mechanism remains open.
+Chip generation and revision provide deterministic equipment progression. Firmware provides numerical specialization; software narratively explains automatic ability unlocks. The initial level cap is 30; see [Endgame](endgame.md). Body transfers must preserve equipment and library progression; the mechanism remains open.
 
 ## Combat attributes and resources
 
