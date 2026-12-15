@@ -11,7 +11,7 @@ Initial playtest baseline, not final balance. All numerical values are subject t
 | Earth | 17–25 |
 | Space Station | 25–30 |
 
-Campaign completion targets level 30; the initial character and hardware level cap is 30. See [Endgame](endgame.md).
+Campaign completion targets level 30; the initial character level cap is 30. See [Endgame](endgame.md).
 
 | Level | Ability |
 | --- | --- |
@@ -23,25 +23,20 @@ Campaign completion targets level 30; the initial character and hardware level c
 
 Plasma Overload unlocks at level 12 in the current playtest baseline; validate pacing against the campaign.
 
-## Hardware progression
+## Chip progression
 
-Hardware level is capped by character level. Each component unlocks chip sockets at hardware levels 1, 5, 10, 20 and 30, for five sockets per component and twenty total during the campaign. Firmware slots are independent.
+| Generation | Color | Base multiplier |
+| --- | --- | ---: |
+| 1 | Green | 1.00 |
+| 2 | Blue | 1.25 |
+| 3 | Purple | 1.50 |
+| 4 | Orange | 1.80 |
 
-## Initial chip rarity targets
-
-| Rarity | Color | Relative strength |
-| --- | --- | --- |
-| Common | Gray | 100% |
-| Uncommon | Green | 125% |
-| Rare | Blue | 150% |
-| Epic | Purple | 180% |
-| Legendary | Orange | 220% |
-
-Values may vary within a rarity. Initial ranges and stacking rules are defined in Chip balance below.
+Revision I–V adds 10% of the generation base per revision step. Gen 1 Rev I reference bonuses: Health +20, Armor +5, Damage +4. Each component grants its fixed attribute; bonuses stack additively. These are provisional prototype values, configurable through F10.
 
 ## Base attribute targets
 
-Fully upgraded hardware, without chips:
+Historical character baseline targets, without chips; revalidate against the accepted prototype:
 
 | Attribute | Level 1 | Level 10 | Level 20 | Level 30 |
 | --- | ---: | ---: | ---: | ---: |
@@ -52,7 +47,7 @@ Fully upgraded hardware, without chips:
 | Movement Speed (m/s) | 6 | 6 | 6 | 6 |
 | Health Regeneration (% of maximum Health/s) | 2% | 2% | 2% | 2% |
 
-Initial armor damage reduction: Armor / (Armor + 100). Critical damage remains fixed at 150%; passive regeneration starts five seconds after combat ends. Base regeneration is 2% of maximum Health per second plus flat HP/s bonuses from regeneration chips. Firmware may enable specific in-combat healing effects. See [Maintenance](maintenance.md) for healing kits and repairs.
+Initial armor damage reduction: Armor / (Armor + 100). Critical damage remains fixed at 150%; passive regeneration starts five seconds after combat ends. Base regeneration is 2% of maximum Health per second ; future firmware modifiers remain open. Software may enable specific in-combat healing effects. See [Maintenance](maintenance.md) for healing kits and repairs.
 
 ## Initial ability targets
 
@@ -113,14 +108,14 @@ No automatic enemy level scaling during the campaign.
 
 Quest XP is unaffected by level differences. Each eligible co-op participant receives full applicable enemy XP without splitting or last-hit requirements. For v0.2, the Co-op balance rules below take precedence. Group difficulty is defined in Co-op balance below.
 
-Level-ups increase the hardware level cap, unlock abilities at defined milestones, and provide audiovisual feedback. No automatic attribute increases.
+Level-ups unlock abilities at defined milestones and provide audiovisual feedback. Final character attribute scaling remains open.
 
 Validate XP budgets against actual encounter counts and quest rewards, particularly the Transfer Facility's target progression to level 3. Exact quest XP and endgame difficulty scaling remain open.
 
 
 ## Enemy balance
 
-Targets for an average equipped solo player at the same level. Enemy health and damage multipliers reference fully upgraded player base attributes without chips.
+Targets for an average equipped solo player at the same level. Enemy health and damage multipliers reference player base attributes without chips.
 
 | Category | Time to kill | Health | Damage |
 | --- | --- | ---: | ---: |
@@ -147,60 +142,24 @@ Enemies use the same attribute and damage calculation principles as players. Att
 Telegraph dangerous attacks and allow avoidance. Weak enemies may become one-hit kills with improved equipment. Elites and bosses require distinct mechanics, not merely more health. Bosses reward movement and deliberate ability use. Do not automatically scale enemies to player equipment. Validate actual combat pacing through playtests; co-op scaling is defined below.
 
 
-## Chip balance
+## Chip drops and economy
 
-Common reference values: Health +20, Armor +5, Damage +4, Critical Chance +2 percentage points, Movement Speed +0.2 m/s, Health Regeneration +1 HP/s, Dodge Distance +5%, individual Ability Cooldown Reduction 5%. Apply rarity multipliers defined above and an initial random variation of ±15%.
+Provisional prototype chip probabilities: ordinary 8%, elite 25%, boss 100%.
 
-Chips have no item level or level requirement. Multiple chips with the same attribute are allowed; bonuses stack additively. Apply the following caps to final bonuses: Critical Chance 100% total, Movement Speed +50%, Dodge Distance +100%, cooldown reduction 50% per ability. Health, Armor, Damage and Health Regeneration have no explicit caps. Hardware compatibility remains mandatory.
+| Generation | Transfer Facility | Albedo / unrestricted |
+| --- | ---: | ---: |
+| 1 | 80% | 65% |
+| 2 | 18% | 25% |
+| 3 | 2% | 9% |
+| 4 | 0% | 1% |
 
-| Rarity | Mars | Europa | Earth | Space Station |
-| --- | --- | --- | --- | --- |
-| Common | Frequent | Frequent | Regular | Regular |
-| Uncommon | Regular | Frequent | Frequent | Frequent |
-| Rare | Rare | Regular | Frequent | Frequent |
-| Epic | Very rare | Rare | Regular | Regular |
-| Legendary | Extremely rare | Very rare | Rare | Rare |
+All drops are Rev I; component selection initially uniform. F10 controls tuning and prototype revision selection. No Gen 4 in Transfer Facility, including guaranteed rewards. Validate early progression and duplicate drops.
 
-All rarities can drop in every act. Exact probabilities remain open. Support defensive, damage and mobility builds through chip selection and complementary firmware. Validate early high-rarity drops, stacking and stat caps in playtests.
+Credits and Scrap remain the general economy resources. Previous hardware upgrade budgets are obsolete. Upgrade recipes, prices, salvage yields and campaign resource budgets remain open. See [Loot and crafting](loot-and-crafting.md).
 
+## Firmware and software
 
-## Hardware upgrades
-
-| Component | Level 1 attributes | Increase per upgrade |
-| --- | --- | --- |
-| Head | 3 Armor | +0.5 Armor |
-| Torso | 100 Health, 4 Armor | +10 Health, +1 Armor |
-| Legs | 3 Armor | +0.5 Armor |
-| Weapon | 20 Damage | +2 Damage |
-
-For each component, upgrading to level L costs 50 × L credits, 2 × L Scrap (provisional conversion of the former combined material cost). No material quality tiers or rare mandatory materials for normal upgrades. Costs are identical across components. Upgrading all four components from level 1 to 30 costs 92,800 credits and 3,712 Scrap.
-
-Provide Upgrade +1 and Upgrade Max actions. Upgrade Max upgrades the selected component as far as character level and available resources permit. Costs are the sum of individual upgrades, without discounts or penalties. Preview costs before upgrading. Upgrades always succeed, preserve installed chips and firmware, immediately unlock milestone sockets and cannot be reversed. Balance campaign rewards to avoid mandatory grinding.
-
-
-## Loot economy
-
-Use credits and Scrap as the only general economy resources. Target net obtainable resources from a normal campaign route at approximately 130% of hardware upgrade requirements, including sales and salvage. Reserve credit surplus for repairs and fusion.
-
-| Act | Target level | Credits budget | Scrap budget |
-| --- | ---: | ---: | ---: |
-| Mars | 10 | 14,040 | 562 |
-| Europa | 17 | 25,480 | 1,020 |
-| Earth | 25 | 44,720 | 1,788 |
-| Space Station | 30 | 36,400 | 1,456 |
-
-Budgets are provisional conversions of the previous combined material budgets, not newly balanced targets. Credits and Scrap come from enemies, containers and quests; Scrap also from salvage, credits also from sales. Chips are special physical drops; firmware drops automatically unlock modules in the digital library without consuming inventory capacity. Elites favor chips and firmware; minibosses and act bosses may provide targeted rewards. No separate damaged hardware or electronic assemblies.
-
-Roll each eligible category independently per recipient. Configure drop chances and amounts, automatic pickup radius (initial 1.5 m) and ordinary loot lifetime (initial 300 s) through F10; host values apply. Exact probabilities, yields and prices remain open. See [Loot and crafting](loot-and-crafting.md).
-
-## Chip fusion
-
-See [Loot and crafting](loot-and-crafting.md) for deterministic three-to-one rarity upgrades, two-to-one hybrid fusion at 75% per attribute, and credit costs. Validate resource consumption and build strength through playtests.
-
-## Firmware
-
-See [Firmware](firmware.md) for the initial twelve functional modules. Numerical effects and internal cooldowns remain open.
-
+Numerical modifiers, functional effects and acquisition rates remain open.
 
 ## Co-op balance (v0.2)
 

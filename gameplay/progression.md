@@ -1,14 +1,14 @@
 # Progression
 
-Character XP and levels unlock abilities automatically and raise the maximum permitted hardware level. The classical skill tree, Resonance Matrix as a skill tree, and skill points are removed. Existing attacks and dodge remain; initial unlock levels and ability balance are defined in [Balancing](balancing.md).
+Character XP and levels unlock abilities automatically. The classical skill tree, Resonance Matrix as a skill tree, and skill points are removed. Existing attacks and dodge remain; initial unlock levels and ability balance are defined in [Balancing](balancing.md).
 
-Hardware upgrades provide reliable progression. Chips provide numerical specialization and randomized loot; firmware provides functional specialization. The initial level cap is 30; see [Endgame](endgame.md) for expedition-based progression. The transfer of hardware configuration, chips and firmware between replacement bodies must preserve progression; the narrative and technical mechanism remains open.
+Chip generation and revision provide deterministic equipment progression. Firmware provides numerical specialization; software provides functional specialization. The initial level cap is 30; see [Endgame](endgame.md). Body transfers must preserve equipment and library progression; the mechanism remains open.
 
 ## Combat attributes and resources
 
 The initial general attributes are Health, Armor, Damage, Critical Chance, Movement Speed and Health Regeneration. Dodge Distance and individual ability cooldowns are specific modifiers. Attack Speed, modifiable Critical Damage, separate Skill Damage, global Skill Cooldown and Mana/Energy are excluded. All offensive abilities scale from Damage using individual ability multipliers. Attacks are limited by their animations and abilities by their individual cooldowns; no global consumable ability resource is required.
 
-Critical hits use a fixed 150% damage multiplier. Passive Health Regeneration applies only outside combat, with a percentage-based baseline and flat HP/s chip bonuses as defined in Balancing. Armor provides percentage damage reduction with diminishing returns. Initial armor formula, base values and ability multipliers are defined in [Balancing](balancing.md). Detailed combat-state detection remains open; regeneration starts five seconds after combat ends.
+Critical hits use a fixed 150% damage multiplier. Passive Health Regeneration applies only outside combat, with a percentage-based baseline and future firmware bonuses as defined in Balancing. Armor provides percentage damage reduction with diminishing returns. Initial armor formula, base values and ability multipliers are defined in [Balancing](balancing.md). Detailed combat-state detection remains open; regeneration starts five seconds after combat ends.
 
 ## Initial ability roster
 

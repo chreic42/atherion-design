@@ -11,12 +11,13 @@
 - [Historical Combat HUD concept](combat-hud.md)
 - [Balancing](balancing.md)
 - [Firmware](firmware.md)
+- [Software](software.md)
 - [Endgame](endgame.md)
 - [Death and respawn](death-and-respawn.md)
 - [Maintenance](maintenance.md)
 
-Core loop: explore, fight, collect components, salvage, upgrade hardware, configure chips and firmware, and tackle new challenges. The player develops a persistent mechanical body rather than repeatedly replacing equipment.
+Core loop: explore, fight, collect components, salvage, upgrade chips, configure firmware and software, and tackle new challenges. The player develops a persistent mechanical body rather than repeatedly replacing equipment.
 
 ## Specification authority
 
-Balancing defines numerical rules; Equipment system defines hardware and compatibility; Loot and crafting defines fusion and salvage; Firmware defines module behavior; Maintenance defines wear, repairs and healing kit rules; Death and respawn defines individual recovery; Multiplayer defines session, character ownership and shared travel; individual UI documents define layout and interaction; Endgame defines post-campaign progression. Lore documents define narrative and campaign. Prefer references over duplicate rules. Written specifications take precedence over illustrative previews.
+Balancing defines numerical rules; Equipment system defines hardware and compatibility; Loot and crafting defines chip upgrades and salvage; Firmware and Software define specialization; Maintenance defines wear, repairs and healing kit rules; Death and respawn defines individual recovery; Multiplayer defines session, character ownership and shared travel; individual UI documents define layout and interaction; Endgame defines post-campaign progression. Lore documents define narrative and campaign. Prefer references over duplicate rules. Written specifications take precedence over illustrative previews.
