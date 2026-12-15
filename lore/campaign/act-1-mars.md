@@ -21,7 +21,36 @@ A 250 × 250 m explorable Martian rock basin with the mining settlement at its c
 
 Main quest route: 1 → 2 → 3 → 4 → 2 → 6. Mine II is optional.
 
-Approved path connections (undirected): 1–2, 1–3, 2–3, 3–4, 3–5, 3–6. No direct path between 4 and 6. The settlement is the central hub.
+### Approved terrain and path layout
+
+- Northern plateau approximately 3 m above the southern plain, covering roughly 55% of the map. Locations 1, 2 and 5 are on the plateau; 3, 4 and 6 are on the lower plain, shifted approximately 30–40 m south relative to the initial concept. The plateau edge follows this shift.
+- Upper route: 1–2–5. No direct 2–3 path.
+- Western ramp from 1 meets the path from 4 at a western junction before reaching the village.
+- Eastern ramp from 5 meets the path from 6 at an eastern junction before reaching the village.
+- The main lower road connects both junctions directly through the village, with west and east village entrances. No southern bypass or direct 4–6 path.
+- Village buildings primarily face south and may be integrated into the northern plateau edge; keep the foreground and central plaza open for camera visibility.
+- Mine II is optional and may receive an optional quest; passing its entrance must not require entering it.
+- Ramp slope 10–15%, length approximately 20–30 m and width 6–8 m are initial design targets, subject to gameplay validation.
+
+```mermaid
+flowchart TD
+    A["1 Manufacturing Facility"] --- B["2 Communications Outpost"]
+    B --- E["5 Mining Dungeon II (optional)"]
+    A --- W((West junction))
+    E --- R((East junction))
+    W --- C["3 Mining Settlement"]
+    C --- R
+    W --- D["4 Mining Dungeon I"]
+    R --- F["6 Transfer Station"]
+```
+
+### Work packages
+
+**WP1 – Albedo Overworld Greybox:** Create a separate playable level, retaining the existing Albedo level unchanged. Establish terrain, plateau, ramps, rock formations, all five facility/mine entrance or exit placeholders, approved paths and a reserved village footprint including both approaches and the northern rock edge. Reuse existing assets. Validate traversal, collision, navigation and visibility with the actual gameplay camera. No village buildings, NPCs, quests or enemies required for this pass.
+
+**WP2 – Albedo Village:** Add buildings, central plaza and energy tower, Fabricator, technical infrastructure, NPCs and interaction areas. Integrate buildings with the plateau edge where suitable. Minor terrain adjustments are allowed. Validate both entrances, through-road, camera visibility and access to services.
+
+Story facility interiors and procedural cave kit/generator remain separate work packages.
 
 The three story facilities are handcrafted underground interiors accessed through existing reusable entrances in rock formations. The communications outpost has a small aboveground annex with satellite dish and antenna assets (#148, #149 in the game repository). Both mines use natural cave entrances and procedural interiors. Reuse the existing building and nature kits.
 
