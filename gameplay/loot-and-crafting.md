@@ -12,7 +12,7 @@ Credits and Scrap are the only general economy resources. Scrap is a single stac
 
 ## Chip upgrades
 
-Generation and revision upgrades are deterministic planned merchant services. Combine chips to improve generation or revision without exponential material requirements. Exact recipes, costs, revision retention and firmware retention remain open. No hybrid fusion or random rerolls. All natural drops start at Rev I; higher generations can drop directly.
+Generation and revision fusion each consume two matching chips and Scrap at a merchant. Increase only the selected axis by one; preserve the primary chip's installed firmware and all unlocked library entries. Direct higher-generation drops mitigate exponential fusion requirements. Exact Scrap costs remain open. Credits fund firmware and existing merchant services; whether acquisition, installation or both incur a fee remains open. No hybrid fusion or random rerolls. All natural drops start at Rev I; higher generations can drop directly. Preinstalled simple firmware on eligible drops is an optional playtest decision.
 
 Inventory contains 24 backpack slots and six equipment sockets. Scrap and quest items are stored separately. See [Equipment system](equipment-system.md).
 

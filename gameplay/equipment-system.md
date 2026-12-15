@@ -11,9 +11,9 @@ Six permanent components, each with exactly one chip socket, available from the 
 | Core | Hexagon | Health |
 | Weapon | Trapezoid | Damage |
 
-Chips are physical, reusable, component-specific items. Each has Generation 1–4 and Revision I–V, with deterministic base values. No Common chips, random rolls, hybrid chips or item level requirements. All drops start at Rev I. Higher generations can drop directly. Adjacent generations have overlapping base attribute ranges.
+Chips are physical, reusable, component-specific items. Each has Generation 1–4 and Revision I–V, with deterministic base values. No Common chips, random rolls, hybrid chips or item level requirements. All drops start at Rev I. Higher generations can drop directly. Generation affects only firmware socket count; revision alone determines the base chip attribute.
 
-Players equip, remove and swap chips directly in Inventory. Empty sockets grant no chip bonus. Generation and revision upgrades are deterministic merchant services planned for v0.4; recipes, costs and revision retention remain open. Avoid exponential chip consumption and make upgrades worthwhile during early progression.
+Players equip, remove and swap chips directly in Inventory. Empty sockets grant no chip bonus. Generation and revision fusion are deterministic merchant services planned for v0.4. Two chips of identical component, generation and revision plus Scrap produce one chip with the chosen axis increased by one; the other axis remains unchanged. Gen 4 and Rev V are the respective caps. The primary chip retains its installed firmware; the material chip is consumed and its installed firmware is not transferred. Unlocked library entries remain available. No failure chance or additional Credit cost. Direct higher-generation drops mitigate exponential fusion requirements. Exact Scrap costs remain open.
 
 Gen 1/2/3/4 provide 0/1/2/3 firmware sockets respectively. Firmware modifies numerical attributes; software provides active and passive abilities. See [Firmware](firmware.md) and [Software](software.md).
 

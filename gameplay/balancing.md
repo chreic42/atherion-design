@@ -25,14 +25,14 @@ Plasma Overload unlocks at level 12 in the current playtest baseline; validate p
 
 ## Chip progression
 
-| Generation | Color | Base multiplier |
+| Generation | Color | Firmware sockets |
 | --- | --- | ---: |
-| 1 | Green | 1.00 |
-| 2 | Blue | 1.25 |
-| 3 | Purple | 1.50 |
-| 4 | Orange | 1.80 |
+| 1 | Green | 0 |
+| 2 | Blue | 1 |
+| 3 | Purple | 2 |
+| 4 | Orange | 3 |
 
-Revision I–V adds 10% of the generation base per revision step. Gen 1 Rev I reference bonuses: Health +20, Armor +5, Damage +4. Each component grants its fixed attribute; bonuses stack additively. These are provisional prototype values, configurable through F10.
+Generation does not modify base attributes. Revision I–V uses a provisional multiplicative factor of 1.25 per step, independent of generation. Rev I reference bonuses: Health +20, Armor +5, Damage +4. Each component grants its fixed attribute; bonuses stack additively. Revalidate these targets through playtesting. The existing v0.2 prototype still uses the former generation and revision scaling until implementation of #152.
 
 ## Base attribute targets
 
@@ -155,7 +155,7 @@ Provisional prototype chip probabilities: ordinary 8%, elite 25%, boss 100%.
 
 All drops are Rev I; component selection initially uniform. F10 controls tuning and prototype revision selection. No Gen 4 in Transfer Facility, including guaranteed rewards. Validate early progression and duplicate drops.
 
-Credits and Scrap remain the general economy resources. Previous hardware upgrade budgets are obsolete. Upgrade recipes, prices, salvage yields and campaign resource budgets remain open. See [Loot and crafting](loot-and-crafting.md).
+Credits and Scrap remain the general economy resources. Previous hardware upgrade budgets are obsolete. Fusion recipes are defined in the equipment specification. Scrap costs, firmware prices, salvage yields and campaign resource budgets remain open. See [Loot and crafting](loot-and-crafting.md).
 
 ## Firmware and software
 
