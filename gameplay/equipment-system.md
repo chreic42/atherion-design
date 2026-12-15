@@ -17,6 +17,6 @@ Players equip, remove and swap chips directly in Inventory. Empty sockets grant 
 
 Gen 1/2/3/4 provide 0/1/2/3 firmware sockets respectively. Firmware modifies numerical attributes; software provides active and passive abilities. See [Firmware](firmware.md) and [Software](software.md).
 
-KAI-7 retains selling, salvage and repairs. Merchant assignment and UI for new upgrade and firmware services remain open. Preserve progression across body transfers; mechanism remains open.
+KAI-7 provides selling, salvage, repairs, healing kit purchases, fusion and firmware services. Purchasing may be separated later. See [Fabricator UI](fabricator-ui.md). Preserve progression across body transfers; mechanism remains open.
 
-The accepted v0.2 prototype uses geometric icons and F10 revision selection. Final chip assets use six reusable low-poly models with replaceable generation colors and revision labels. Final HUD and service designs require approval.
+The accepted v0.2 prototype uses geometric icons and F10 revision selection. Final chip assets use six reusable low-poly models with replaceable generation colors and revision labels. Final HUD and firmware service designs require approval; fusion layout is approved.
