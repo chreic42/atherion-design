@@ -9,9 +9,9 @@ KAI-7 is the central merchant for trade, salvage, repairs, healing kits, chip fu
 - Status row below the title: credits balance and Scrap balance on the left, both as unsigned Resource Amounts (16 px resource icon right of the amount, 4 px gap, no `Parts` suffix); durability (Status Indicator: 16 px icon on the left, 4 px gap, semantic warning colors) and the adjacent Repair all button on the right (shared Standard button style). Repair all shows the total repair cost as a right-aligned trailing negative credits Resource Amount (for example `Repair all   −320`), consistent with the Sell buttons; without damage it shows only its label.
 - Durability: cyan above 35%, amber above 20% through 35%, red at or below 20%.
 - Shared tab control with left-aligned Trade & Salvage, Fusion and Firmware tabs; the selected tab and the content page form one surface.
-- Left (dominant): shared Inventory backpack component, 24 square 64 px slots with 8 px gap in a 6 × 4 grid, occupied slot count. No pagination.
+- Left (dominant) in Trade & Salvage and Fusion: shared Inventory backpack component, 24 square 64 px slots with 8 px gap in a 6 × 4 grid, occupied slot count. No pagination.
 - Right (narrower action column filling the remaining width): Maximum rarity filter at the top and vertically arranged single and bulk action buttons for Trade & Salvage at the bottom. Expected proceeds are shown as trailing values inside these buttons (signed Resource Amounts: `+` credits with the stacked-coins icon, `+` Scrap with the microchip icon, no `Parts` suffix); no separate proceeds panels. Sell, Sell all, Salvage and Salvage all all use the Standard button variant with equal visual priority; the Fabricator has no Primary action. Sell actions and the Sell tab use the stacked-coins icon at control size and control color; Salvage actions keep the recycling icon.
-- No paperdoll, equipment actions, weapon slots, character statistics or permanent item details. Use shared item tooltips.
+- No paperdoll, equip/unequip actions or character statistics. Use shared item tooltips; the Firmware tab has its own selected-chip details.
 
 ## Actions
 
@@ -49,16 +49,18 @@ The preview is a layout reference only: retain exactly 24 slots (6 × 4), existi
 
 ## Firmware tab
 
-- Keep the shared dialog, status row and tabs. Show six equipped chip slots vertically beside the existing 6 × 4 backpack. Select either an equipped or backpack chip by clicking; no equipment changes in this tab.
-- Right column: selected chip icon, name, generation and revision, followed by its firmware sockets and the six-module library.
-- Automatically select the first empty socket, or the first socket if all are occupied. Clicking another socket selects it; clearly highlight the selected socket. Show installed module and bonus or empty state. Remove installed firmware using the socket's X action.
-- Each library row shows module name, bonus and a Standard Install or Unlock button with trailing negative Credits Resource Amount. Unlock purchases library access; installation is a separate action. Replacing occupied firmware charges only the new installation.
-- Disable unavailable or unaffordable actions. Gen 1 chips have no sockets and cannot receive firmware. Unlock remains a library purchase independent of socket availability.
-- Preserve existing geometric icons, shared components and tokens. No firmware drag and drop, extra shop dialog or Primary action.
+- Keep the shared dialog, status row and tabs; outer size remains identical across tabs and selections. No backpack in Firmware.
+- Left column: six permanent equipment components in a vertical list. Show chip shape in generation color, name, generation, revision and socket occupancy indicators. Empty equipment components use the neutral empty state. Show only actually available sockets (0–3); distinguish occupied and free sockets. Select equipped chips by clicking; no equip/unequip actions.
+- Right header: selected chip icon, name, generation and revision on the left; Active Bonuses on the right. Aggregate base and installed firmware bonuses by attribute for this chip only, with up to four distinct attributes. Update immediately after changes. Reserve sufficient header space without resizing the dialog.
+- Below header: reserve a single row for three equal-width compact firmware sockets. Hide unavailable sockets without changing individual slot width. Show installed module and bonus or empty state; integrate removal X into occupied sockets.
+- Automatically select the first empty socket, or the first socket if all are occupied. Clicking another socket selects it; clearly highlight selection.
+- Firmware Library fills remaining space. Uniform rows with subtle surfaces, module name, bonus and equal-width right-aligned Standard Install or Unlock buttons with trailing negative Credits Resource Amount. Avoid wrapping attribute names. Use shared scrollbar only when needed; only the library scrolls, while header and sockets remain visible.
+- Unlock purchases library access independently of socket availability; installation is separate. Replacement charges only the new installation. Disable unavailable or unaffordable actions, including installation without an equipped chip and valid socket. Gen 1 cannot receive firmware.
+- Preserve shared components, tokens and geometric icons. No firmware drag and drop, extra shop dialog or Primary action.
 
 ![Approved firmware layout](firmware-ui.png)
 
-The preview is a layout reference: retain 24 backpack slots (6 × 4), use the Credits stacked-coins icon for firmware prices, and enable affordable Unlock actions. Example prices are provisional. Written rules and shared tokens take precedence.
+The preview is a layout reference: show only available socket indicators, use correct generation colors and empty states, and show the scrollbar only on overflow. Example prices are provisional. Written rules and shared tokens take precedence.
 
 ## References
 

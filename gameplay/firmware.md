@@ -19,7 +19,7 @@ All modules are compatible with all chip types. Duplicate modules may be install
 
 - Unlock each module once through loot or purchase. Unlocks persist in the character's digital library, with unlimited reuse. No backpack slots, sale or salvage.
 - KAI-7 installs and replaces firmware for Credits; removal is free. Replacement charges only the new installation. Prices and acquisition distribution are configurable provisional balancing values.
-- Configure equipped and backpack chips directly. Only equipped chips contribute bonuses.
+- Install, replace and remove firmware only on currently equipped chips. Host validation must reject configuration of unequipped chips. Installed firmware remains on chips when unequipped; only equipped chips contribute bonuses.
 - Primary-chip firmware survives fusion; material-chip firmware is consumed with the chip. Library unlocks remain available.
 - Preinstalled firmware on dropped chips remains optional and is not required for initial implementation.
 
