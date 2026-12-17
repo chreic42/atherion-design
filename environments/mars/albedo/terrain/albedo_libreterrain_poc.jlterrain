@@ -1,0 +1,619 @@
+{
+  "format_version": 1,
+  "app_version": "2026.2.0",
+  "world": {
+    "size_m": [
+      250.0,
+      250.0
+    ],
+    "height_range_m": [
+      -2.0,
+      8.0
+    ],
+    "seed": 0
+  },
+  "next_node_id": 18,
+  "nodes": [
+    {
+      "id": "n_0001",
+      "type": "terrain.plateau",
+      "type_version": 1,
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "params": {
+        "base_m": 0.0,
+        "cliff_m": 1.5,
+        "edge_m": 3.0,
+        "height_m": 3.0,
+        "pos_x_m": 0.0,
+        "pos_y_m": 0.0,
+        "radius_m": 36.0,
+        "roughness": 0.35,
+        "seed": 42,
+        "talus_height": 0.35,
+        "talus_m": 2.5
+      }
+    },
+    {
+      "id": "n_0002",
+      "type": "primitive.gradient",
+      "type_version": 1,
+      "pos": [
+        0.0,
+        320.0
+      ],
+      "params": {
+        "angle_deg": 270.0,
+        "base_m": 0.0,
+        "height_m": 3.0,
+        "length_m": 30.0,
+        "mode": "linear",
+        "pos_x_m": 0.0,
+        "pos_y_m": 49.0,
+        "profile": "linear"
+      }
+    },
+    {
+      "id": "n_0003",
+      "type": "primitive.polygons",
+      "type_version": 1,
+      "pos": [
+        0.0,
+        620.0
+      ],
+      "params": {
+        "base_m": 0.0,
+        "falloff_m": 5.0,
+        "overlap": "top",
+        "polygons": [
+          {
+            "height_m": 3.0,
+            "name": "Approach corridor",
+            "points": [
+              [
+                -5.0,
+                20.0
+              ],
+              [
+                5.0,
+                20.0
+              ],
+              [
+                5.0,
+                70.0
+              ],
+              [
+                -5.0,
+                70.0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n_0004",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        320.0,
+        470.0
+      ],
+      "params": {
+        "mode": "min",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_0005",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        640.0,
+        160.0
+      ],
+      "params": {
+        "mode": "max",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_0006",
+      "type": "adjust.warp",
+      "type_version": 1,
+      "pos": [
+        960.0,
+        160.0
+      ],
+      "params": {
+        "octaves": 3,
+        "seed": 3,
+        "size_m": 40.0,
+        "strength_m": 2.5
+      }
+    },
+    {
+      "id": "n_0007",
+      "type": "simulate.hydraulic",
+      "type_version": 1,
+      "pos": [
+        1280.0,
+        160.0
+      ],
+      "params": {
+        "creep_m2_yr": 0.0005,
+        "deposition_rate": 0.5,
+        "detail_m": 2.0,
+        "downcutting": 1.0,
+        "duration_kyr": 3.0,
+        "evaporation": 0.02,
+        "rainfall_m_yr": 1.0,
+        "rock_softness": 0.3,
+        "sediment_capacity": 1.5
+      }
+    },
+    {
+      "id": "n_0008",
+      "type": "adjust.clamp",
+      "type_version": 1,
+      "pos": [
+        2560.0,
+        160.0
+      ],
+      "params": {
+        "high_m": 3.0,
+        "low_m": 0.0
+      }
+    },
+    {
+      "id": "n_0009",
+      "type": "data.slope",
+      "type_version": 1,
+      "pos": [
+        2880.0,
+        480.0
+      ],
+      "params": {
+        "falloff_deg": 45.0,
+        "invert": false,
+        "max_deg": 90.0,
+        "min_deg": 45.0
+      }
+    },
+    {
+      "id": "n_000a",
+      "type": "data.select_range",
+      "type_version": 1,
+      "pos": [
+        2880.0,
+        800.0
+      ],
+      "params": {
+        "falloff": 0.025,
+        "high": 1.0,
+        "low": 0.025
+      }
+    },
+    {
+      "id": "n_000b",
+      "type": "data.curvature",
+      "type_version": 1,
+      "pos": [
+        2880.0,
+        1120.0
+      ],
+      "params": {
+        "invert": false,
+        "mode": "convex",
+        "radius_m": 4.0,
+        "range_m": 0.4
+      }
+    },
+    {
+      "id": "n_000c",
+      "type": "noise.fbm",
+      "type_version": 1,
+      "pos": [
+        2560.0,
+        1440.0
+      ],
+      "params": {
+        "base_m": 0.0,
+        "basis": "simplex",
+        "feature_size_m": 12.0,
+        "gain": 0.5,
+        "height_m": 1.0,
+        "lacunarity": 2.0,
+        "octaves": 4,
+        "seed": 7
+      }
+    },
+    {
+      "id": "n_000d",
+      "type": "data.height_mask",
+      "type_version": 1,
+      "pos": [
+        2880.0,
+        1440.0
+      ],
+      "params": {
+        "falloff_m": 1.0,
+        "high_m": 8.0,
+        "low_m": 1.0
+      }
+    },
+    {
+      "id": "n_000e",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        1600.0,
+        -240.0
+      ],
+      "params": {
+        "mode": "subtract",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_000f",
+      "type": "adjust.blur",
+      "type_version": 1,
+      "pos": [
+        1920.0,
+        -240.0
+      ],
+      "params": {
+        "radius_m": 2.0,
+        "strength": 1.0
+      }
+    },
+    {
+      "id": "n_0010",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        2240.0,
+        -240.0
+      ],
+      "params": {
+        "mode": "add",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_0011",
+      "type": "adjust.blur",
+      "type_version": 1,
+      "pos": [
+        2560.0,
+        800.0
+      ],
+      "params": {
+        "radius_m": 2.0,
+        "strength": 1.0
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": [
+        "n_0001",
+        "out"
+      ],
+      "to": [
+        "n_0005",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0002",
+        "out"
+      ],
+      "to": [
+        "n_0004",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0003",
+        "out"
+      ],
+      "to": [
+        "n_0004",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0004",
+        "out"
+      ],
+      "to": [
+        "n_0005",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0005",
+        "out"
+      ],
+      "to": [
+        "n_0006",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0006",
+        "out"
+      ],
+      "to": [
+        "n_0007",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0008",
+        "out"
+      ],
+      "to": [
+        "n_0009",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0008",
+        "out"
+      ],
+      "to": [
+        "n_000b",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_000c",
+        "out"
+      ],
+      "to": [
+        "n_000d",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0007",
+        "height"
+      ],
+      "to": [
+        "n_000e",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0006",
+        "out"
+      ],
+      "to": [
+        "n_000e",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_000e",
+        "out"
+      ],
+      "to": [
+        "n_000f",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0006",
+        "out"
+      ],
+      "to": [
+        "n_0010",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_000f",
+        "out"
+      ],
+      "to": [
+        "n_0010",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0010",
+        "out"
+      ],
+      "to": [
+        "n_0008",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0007",
+        "deposition"
+      ],
+      "to": [
+        "n_0011",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0011",
+        "out"
+      ],
+      "to": [
+        "n_000a",
+        "in"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "f_0001",
+      "title": "Plateau",
+      "pos": [
+        -30.0,
+        -56.0
+      ],
+      "size": [
+        240.0,
+        215.0
+      ],
+      "color": [
+        0.772549033164978,
+        0.5215686559677124,
+        0.32156863808631897
+      ],
+      "nodes": [
+        "n_0001"
+      ]
+    },
+    {
+      "id": "f_0002",
+      "title": "Southern approach",
+      "pos": [
+        -30.0,
+        264.0
+      ],
+      "size": [
+        560.0,
+        534.0
+      ],
+      "color": [
+        0.2235294133424759,
+        0.7764706015586853,
+        0.9019607901573181
+      ],
+      "nodes": [
+        "n_0002",
+        "n_0003",
+        "n_0004"
+      ]
+    },
+    {
+      "id": "f_0003",
+      "title": "Natural edges and export",
+      "pos": [
+        610.0,
+        104.0
+      ],
+      "size": [
+        2200.0,
+        291.0
+      ],
+      "color": [
+        0.6117647290229797,
+        0.3529411852359772,
+        0.22745098173618317
+      ],
+      "nodes": [
+        "n_0005",
+        "n_0006",
+        "n_0007",
+        "n_0008"
+      ]
+    },
+    {
+      "id": "f_0004",
+      "title": "Material masks",
+      "pos": [
+        2530.0,
+        424.0
+      ],
+      "size": [
+        560.0,
+        1175.0
+      ],
+      "color": [
+        0.45098039507865906,
+        0.45098039507865906,
+        0.501960813999176
+      ],
+      "nodes": [
+        "n_0009",
+        "n_000a",
+        "n_000b",
+        "n_000c",
+        "n_000d",
+        "n_0011"
+      ]
+    },
+    {
+      "id": "f_0005",
+      "title": "Erosion grid smoothing (removes 2 m simulation creases)",
+      "pos": [
+        1570.0,
+        -296.0
+      ],
+      "size": [
+        880.0,
+        215.0
+      ],
+      "color": [
+        0.6117647290229797,
+        0.3529411852359772,
+        0.22745098173618317
+      ],
+      "nodes": [
+        "n_000e",
+        "n_000f",
+        "n_0010"
+      ]
+    }
+  ],
+  "exports": [
+    {
+      "node": "n_0008",
+      "port": "out",
+      "format": "exr32"
+    },
+    {
+      "node": "n_0009",
+      "port": "out",
+      "format": "exr32"
+    },
+    {
+      "node": "n_000a",
+      "port": "out",
+      "format": "exr32"
+    },
+    {
+      "node": "n_000b",
+      "port": "out",
+      "format": "exr32"
+    },
+    {
+      "node": "n_000d",
+      "port": "out",
+      "format": "exr32"
+    }
+  ],
+  "build": {
+    "resolution": 1024,
+    "folder": "build",
+    "tile_size": 0
+  },
+  "ui": {}
+}
