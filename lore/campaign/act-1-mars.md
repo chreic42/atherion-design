@@ -8,7 +8,7 @@ Target main-route playtime: 75–110 minutes (provisional).
 
 ## World layout
 
-A 250 × 250 m explorable Martian rock basin with the mining settlement at its center. Rock masses frame the north and sides; the foreground remains open for camera visibility.
+Albedo uses the playtested C3 basin on a **900 × 550 m** terrain, with the mining settlement at its center. Rock masses frame the north and sides; the foreground remains open for camera visibility. The 250 × 250 m LibreTerrain technology showcase is not a reference for the campaign map.
 
 | No. | Position | Location |
 | --- | --- | --- |
@@ -23,14 +23,64 @@ Main quest route: 1 → 2 → 3 → 4 → 2 → 6. Mine II is optional.
 
 ### Approved terrain and path layout
 
-- Northern plateau approximately 3 m above the southern plain, covering roughly 55% of the map. Locations 1, 2 and 5 are on the plateau; 3, 4 and 6 are on the lower plain, shifted approximately 30–40 m south relative to the initial concept. The plateau edge follows this shift.
+- Northern plateau **10 m above the southern plain**, covering roughly 55% of the map. Locations 1, 2 and 5 are on the plateau; 3, 4 and 6 are on the lower plain, shifted approximately 30–40 m south relative to the initial concept. The plateau edge follows this shift.
 - Upper route: 1–2–5. No direct 2–3 path.
 - Western ramp from 1 meets the path from 4 at a western junction before reaching the village.
 - Eastern ramp from 5 meets the path from 6 at an eastern junction before reaching the village.
 - The main lower road connects both junctions directly through the village, with west and east village entrances. No southern bypass or direct 4–6 path.
 - Village buildings primarily face south and may be integrated into the northern plateau edge; keep the foreground and central plaza open for camera visibility.
 - Mine II is optional and may receive an optional quest; passing its entrance must not require entering it.
-- Ramp slope 10–15%, length approximately 20–30 m and width 6–8 m are initial design targets, subject to gameplay validation.
+- Ramps are natural terrain embankments approximately 10–12 m wide and 35–45 m long with gentle slopes (see the basin section below), subject to gameplay validation.
+
+### Basin footprint and boundaries (variant C3)
+
+Supersedes the rectangular basin and the pentagonal footprint for the redesigned overworld (v0.3).
+
+- Broad, polygonal, approximately semicircular basin, approximately 900 m wide × 550 m deep relative to the gameplay camera (width prioritized over depth). The curved rear points to the top of the gameplay screen (map north) with the unchanged isometric gameplay camera.
+- Outer contour of 8–12 straight boundary segments with slight asymmetry (greybox: 10 segments, about 912 × 546 m).
+- Traversal distances between connected locations are approximately three times those of the first 300 × 200 m greybox. Entrances, roads, the village footprint, player movement and other gameplay elements are not scaled.
+- High rear cliffs of approximately 30–40 m (greybox: 35 m) along the curved rear. Side walls fall progressively from the rear-cliff height at the plateau edge to approximately 2 m at the foreground.
+- No outer terrain edge may be visible behind the rear cliffs during normal gameplay. A collision-free backdrop (outer ground and rock rims behind every non-foreground wall) continues the terrain beyond the playable area; it is excluded from navigation and the Sector Map extent.
+- Low, impassable and predominantly straight foreground boundary (approximately 1.2 m) that keeps the camera view open.
+- The +10 m plateau fills the rear of the basin up to a predominantly straight southern cliff edge.
+- Reserve two future ramp corridors, approximately 10–12 m wide and 35–45 m long, descending from the plateau edge towards the western and eastern junctions. The increased rise requires a new traversal check (about 14° for a 40 m horizontal run). They are natural terrain embankments without kerbs: walkable talus flanks (about 22°) blend them into the plain, so their edges never trap the player. Everywhere else the plateau edge is a non-walkable 10 m cliff.
+- The Manufacturing Facility and Mine II entrances sit in the rear walls. Mine II sits on the eastern rear wall, further down and to the right, well away from the Communications Outpost. The Communications Outpost stands free near the rear wall.
+- Mine I is integrated into the left side wall and the Transfer Station into the right side wall, close to the right edge of the basin.
+- A village footprint of approximately 100 × 50 m is reserved along the plateau edge, between the ramps. The main lower road runs through it from the west to the east junction.
+- Static terrain is authored as an editable scene. The greybox uses flat-colored primitives: plain, plateau, ramps, walls, roads, village footprint and entrance accents each in a contrasting color.
+
+### LibreTerrain base topography
+
+Edit [albedo_c3.jlterrain](../../environments/mars/albedo/terrain/albedo_c3.jlterrain) in LibreTerrain. This pass contains relief only. The village, routes, ramp openings and dungeon sites below are reservations, not geometry. The two levels are intentionally disconnected.
+
+- Use the original C3 depth, not the shortened foreground experiment. Map north is up. To convert the village plan coordinates below to centered LibreTerrain metres, keep X and add 51 m to map Z for Y. The 100 × 50 m village reserve spans X = −50…50, Y = 63…113. Keep both flanks clear.
+- Frames 01–06 control the shelf, rear wall, west and east walls, side taper and southern lip. Edit the named polygon vertices, height and falloff in metres. The rear rises 35 m **above** the shelf; the sides taper toward 2 m and the foreground lip is 1.2 m. Frame 07 joins the walls by maximum before adding the shelf.
+- Frames 08–12 apply the approved warp, hydraulic erosion, smoothing of the erosion delta and deposition, and material masks. Select Clamp (`n_0008`) to preview the final surface. Build Standard at 1024 × 1024 (0.880 × 0.538 m spacing) into a separate folder for one EXR32 heightfield, slope, deposition, convexity, noise and the manifest. Do not target the showcase rebuild paths.
+
+### Village terrain integration (WP1 refinement, future pass)
+
+- Keep the 100 × 50 m village footprint along the plateau edge, with the foreground, central road and both approaches unobstructed. Reserve three collision-free building sites along its rear edge; do not add buildings during the greybox pass. Keep each site north of the main road, with at least 6.5 m of clearance from its southern edge to the road edge.
+- Bring the existing western and eastern ramps in to flank the village, forming a broad U with the plateau edge. Their gently curved centerlines run from approximately (−88, 12) to (−66, 52) and (88, 12) to (66, 52) in map coordinates. Each has an approximately 40 m projected run, an 11 m walkable surface and natural terrain flanks; retain openings in the plateau cliff at the ramp heads.
+- Place the west and east road junctions at approximately (−58, 51) and (58, 51), beside their corresponding village entrances. The ramp feet meet these junctions, while the main road continues directly through the village between both entrances. Preserve the approved road topology and avoid artificial ramp kerbs.
+- Keep both ramps traversable and navigable across the plain and plateau; the openings and terrain transitions must remain connected to the baked navigation mesh. Do not reduce the basin dimensions or alter the approved terrain heights.
+
+### Navigation and greybox spawn
+
+- A navigation mesh covers both terrain levels and both ramps. Click-to-move routes automatically around cliffs and uses the ramps.
+- The navigation mesh is baked offline with the scene and can be rebaked in the editor after manual terrain edits.
+- Launching the greybox directly (F6) spawns the player on the plateau, immediately outside the Manufacturing Facility entrance.
+
+Greybox reference: `res://scenes/albedo_overworld_greybox.tscn` in the game repository (F6-playable).
+
+### Sector Map
+
+Applies to all levels, not only Albedo.
+
+- The Sector Map automatically fits the entire current level into its viewport. The extent is derived from the complete level bounds (static level geometry), not from a fixed world-space radius or the player position.
+- The aspect ratio is preserved; the level is centered with minimal padding.
+- Player, party and objective markers remain at their correct positions. Fog-of-war and hidden interior rooms behave unchanged.
+- The Sector Map and the Minimap are aligned with the gameplay camera in every level: the top of the map matches the top of the gameplay screen. The orientation is derived from the gameplay camera, not configured per level.
+- No zoom or panning controls.
 
 ```mermaid
 flowchart TD

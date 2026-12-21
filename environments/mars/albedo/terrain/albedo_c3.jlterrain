@@ -1,0 +1,1055 @@
+{
+  "format_version": 1,
+  "app_version": "2026.2.0",
+  "world": {
+    "size_m": [
+      900.0,
+      550.0
+    ],
+    "height_range_m": [
+      -5.0,
+      55.0
+    ],
+    "seed": 0
+  },
+  "next_node_id": 26,
+  "nodes": [
+    {
+      "id": "n_0001",
+      "type": "primitive.polygons",
+      "type_version": 1,
+      "pos": [
+        0.0,
+        0.0
+      ],
+      "params": {
+        "base_m": 0.0,
+        "falloff_m": 7.0,
+        "overlap": "top",
+        "polygons": [
+          {
+            "height_m": 5.0,
+            "name": "North shelf",
+            "points": [
+              [
+                -490.0,
+                -320.0
+              ],
+              [
+                490.0,
+                -320.0
+              ],
+              [
+                490.0,
+                51.0
+              ],
+              [
+                -490.0,
+                51.0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n_0002",
+      "type": "primitive.polygons",
+      "type_version": 1,
+      "pos": [
+        0.0,
+        300.0
+      ],
+      "params": {
+        "base_m": 0.0,
+        "falloff_m": 12.0,
+        "overlap": "top",
+        "polygons": [
+          {
+            "height_m": 20.0,
+            "name": "Rear divide",
+            "points": [
+              [
+                -490.0,
+                -330.0
+              ],
+              [
+                490.0,
+                -330.0
+              ],
+              [
+                490.0,
+                -280.0
+              ],
+              [
+                330.0,
+                -135.0
+              ],
+              [
+                174.0,
+                -252.0
+              ],
+              [
+                -24.0,
+                -273.0
+              ],
+              [
+                -210.0,
+                -211.0
+              ],
+              [
+                -342.0,
+                -84.0
+              ],
+              [
+                -490.0,
+                -200.0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n_0003",
+      "type": "primitive.polygons",
+      "type_version": 1,
+      "pos": [
+        0.0,
+        600.0
+      ],
+      "params": {
+        "base_m": 0.0,
+        "falloff_m": 12.0,
+        "overlap": "top",
+        "polygons": [
+          {
+            "height_m": 20.0,
+            "name": "West rim",
+            "points": [
+              [
+                -500.0,
+                -330.0
+              ],
+              [
+                -210.0,
+                -330.0
+              ],
+              [
+                -210.0,
+                -211.0
+              ],
+              [
+                -342.0,
+                -84.0
+              ],
+              [
+                -424.0,
+                92.0
+              ],
+              [
+                -449.0,
+                265.0
+              ],
+              [
+                -500.0,
+                300.0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n_0004",
+      "type": "primitive.polygons",
+      "type_version": 1,
+      "pos": [
+        0.0,
+        900.0
+      ],
+      "params": {
+        "base_m": 0.0,
+        "falloff_m": 12.0,
+        "overlap": "top",
+        "polygons": [
+          {
+            "height_m": 20.0,
+            "name": "East rim",
+            "points": [
+              [
+                174.0,
+                -330.0
+              ],
+              [
+                500.0,
+                -330.0
+              ],
+              [
+                500.0,
+                300.0
+              ],
+              [
+                449.0,
+                265.0
+              ],
+              [
+                416.0,
+                39.0
+              ],
+              [
+                330.0,
+                -135.0
+              ],
+              [
+                174.0,
+                -252.0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n_0005",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        1610.0,
+        320.0
+      ],
+      "params": {
+        "mode": "add",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_0006",
+      "type": "adjust.warp",
+      "type_version": 1,
+      "pos": [
+        1960.0,
+        320.0
+      ],
+      "params": {
+        "octaves": 3,
+        "seed": 3,
+        "size_m": 40.0,
+        "strength_m": 2.5
+      }
+    },
+    {
+      "id": "n_0007",
+      "type": "simulate.hydraulic",
+      "type_version": 1,
+      "pos": [
+        2270.0,
+        320.0
+      ],
+      "params": {
+        "creep_m2_yr": 0.0005,
+        "deposition_rate": 0.5,
+        "detail_m": 2.0,
+        "downcutting": 1.0,
+        "duration_kyr": 0.0,
+        "evaporation": 0.02,
+        "rainfall_m_yr": 1.0,
+        "rock_softness": 0.3,
+        "sediment_capacity": 1.5
+      }
+    },
+    {
+      "id": "n_0008",
+      "type": "adjust.clamp",
+      "type_version": 1,
+      "pos": [
+        3550.0,
+        320.0
+      ],
+      "params": {
+        "high_m": 50.0,
+        "low_m": 0.0
+      }
+    },
+    {
+      "id": "n_0009",
+      "type": "data.slope",
+      "type_version": 1,
+      "pos": [
+        3920.0,
+        320.0
+      ],
+      "params": {
+        "falloff_deg": 45.0,
+        "invert": false,
+        "max_deg": 90.0,
+        "min_deg": 45.0
+      }
+    },
+    {
+      "id": "n_000a",
+      "type": "data.select_range",
+      "type_version": 1,
+      "pos": [
+        3920.0,
+        920.0
+      ],
+      "params": {
+        "falloff": 0.025,
+        "high": 1.0,
+        "low": 0.025
+      }
+    },
+    {
+      "id": "n_000b",
+      "type": "data.curvature",
+      "type_version": 1,
+      "pos": [
+        3920.0,
+        620.0
+      ],
+      "params": {
+        "invert": false,
+        "mode": "convex",
+        "radius_m": 4.0,
+        "range_m": 0.4
+      }
+    },
+    {
+      "id": "n_000c",
+      "type": "noise.fbm",
+      "type_version": 1,
+      "pos": [
+        3550.0,
+        1220.0
+      ],
+      "params": {
+        "base_m": 0.0,
+        "basis": "simplex",
+        "feature_size_m": 12.0,
+        "gain": 0.5,
+        "height_m": 1.0,
+        "lacunarity": 2.0,
+        "octaves": 4,
+        "seed": 7
+      }
+    },
+    {
+      "id": "n_000d",
+      "type": "data.height_mask",
+      "type_version": 1,
+      "pos": [
+        3920.0,
+        1220.0
+      ],
+      "params": {
+        "falloff_m": 1.0,
+        "high_m": 8.0,
+        "low_m": 1.0
+      }
+    },
+    {
+      "id": "n_000e",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        2600.0,
+        0.0
+      ],
+      "params": {
+        "mode": "subtract",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_000f",
+      "type": "adjust.blur",
+      "type_version": 1,
+      "pos": [
+        2910.0,
+        0.0
+      ],
+      "params": {
+        "radius_m": 2.0,
+        "strength": 1.0
+      }
+    },
+    {
+      "id": "n_0010",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        3230.0,
+        320.0
+      ],
+      "params": {
+        "mode": "add",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_0011",
+      "type": "adjust.blur",
+      "type_version": 1,
+      "pos": [
+        3560.0,
+        920.0
+      ],
+      "params": {
+        "radius_m": 2.0,
+        "strength": 1.0
+      }
+    },
+    {
+      "id": "n_0012",
+      "type": "primitive.polygons",
+      "type_version": 1,
+      "pos": [
+        0.0,
+        1500.0
+      ],
+      "params": {
+        "base_m": 0.0,
+        "falloff_m": 3.0,
+        "overlap": "top",
+        "polygons": [
+          {
+            "height_m": 1.2,
+            "name": "Low foreground lip",
+            "points": [
+              [
+                -490.0,
+                266.0
+              ],
+              [
+                -115.0,
+                269.0
+              ],
+              [
+                220.0,
+                273.0
+              ],
+              [
+                490.0,
+                265.0
+              ],
+              [
+                490.0,
+                330.0
+              ],
+              [
+                -490.0,
+                330.0
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n_0013",
+      "type": "primitive.gradient",
+      "type_version": 1,
+      "pos": [
+        0.0,
+        1200.0
+      ],
+      "params": {
+        "angle_deg": 270.0,
+        "base_m": 2.0,
+        "height_m": 33.0,
+        "length_m": 205.0,
+        "mode": "linear",
+        "pos_x_m": 0.0,
+        "pos_y_m": 164.5,
+        "profile": "linear"
+      }
+    },
+    {
+      "id": "n_0014",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        330.0,
+        750.0
+      ],
+      "params": {
+        "mode": "max",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_0015",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        650.0,
+        900.0
+      ],
+      "params": {
+        "mode": "min",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_0016",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        970.0,
+        500.0
+      ],
+      "params": {
+        "mode": "max",
+        "ratio": 1.0
+      }
+    },
+    {
+      "id": "n_0017",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        1290.0,
+        740.0
+      ],
+      "params": {
+        "mode": "max",
+        "ratio": 1.0
+      }
+    }
+  ],
+  "links": [
+    {
+      "from": [
+        "n_0001",
+        "out"
+      ],
+      "to": [
+        "n_0005",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0002",
+        "out"
+      ],
+      "to": [
+        "n_0016",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0003",
+        "out"
+      ],
+      "to": [
+        "n_0014",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0004",
+        "out"
+      ],
+      "to": [
+        "n_0014",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0005",
+        "out"
+      ],
+      "to": [
+        "n_0006",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0006",
+        "out"
+      ],
+      "to": [
+        "n_0007",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0006",
+        "out"
+      ],
+      "to": [
+        "n_000e",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0006",
+        "out"
+      ],
+      "to": [
+        "n_0010",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0007",
+        "deposition"
+      ],
+      "to": [
+        "n_0011",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0007",
+        "height"
+      ],
+      "to": [
+        "n_000e",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0008",
+        "out"
+      ],
+      "to": [
+        "n_0009",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0008",
+        "out"
+      ],
+      "to": [
+        "n_000b",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_000c",
+        "out"
+      ],
+      "to": [
+        "n_000d",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_000e",
+        "out"
+      ],
+      "to": [
+        "n_000f",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_000f",
+        "out"
+      ],
+      "to": [
+        "n_0010",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0010",
+        "out"
+      ],
+      "to": [
+        "n_0008",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0011",
+        "out"
+      ],
+      "to": [
+        "n_000a",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0012",
+        "out"
+      ],
+      "to": [
+        "n_0017",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0013",
+        "out"
+      ],
+      "to": [
+        "n_0015",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0014",
+        "out"
+      ],
+      "to": [
+        "n_0015",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0015",
+        "out"
+      ],
+      "to": [
+        "n_0016",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0016",
+        "out"
+      ],
+      "to": [
+        "n_0017",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0017",
+        "out"
+      ],
+      "to": [
+        "n_0005",
+        "b"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "id": "f_0001",
+      "title": "01  Plateau  +10 m",
+      "pos": [
+        -40.0,
+        -62.0
+      ],
+      "size": [
+        271.99982,
+        251.00037
+      ],
+      "color": [
+        0.75,
+        0.58,
+        0.29
+      ],
+      "nodes": [
+        "n_0001"
+      ]
+    },
+    {
+      "id": "f_0002",
+      "title": "02  North wall",
+      "pos": [
+        -40.0,
+        238.0
+      ],
+      "size": [
+        271.99982,
+        251.0003
+      ],
+      "color": [
+        0.72,
+        0.43,
+        0.24
+      ],
+      "nodes": [
+        "n_0002"
+      ]
+    },
+    {
+      "id": "f_0003",
+      "title": "03  West wall",
+      "pos": [
+        -40.0,
+        538.0
+      ],
+      "size": [
+        271.99982,
+        251.00006
+      ],
+      "color": [
+        0.72,
+        0.43,
+        0.24
+      ],
+      "nodes": [
+        "n_0003"
+      ]
+    },
+    {
+      "id": "f_0004",
+      "title": "04  East wall",
+      "pos": [
+        -40.0,
+        838.0
+      ],
+      "size": [
+        271.99982,
+        251.00024
+      ],
+      "color": [
+        0.72,
+        0.43,
+        0.24
+      ],
+      "nodes": [
+        "n_0004"
+      ]
+    },
+    {
+      "id": "f_0005",
+      "title": "05  Side taper",
+      "pos": [
+        -40.0,
+        1138.0
+      ],
+      "size": [
+        271.99982,
+        240.99976
+      ],
+      "color": [
+        0.72,
+        0.43,
+        0.24
+      ],
+      "nodes": [
+        "n_0013"
+      ]
+    },
+    {
+      "id": "f_0006",
+      "title": "06  South edge",
+      "pos": [
+        -40.0,
+        1438.0
+      ],
+      "size": [
+        271.99982,
+        251.00024
+      ],
+      "color": [
+        0.72,
+        0.43,
+        0.24
+      ],
+      "nodes": [
+        "n_0012"
+      ]
+    },
+    {
+      "id": "f_0007",
+      "title": "07  Join wall profiles and add shelf",
+      "pos": [
+        290.0,
+        258.0
+      ],
+      "size": [
+        1552.0002,
+        852.00055
+      ],
+      "color": [
+        0.4,
+        0.34,
+        0.28
+      ],
+      "nodes": [
+        "n_0005",
+        "n_0014",
+        "n_0015",
+        "n_0016",
+        "n_0017"
+      ]
+    },
+    {
+      "id": "f_0008",
+      "title": "08  Warp and hydraulic erosion",
+      "pos": [
+        1910.0,
+        258.0
+      ],
+      "size": [
+        592.0011,
+        314.00018
+      ],
+      "color": [
+        0.21,
+        0.49,
+        0.57
+      ],
+      "nodes": [
+        "n_0006",
+        "n_0007"
+      ]
+    },
+    {
+      "id": "f_0009",
+      "title": "09  Smooth erosion delta only",
+      "pos": [
+        2550.0,
+        -62.0
+      ],
+      "size": [
+        591.99927,
+        272.00037
+      ],
+      "color": [
+        0.21,
+        0.49,
+        0.57
+      ],
+      "nodes": [
+        "n_000e",
+        "n_000f"
+      ]
+    },
+    {
+      "id": "f_000a",
+      "title": "10  Restore relief and export",
+      "pos": [
+        3190.0,
+        258.0
+      ],
+      "size": [
+        592.0,
+        272.00006
+      ],
+      "color": [
+        0.38,
+        0.55,
+        0.33
+      ],
+      "nodes": [
+        "n_0008",
+        "n_0010"
+      ]
+    },
+    {
+      "id": "f_000b",
+      "title": "11  Slope and upper edge",
+      "pos": [
+        3880.0,
+        258.0
+      ],
+      "size": [
+        272.0,
+        541.0001
+      ],
+      "color": [
+        0.44,
+        0.39,
+        0.58
+      ],
+      "nodes": [
+        "n_0009",
+        "n_000b"
+      ]
+    },
+    {
+      "id": "f_000c",
+      "title": "12  Deposition and breakup noise",
+      "pos": [
+        3510.0,
+        858.0
+      ],
+      "size": [
+        642.0,
+        541.0002
+      ],
+      "color": [
+        0.44,
+        0.39,
+        0.58
+      ],
+      "nodes": [
+        "n_000a",
+        "n_000c",
+        "n_000d",
+        "n_0011"
+      ]
+    }
+  ],
+  "exports": [
+    {
+      "node": "n_0008",
+      "port": "out",
+      "format": "exr32"
+    },
+    {
+      "node": "n_0009",
+      "port": "out",
+      "format": "exr32"
+    },
+    {
+      "node": "n_000a",
+      "port": "out",
+      "format": "exr32"
+    },
+    {
+      "node": "n_000b",
+      "port": "out",
+      "format": "exr32"
+    },
+    {
+      "node": "n_000d",
+      "port": "out",
+      "format": "exr32"
+    }
+  ],
+  "build": {
+    "resolution": 1024,
+    "folder": "build",
+    "tile_size": 0
+  },
+  "ui": {
+    "camera": {
+      "distance": 721.141676388127,
+      "pitch": -1.39734303427495,
+      "target": [
+        29.5096111297607,
+        10.0,
+        79.5314483642578
+      ],
+      "yaw": -0.0348652381980155
+    },
+    "preview_locked": false,
+    "preview_resolution": 1024,
+    "view_2d": false,
+    "viewed_node": "n_0007",
+    "viewed_port": "height"
+  }
+}
