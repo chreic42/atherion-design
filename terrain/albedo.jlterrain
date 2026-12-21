@@ -12,7 +12,7 @@
     ],
     "seed": 12345
   },
-  "next_node_id": 20,
+  "next_node_id": 40,
   "nodes": [
     {
       "id": "n_0004",
@@ -425,8 +425,8 @@
       "type": "combine.combine",
       "type_version": 1,
       "pos": [
-        2520.0,
-        100.0
+        2900.0,
+        200.0
       ],
       "params": {
         "mode": "max"
@@ -437,14 +437,406 @@
       "type": "data.slope",
       "type_version": 1,
       "pos": [
-        3240.0,
-        -20.0
+        4420.0,
+        1280.0
       ],
       "params": {
         "falloff_deg": 0.0,
         "max_deg": 15.0,
         "min_deg": 0.0
       }
+    },
+    {
+      "id": "n_0014",
+      "type": "primitive.polygons",
+      "type_version": 1,
+      "pos": [
+        1960.0,
+        660.0
+      ],
+      "params": {
+        "falloff_m": 30.0,
+        "polygons": [
+          {
+            "height_m": 100.0,
+            "name": "East Ramp Shape",
+            "points": [
+              [
+                974.81689453125,
+                -154.25732421875
+              ],
+              [
+                2063.26806640625,
+                -1585.209716796875
+              ],
+              [
+                2734.2158203125,
+                -1761.775146484375
+              ],
+              [
+                3129.72216796875,
+                -1338.01806640625
+              ],
+              [
+                2224.8955078125,
+                -239.490234375
+              ],
+              [
+                1787.82568359375,
+                74.50439453125
+              ],
+              [
+                1611.26025390625,
+                173.380859375
+              ],
+              [
+                1272.2548828125,
+                53.31640625
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n_0015",
+      "type": "custom.natural_ramp",
+      "type_version": 1,
+      "pos": [
+        2200.0,
+        660.0
+      ],
+      "params": {
+        "n_0005.angle_deg": 315.0,
+        "n_0005.height_m": 100.0,
+        "n_0005.length_m": 800.0,
+        "n_0005.pos_x_m": 2500.0,
+        "n_0005.pos_y_m": 500.0,
+        "n_0006.size_m": 150.0
+      }
+    },
+    {
+      "id": "n_0016",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        2520.0,
+        520.0
+      ],
+      "params": {
+        "mode": "max"
+      }
+    },
+    {
+      "id": "n_0017",
+      "type": "custom.sloped_plateau",
+      "type_version": 1,
+      "pos": [
+        1480.0,
+        1200.0
+      ],
+      "params": {
+        "n_0003.seed": 42,
+        "n_000b.move_x_m": 2000.0,
+        "n_000b.move_y_m": -2300.0,
+        "n_000b.rotation_deg": 65.0,
+        "n_000b.scale": 1.35
+      }
+    },
+    {
+      "id": "n_0018",
+      "type": "custom.sloped_plateau",
+      "type_version": 1,
+      "pos": [
+        1480.0,
+        1000.0
+      ],
+      "params": {
+        "n_000b.height_scale": 0.5,
+        "n_000b.move_x_m": -2000.0,
+        "n_000b.move_y_m": -2600.0,
+        "n_000b.scale": 1.1500000000000001
+      }
+    },
+    {
+      "id": "n_0019",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        1800.0,
+        1060.0
+      ],
+      "params": {}
+    },
+    {
+      "id": "n_001a",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        3180.0,
+        740.0
+      ],
+      "params": {}
+    },
+    {
+      "id": "n_001b",
+      "type": "custom.sloped_plateau",
+      "type_version": 1,
+      "pos": [
+        1920.0,
+        1400.0
+      ],
+      "params": {
+        "n_0003.seed": 84,
+        "n_000b.height_scale": 0.5999999999999996,
+        "n_000b.move_x_m": -2800.0,
+        "n_000b.move_y_m": -200.0,
+        "n_000b.rotation_deg": 95.0,
+        "n_000b.scale": 0.95
+      }
+    },
+    {
+      "id": "n_001c",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        2220.0,
+        1220.0
+      ],
+      "params": {}
+    },
+    {
+      "id": "n_001d",
+      "type": "terrain.crater",
+      "type_version": 1,
+      "pos": [
+        1640.0,
+        1660.0
+      ],
+      "params": {
+        "depth_m": 0.0,
+        "floor": 0.6,
+        "pos_x_m": -300.0,
+        "pos_y_m": 200.0,
+        "radius_m": 600.0,
+        "rim_height_m": 70.0,
+        "roughness": 0.0
+      }
+    },
+    {
+      "id": "n_001e",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        2580.0,
+        1500.0
+      ],
+      "params": {}
+    },
+    {
+      "id": "n_0020",
+      "type": "primitive.polygons",
+      "type_version": 1,
+      "pos": [
+        1700.0,
+        1940.0
+      ],
+      "params": {
+        "falloff_m": 60.0,
+        "polygons": [
+          {
+            "height_m": 100.0,
+            "name": "West Entrance",
+            "points": [
+              [
+                -1451.234130859375,
+                224.150390625
+              ],
+              [
+                -1538.8525390625,
+                540.10693359375
+              ],
+              [
+                -893.663330078125,
+                396.73193359375
+              ],
+              [
+                -468.84765625,
+                330.35498046875
+              ],
+              [
+                -404.8955078125,
+                215.06005859375
+              ],
+              [
+                -693.54150390625,
+                172.0703125
+              ]
+            ]
+          },
+          {
+            "height_m": 100.0,
+            "name": "Southeast Entrance",
+            "points": [
+              [
+                -286.75439453125,
+                382.4111328125
+              ],
+              [
+                -250.41162109375,
+                620.65771484375
+              ],
+              [
+                177.6240234375,
+                1109.2646484375
+              ],
+              [
+                226.08056640625,
+                1319.244140625
+              ],
+              [
+                581.43115234375,
+                1198.1015625
+              ],
+              [
+                383.56591796875,
+                834.6748046875
+              ],
+              [
+                -32.35595703125,
+                442.982421875
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n_0022",
+      "type": "custom.terrain_cutout",
+      "type_version": 1,
+      "pos": [
+        2200.0,
+        1900.0
+      ],
+      "params": {
+        "n_0005.height_m": 5.0,
+        "n_0007.size_m": 100.0,
+        "n_0007.strength_m": 50.0
+      }
+    },
+    {
+      "id": "n_0023",
+      "type": "adjust.warp",
+      "type_version": 1,
+      "pos": [
+        1960.0,
+        1820.0
+      ],
+      "params": {
+        "size_m": 400.0,
+        "strength_m": 100.0
+      }
+    },
+    {
+      "id": "n_0024",
+      "type": "combine.combine",
+      "type_version": 1,
+      "pos": [
+        3720.0,
+        1040.0
+      ],
+      "params": {}
+    },
+    {
+      "id": "n_0025",
+      "type": "primitive.constant",
+      "type_version": 1,
+      "pos": [
+        3220.0,
+        1160.0
+      ],
+      "params": {
+        "height_m": 12.0
+      }
+    },
+    {
+      "id": "n_0026",
+      "type": "primitive.polygons",
+      "type_version": 1,
+      "pos": [
+        3700.0,
+        1420.0
+      ],
+      "params": {
+        "falloff_m": 20.0,
+        "polygons": [
+          {
+            "height_m": 100.0,
+            "name": "Southern Cliff Shape",
+            "points": [
+              [
+                -4525.7880859375,
+                1267.138671875
+              ],
+              [
+                -3285.866455078125,
+                1022.9111328125
+              ],
+              [
+                -2290.171630859375,
+                1191.99169921875
+              ],
+              [
+                -1200.543701171875,
+                1661.6591796875
+              ],
+              [
+                -204.84912109375,
+                1755.5927734375
+              ],
+              [
+                659.33935546875,
+                1379.85888671875
+              ],
+              [
+                1767.75390625,
+                1361.072265625
+              ],
+              [
+                2444.0751953125,
+                1248.3515625
+              ],
+              [
+                3176.755859375,
+                835.04443359375
+              ],
+              [
+                4491.82421875,
+                985.33837890625
+              ],
+              [
+                4510.6103515625,
+                4179.076171875
+              ],
+              [
+                -4525.7880859375,
+                4179.076171875
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "n_0027",
+      "type": "custom.terrain_cutout",
+      "type_version": 1,
+      "pos": [
+        4060.0,
+        1240.0
+      ],
+      "params": {}
     }
   ],
   "links": [
@@ -584,13 +976,193 @@
         "out"
       ],
       "to": [
+        "n_0016",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0012",
+        "out"
+      ],
+      "to": [
+        "n_001a",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0014",
+        "out"
+      ],
+      "to": [
+        "n_0015",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0015",
+        "out"
+      ],
+      "to": [
+        "n_0016",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0016",
+        "out"
+      ],
+      "to": [
         "n_0012",
         "b"
       ]
     },
     {
       "from": [
-        "n_0012",
+        "n_0017",
+        "out"
+      ],
+      "to": [
+        "n_0019",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0018",
+        "out"
+      ],
+      "to": [
+        "n_0019",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_0019",
+        "out"
+      ],
+      "to": [
+        "n_001c",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_001a",
+        "out"
+      ],
+      "to": [
+        "n_0024",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_001b",
+        "out"
+      ],
+      "to": [
+        "n_001c",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_001c",
+        "out"
+      ],
+      "to": [
+        "n_001e",
+        "a"
+      ]
+    },
+    {
+      "from": [
+        "n_001d",
+        "out"
+      ],
+      "to": [
+        "n_0023",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_001e",
+        "out"
+      ],
+      "to": [
+        "n_001a",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0020",
+        "out"
+      ],
+      "to": [
+        "n_0022",
+        "in2"
+      ]
+    },
+    {
+      "from": [
+        "n_0022",
+        "out"
+      ],
+      "to": [
+        "n_001e",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0023",
+        "out"
+      ],
+      "to": [
+        "n_0022",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0024",
+        "out"
+      ],
+      "to": [
+        "n_0027",
+        "in"
+      ]
+    },
+    {
+      "from": [
+        "n_0025",
+        "out"
+      ],
+      "to": [
+        "n_0024",
+        "b"
+      ]
+    },
+    {
+      "from": [
+        "n_0026",
+        "out"
+      ],
+      "to": [
+        "n_0027",
+        "in2"
+      ]
+    },
+    {
+      "from": [
+        "n_0027",
         "out"
       ],
       "to": [
@@ -687,6 +1259,74 @@
       "nodes": [
         "n_000e",
         "n_000f"
+      ]
+    },
+    {
+      "id": "f_0005",
+      "title": "East Ramp",
+      "pos": [
+        1920.0,
+        600.0
+      ],
+      "size": [
+        492.0,
+        249.00003
+      ],
+      "color": [
+        0.7882353,
+        0.69803923,
+        0.28235295
+      ],
+      "nodes": [
+        "n_0014",
+        "n_0015"
+      ]
+    },
+    {
+      "id": "f_0006",
+      "title": "Plateaus",
+      "pos": [
+        1440.0,
+        940.0
+      ],
+      "size": [
+        992.0001,
+        628.0001
+      ],
+      "color": [
+        0.3529412,
+        0.6039216,
+        0.33333334
+      ],
+      "nodes": [
+        "n_0017",
+        "n_0018",
+        "n_0019",
+        "n_001b",
+        "n_001c"
+      ]
+    },
+    {
+      "id": "f_0007",
+      "title": "Accessible Crater",
+      "pos": [
+        1600.0,
+        1620.0
+      ],
+      "size": [
+        812.00037,
+        529.0
+      ],
+      "color": [
+        0.3529412,
+        0.6039216,
+        0.33333334
+      ],
+      "nodes": [
+        "n_001d",
+        "n_0020",
+        "n_0022",
+        "n_0023"
       ]
     }
   ],
@@ -972,6 +1612,262 @@
       "origin": "n_0009"
     },
     {
+      "key": "sloped_plateau",
+      "name": "Sloped Plateau",
+      "description": "A natural plateau with irregular cliffs on one side and a smooth, gradual slope on the other. Supports adjustable shape, smoothing, position, rotation and scale.",
+      "version": 1,
+      "nodes": [
+        {
+          "id": "n_0003",
+          "type": "terrain.plateau",
+          "type_version": 1,
+          "pos": [
+            120.0,
+            -140.0
+          ],
+          "params": {
+            "cliff_m": 40.0,
+            "edge_m": 120.0,
+            "height_m": 100.0,
+            "radius_m": 440.0,
+            "roughness": 0.0,
+            "talus_height": 0.1,
+            "talus_m": 10.0
+          }
+        },
+        {
+          "id": "n_0004",
+          "type": "combine.combine",
+          "type_version": 1,
+          "pos": [
+            540.0,
+            -20.0
+          ],
+          "params": {
+            "mode": "min"
+          }
+        },
+        {
+          "id": "n_0005",
+          "type": "primitive.gradient",
+          "type_version": 1,
+          "pos": [
+            100.0,
+            120.0
+          ],
+          "params": {
+            "height_m": 100.0,
+            "length_m": 600.0,
+            "mode": "linear",
+            "pos_x_m": -140.0,
+            "profile": "smooth"
+          }
+        },
+        {
+          "id": "n_0008",
+          "type": "adjust.blur",
+          "type_version": 1,
+          "pos": [
+            820.0,
+            -140.0
+          ],
+          "params": {
+            "radius_m": 60.0,
+            "strength": 1.0
+          }
+        },
+        {
+          "id": "n_0009",
+          "type": "data.height_mask",
+          "type_version": 1,
+          "pos": [
+            800.0,
+            200.0
+          ],
+          "params": {
+            "falloff_m": 40.0,
+            "high_m": 20.0,
+            "invert": true,
+            "low_m": 0.0
+          }
+        },
+        {
+          "id": "n_000a",
+          "type": "combine.combine",
+          "type_version": 1,
+          "pos": [
+            1080.0,
+            40.0
+          ],
+          "params": {
+            "mode": "blend"
+          }
+        },
+        {
+          "id": "n_000b",
+          "type": "adjust.transform",
+          "type_version": 1,
+          "pos": [
+            1320.0,
+            60.0
+          ],
+          "params": {
+            "rotation_deg": 90.0,
+            "scale": 1.0
+          }
+        }
+      ],
+      "links": [
+        [
+          "n_0003",
+          "out",
+          "n_0004",
+          "a"
+        ],
+        [
+          "n_0004",
+          "out",
+          "n_0008",
+          "in"
+        ],
+        [
+          "n_0004",
+          "out",
+          "n_000a",
+          "b"
+        ],
+        [
+          "n_0005",
+          "out",
+          "n_0004",
+          "b"
+        ],
+        [
+          "n_0005",
+          "out",
+          "n_0009",
+          "in"
+        ],
+        [
+          "n_0008",
+          "out",
+          "n_000a",
+          "a"
+        ],
+        [
+          "n_0009",
+          "out",
+          "n_000a",
+          "mask"
+        ],
+        [
+          "n_000a",
+          "out",
+          "n_000b",
+          "in"
+        ]
+      ],
+      "inputs": [
+        {
+          "key": "in",
+          "label": "Mask",
+          "targets": [
+            [
+              "n_0004",
+              "mask"
+            ]
+          ]
+        }
+      ],
+      "outputs": [
+        {
+          "key": "out",
+          "label": "Out",
+          "node": "n_000b",
+          "port": "out"
+        }
+      ],
+      "params": [
+        {
+          "node": "n_0003",
+          "param": "radius_m"
+        },
+        {
+          "node": "n_0003",
+          "param": "height_m"
+        },
+        {
+          "node": "n_0003",
+          "param": "cliff_m"
+        },
+        {
+          "node": "n_0003",
+          "param": "talus_m"
+        },
+        {
+          "node": "n_0003",
+          "param": "talus_height"
+        },
+        {
+          "node": "n_0003",
+          "param": "edge_m"
+        },
+        {
+          "node": "n_0003",
+          "param": "seed"
+        },
+        {
+          "node": "n_0005",
+          "param": "length_m"
+        },
+        {
+          "node": "n_0005",
+          "param": "height_m"
+        },
+        {
+          "node": "n_0005",
+          "param": "pos_x_m"
+        },
+        {
+          "node": "n_0008",
+          "param": "radius_m"
+        },
+        {
+          "node": "n_0008",
+          "param": "strength"
+        },
+        {
+          "node": "n_0009",
+          "param": "high_m"
+        },
+        {
+          "node": "n_0009",
+          "param": "falloff_m"
+        },
+        {
+          "node": "n_000b",
+          "param": "move_x_m"
+        },
+        {
+          "node": "n_000b",
+          "param": "move_y_m"
+        },
+        {
+          "node": "n_000b",
+          "param": "rotation_deg"
+        },
+        {
+          "node": "n_000b",
+          "param": "scale"
+        },
+        {
+          "node": "n_000b",
+          "param": "height_scale"
+        }
+      ],
+      "origin": "n_000d"
+    },
+    {
       "key": "terrain_cutout",
       "name": "Terrain Cutout",
       "description": "Carves flat areas, passages and depressions into existing terrain using an external shape, with adjustable floor elevation and natural cliff edges. Requires a shape height of 100 m and a base of 0 m.",
@@ -1110,19 +2006,19 @@
   },
   "ui": {
     "camera": {
-      "distance": 6848.512,
-      "pitch": -0.472906585039887,
+      "distance": 4667.069169664,
+      "pitch": -0.616906585039887,
       "target": [
-        -1936.91271972656,
+        412.042236328125,
         400.0,
-        -431.823852539063
+        -1601.74426269531
       ],
-      "yaw": 0.607134761801992
+      "yaw": 0.0311347618019909
     },
     "preview_locked": false,
-    "preview_resolution": 512,
+    "preview_resolution": 1024,
     "view_2d": false,
-    "viewed_node": "n_0012",
+    "viewed_node": "n_0027",
     "viewed_port": "out"
   }
 }
