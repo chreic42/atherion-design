@@ -1,0 +1,1203 @@
+{
+  "schema_version": 1,
+  "status": "PO_LAYOUT_DRAFT_NOT_IMPLEMENTATION_APPROVAL",
+  "terrain": {
+    "dimensions_m": [
+      450,
+      325
+    ],
+    "image_dimensions_px": [
+      3600,
+      2600
+    ],
+    "map_origin_px": [
+      1800,
+      1300
+    ],
+    "godot_yaw_deg": 45,
+    "source": "albedo_c3_terrain.png",
+    "height": "sample current production terrain"
+  },
+  "notes": [
+    "Manually traced from PO marked-up map; coordinates are approximate wall anchors, not final asset pivots. Snap gates to playable foot of wall and revalidate slope/height. Road ends shown at wall anchors must be clipped to the actual gate approach on walkable ground.",
+    "No additional dungeon destinations; all new gates are closed and inactive. No standalone rock meshes.",
+    "Mine I and II use industrial gate only as explicit visual reuse proposal; no approved separate mining gate exists. Do not silently substitute.",
+    "Village building assignments B01–B04 are proposals, not story roles; workshop is not Fabricator. No missing assets replaced.",
+    "Road topology includes PO proposed southern exploration link and upper cross-route; verify new connections and steep sections before implementation.",
+    "Use map-relative coordinates; do not scale assets. Validate road centreline and complete width on actual terrain, including ramps and crater.",
+    "v0.3: PO requested B05 north of upper main road against the cliff, facing south, analogous to the village. Other buildings, gates and road curves unchanged."
+  ],
+  "gates": [
+    {
+      "id": "G01",
+      "name": "Manufacturing Facility",
+      "status": "existing",
+      "asset_proposal": "industrial_gate_ochre",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        -161.55,
+        -118.39
+      ],
+      "godot_global_anchor_xz": [
+        -197.95,
+        30.52
+      ],
+      "proposed_global_yaw_deg": 80,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G02",
+      "name": "Northern wall",
+      "status": "future",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        -18.7,
+        -149.02
+      ],
+      "godot_global_anchor_xz": [
+        -118.6,
+        -92.15
+      ],
+      "proposed_global_yaw_deg": 45,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G03",
+      "name": "Western wall",
+      "status": "future",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        -206.61,
+        -51.61
+      ],
+      "godot_global_anchor_xz": [
+        -182.59,
+        109.6
+      ],
+      "proposed_global_yaw_deg": 135,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G04",
+      "name": "Northwest plateau",
+      "status": "future",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        -105.14,
+        -46.1
+      ],
+      "godot_global_anchor_xz": [
+        -106.94,
+        41.75
+      ],
+      "proposed_global_yaw_deg": 45,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G05",
+      "name": "Mining Dungeon II",
+      "status": "mine_gate_proposal",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        157.56,
+        -75.51
+      ],
+      "godot_global_anchor_xz": [
+        58.02,
+        -164.81
+      ],
+      "proposed_global_yaw_deg": 0,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G06",
+      "name": "Northeast plateau",
+      "status": "future",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        121.39,
+        -35.99
+      ],
+      "godot_global_anchor_xz": [
+        60.39,
+        -111.28
+      ],
+      "proposed_global_yaw_deg": 100,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G07",
+      "name": "Village west",
+      "status": "future",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        -56.4,
+        -3.83
+      ],
+      "godot_global_anchor_xz": [
+        -42.59,
+        37.17
+      ],
+      "proposed_global_yaw_deg": 85,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G08",
+      "name": "Village east",
+      "status": "future",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        51.5,
+        2.91
+      ],
+      "godot_global_anchor_xz": [
+        38.47,
+        -34.36
+      ],
+      "proposed_global_yaw_deg": 10,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G09",
+      "name": "Mining Dungeon I",
+      "status": "mine_gate_proposal",
+      "asset_proposal": "industrial_gate_ochre",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        -206.61,
+        72.75
+      ],
+      "godot_global_anchor_xz": [
+        -94.65,
+        197.54
+      ],
+      "proposed_global_yaw_deg": 135,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G10",
+      "name": "Southwest plateau",
+      "status": "future",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        -136.41,
+        75.51
+      ],
+      "godot_global_anchor_xz": [
+        -43.06,
+        149.85
+      ],
+      "proposed_global_yaw_deg": 45,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G11",
+      "name": "Southeast plateau",
+      "status": "future",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        147.75,
+        41.51
+      ],
+      "godot_global_anchor_xz": [
+        133.83,
+        -75.12
+      ],
+      "proposed_global_yaw_deg": 45,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    },
+    {
+      "id": "G12",
+      "name": "Transfer Station",
+      "status": "existing",
+      "asset_proposal": "industrial_gate_petrol",
+      "source": "res://assets/components/entrances/industrial_entrance.tscn",
+      "map_wall_anchor_xz": [
+        186.68,
+        66.01
+      ],
+      "godot_global_anchor_xz": [
+        178.68,
+        -85.33
+      ],
+      "proposed_global_yaw_deg": -45,
+      "interaction": "disabled_until_compatible_destination",
+      "final_position": "snap_to_playable_cliff_foot_and_validate"
+    }
+  ],
+  "buildings": [
+    {
+      "id": "B01",
+      "name": "Habitat",
+      "asset": "habitat",
+      "source": "res://assets/components/buildings/habitat.tscn",
+      "map_local_xz": [
+        -26.98,
+        -10.87
+      ],
+      "godot_global_xz": [
+        -26.76,
+        11.39
+      ],
+      "proposed_global_yaw_deg": 65,
+      "status": "proposed"
+    },
+    {
+      "id": "B02",
+      "name": "Habitat",
+      "asset": "habitat",
+      "source": "res://assets/components/buildings/habitat.tscn",
+      "map_local_xz": [
+        -17.78,
+        -14.55
+      ],
+      "godot_global_xz": [
+        -22.86,
+        2.28
+      ],
+      "proposed_global_yaw_deg": 53,
+      "status": "proposed"
+    },
+    {
+      "id": "B03",
+      "name": "Storage",
+      "asset": "storage",
+      "source": "res://assets/components/buildings/storage.tscn",
+      "map_local_xz": [
+        -5.52,
+        -15.47
+      ],
+      "godot_global_xz": [
+        -14.84,
+        -7.04
+      ],
+      "proposed_global_yaw_deg": 45,
+      "status": "proposed"
+    },
+    {
+      "id": "B04",
+      "name": "Workshop",
+      "asset": "workshop",
+      "source": "res://assets/components/buildings/workshop.tscn",
+      "map_local_xz": [
+        8.58,
+        -15.47
+      ],
+      "godot_global_xz": [
+        -4.87,
+        -17.01
+      ],
+      "proposed_global_yaw_deg": 30,
+      "status": "proposed"
+    },
+    {
+      "id": "B05",
+      "name": "Communications Outpost",
+      "asset": "technical_building",
+      "source": "res://assets/components/buildings/technical_building.tscn",
+      "map_local_xz": [
+        34.03,
+        -121.0
+      ],
+      "godot_global_xz": [
+        -61.5,
+        -109.62
+      ],
+      "proposed_global_yaw_deg": 45,
+      "status": "existing_location_repositioned",
+      "placement_constraint": "North of main road, rear integrated lightly into cliff, entrance south toward road; validate accessible level approach and wall fit."
+    }
+  ],
+  "roads": [
+    {
+      "id": "M01",
+      "name": "Manufacturing to western ramp junction",
+      "class": "main",
+      "width_m": 5,
+      "start_xz": [
+        -161.55,
+        -118.39
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -157.25,
+            -111.65
+          ],
+          "control2_xz": [
+            -151.43,
+            -98.48
+          ],
+          "end_xz": [
+            -149.59,
+            -90.21
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M02",
+      "name": "Upper road via northern crater bank",
+      "class": "main",
+      "width_m": 5,
+      "start_xz": [
+        -149.59,
+        -90.21
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -129.05,
+            -103.38
+          ],
+          "control2_xz": [
+            -94.41,
+            -100.62
+          ],
+          "end_xz": [
+            -64.99,
+            -97.25
+          ]
+        },
+        {
+          "control1_xz": [
+            -50.27,
+            -100.01
+          ],
+          "control2_xz": [
+            -31.57,
+            -112.88
+          ],
+          "end_xz": [
+            -11.65,
+            -113.49
+          ]
+        },
+        {
+          "control1_xz": [
+            4.9,
+            -114.41
+          ],
+          "control2_xz": [
+            20.84,
+            -114.1
+          ],
+          "end_xz": [
+            26.36,
+            -113.49
+          ]
+        },
+        {
+          "control1_xz": [
+            43.22,
+            -113.18
+          ],
+          "control2_xz": [
+            63.76,
+            -100.32
+          ],
+          "end_xz": [
+            74.18,
+            -87.76
+          ]
+        },
+        {
+          "control1_xz": [
+            99.93,
+            -88.98
+          ],
+          "control2_xz": [
+            119.24,
+            -83.78
+          ],
+          "end_xz": [
+            138.56,
+            -69.99
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M03",
+      "name": "Mine II approach",
+      "class": "main",
+      "width_m": 5,
+      "start_xz": [
+        138.56,
+        -69.99
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            143.46,
+            -74.59
+          ],
+          "control2_xz": [
+            152.35,
+            -71.22
+          ],
+          "end_xz": [
+            157.56,
+            -75.51
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M04",
+      "name": "Western ramp",
+      "class": "main",
+      "width_m": 5,
+      "start_xz": [
+        -149.59,
+        -90.21
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -158.17,
+            -79.8
+          ],
+          "control2_xz": [
+            -157.56,
+            -66.32
+          ],
+          "end_xz": [
+            -154.19,
+            -50.08
+          ]
+        },
+        {
+          "control1_xz": [
+            -152.35,
+            -40.89
+          ],
+          "control2_xz": [
+            -147.14,
+            -32.93
+          ],
+          "end_xz": [
+            -144.99,
+            -23.74
+          ]
+        },
+        {
+          "control1_xz": [
+            -141.62,
+            -11.79
+          ],
+          "control2_xz": [
+            -142.85,
+            9.34
+          ],
+          "end_xz": [
+            -141.01,
+            23.13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M05",
+      "name": "Mine I to west junction",
+      "class": "main",
+      "width_m": 5,
+      "start_xz": [
+        -206.61,
+        72.75
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -195.88,
+            73.98
+          ],
+          "control2_xz": [
+            -185.76,
+            70.91
+          ],
+          "end_xz": [
+            -175.65,
+            72.75
+          ]
+        },
+        {
+          "control1_xz": [
+            -176.26,
+            58.97
+          ],
+          "control2_xz": [
+            -176.57,
+            43.34
+          ],
+          "end_xz": [
+            -174.11,
+            36.91
+          ]
+        },
+        {
+          "control1_xz": [
+            -168.6,
+            31.4
+          ],
+          "control2_xz": [
+            -149.9,
+            23.13
+          ],
+          "end_xz": [
+            -141.01,
+            23.13
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M06",
+      "name": "Village west approach and through-road",
+      "class": "main",
+      "width_m": 5,
+      "start_xz": [
+        -141.01,
+        23.13
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -138.86,
+            33.54
+          ],
+          "control2_xz": [
+            -110.66,
+            43.34
+          ],
+          "end_xz": [
+            -83.38,
+            44.57
+          ]
+        },
+        {
+          "control1_xz": [
+            -68.36,
+            38.14
+          ],
+          "control2_xz": [
+            -56.1,
+            20.98
+          ],
+          "end_xz": [
+            -46.59,
+            6.89
+          ]
+        },
+        {
+          "control1_xz": [
+            -41.38,
+            -1.07
+          ],
+          "control2_xz": [
+            -19.01,
+            -6.59
+          ],
+          "end_xz": [
+            -0.92,
+            -4.14
+          ]
+        },
+        {
+          "control1_xz": [
+            16.25,
+            -1.38
+          ],
+          "control2_xz": [
+            35.56,
+            9.65
+          ],
+          "end_xz": [
+            44.75,
+            14.55
+          ]
+        },
+        {
+          "control1_xz": [
+            52.72,
+            23.43
+          ],
+          "control2_xz": [
+            63.45,
+            44.88
+          ],
+          "end_xz": [
+            74.18,
+            54.37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M07",
+      "name": "Eastern ramp",
+      "class": "main",
+      "width_m": 5,
+      "start_xz": [
+        138.56,
+        -69.99
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            144.69,
+            -61.11
+          ],
+          "control2_xz": [
+            151.74,
+            -35.69
+          ],
+          "end_xz": [
+            143.77,
+            -20.06
+          ]
+        },
+        {
+          "control1_xz": [
+            138.86,
+            -5.05
+          ],
+          "control2_xz": [
+            122.0,
+            8.12
+          ],
+          "end_xz": [
+            107.9,
+            15.16
+          ]
+        },
+        {
+          "control1_xz": [
+            93.8,
+            27.11
+          ],
+          "control2_xz": [
+            85.22,
+            43.96
+          ],
+          "end_xz": [
+            74.18,
+            54.37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "M08",
+      "name": "Transfer Station approach",
+      "class": "main",
+      "width_m": 5,
+      "start_xz": [
+        74.18,
+        54.37
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            95.33,
+            67.24
+          ],
+          "control2_xz": [
+            122.0,
+            70.61
+          ],
+          "end_xz": [
+            141.01,
+            73.67
+          ]
+        },
+        {
+          "control1_xz": [
+            158.48,
+            75.81
+          ],
+          "control2_xz": [
+            178.41,
+            75.81
+          ],
+          "end_xz": [
+            186.68,
+            66.01
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S01",
+      "name": "Plateau cross-route",
+      "class": "secondary",
+      "width_m": 2.75,
+      "start_xz": [
+        -144.99,
+        -23.74
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -132.12,
+            -26.19
+          ],
+          "control2_xz": [
+            -114.34,
+            -28.95
+          ],
+          "end_xz": [
+            -105.14,
+            -29.25
+          ]
+        },
+        {
+          "control1_xz": [
+            -80.93,
+            -36.91
+          ],
+          "control2_xz": [
+            -62.23,
+            -43.65
+          ],
+          "end_xz": [
+            -41.69,
+            -43.34
+          ]
+        },
+        {
+          "control1_xz": [
+            10.73,
+            -44.88
+          ],
+          "control2_xz": [
+            68.97,
+            -14.55
+          ],
+          "end_xz": [
+            107.9,
+            15.16
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "name": "Crater crossing NW to SE",
+      "class": "secondary",
+      "width_m": 2.75,
+      "start_xz": [
+        -64.99,
+        -97.25
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -54.56,
+            -97.56
+          ],
+          "control2_xz": [
+            -42.3,
+            -97.25
+          ],
+          "end_xz": [
+            -33.72,
+            -91.74
+          ]
+        },
+        {
+          "control1_xz": [
+            -28.2,
+            -86.84
+          ],
+          "control2_xz": [
+            -22.68,
+            -82.25
+          ],
+          "end_xz": [
+            -16.25,
+            -79.49
+          ]
+        },
+        {
+          "control1_xz": [
+            -4.6,
+            -74.28
+          ],
+          "control2_xz": [
+            2.15,
+            -68.46
+          ],
+          "end_xz": [
+            11.04,
+            -67.85
+          ]
+        },
+        {
+          "control1_xz": [
+            25.14,
+            -67.54
+          ],
+          "control2_xz": [
+            39.24,
+            -76.73
+          ],
+          "end_xz": [
+            49.35,
+            -82.25
+          ]
+        },
+        {
+          "control1_xz": [
+            59.16,
+            -87.15
+          ],
+          "control2_xz": [
+            67.75,
+            -87.45
+          ],
+          "end_xz": [
+            74.18,
+            -87.76
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "name": "Southern exploration loop",
+      "class": "secondary",
+      "width_m": 2.75,
+      "start_xz": [
+        -175.65,
+        72.75
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -176.26,
+            80.1
+          ],
+          "control2_xz": [
+            -175.03,
+            85.92
+          ],
+          "end_xz": [
+            -167.98,
+            87.15
+          ]
+        },
+        {
+          "control1_xz": [
+            -158.17,
+            89.6
+          ],
+          "control2_xz": [
+            -146.53,
+            89.9
+          ],
+          "end_xz": [
+            -136.41,
+            89.9
+          ]
+        },
+        {
+          "control1_xz": [
+            -117.71,
+            89.6
+          ],
+          "control2_xz": [
+            -95.64,
+            90.21
+          ],
+          "end_xz": [
+            -77.86,
+            90.52
+          ]
+        },
+        {
+          "control1_xz": [
+            -28.81,
+            92.97
+          ],
+          "control2_xz": [
+            18.39,
+            91.13
+          ],
+          "end_xz": [
+            50.89,
+            72.14
+          ]
+        },
+        {
+          "control1_xz": [
+            60.08,
+            67.24
+          ],
+          "control2_xz": [
+            68.36,
+            61.11
+          ],
+          "end_xz": [
+            74.18,
+            54.37
+          ]
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "name": "Southern cross-link",
+      "class": "secondary",
+      "width_m": 2.75,
+      "start_xz": [
+        -83.38,
+        44.57
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -76.63,
+            57.13
+          ],
+          "control2_xz": [
+            -76.63,
+            73.98
+          ],
+          "end_xz": [
+            -77.86,
+            90.52
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A01",
+      "name": "Northern gate access",
+      "class": "access",
+      "width_m": 2,
+      "start_xz": [
+        -11.65,
+        -113.49
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -11.34,
+            -125.74
+          ],
+          "control2_xz": [
+            -19.93,
+            -130.64
+          ],
+          "end_xz": [
+            -18.7,
+            -149.02
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A02",
+      "name": "Western gate access",
+      "class": "access",
+      "width_m": 2,
+      "start_xz": [
+        -154.19,
+        -50.08
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -171.66,
+            -47.63
+          ],
+          "control2_xz": [
+            -190.67,
+            -51.31
+          ],
+          "end_xz": [
+            -206.61,
+            -51.61
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A03",
+      "name": "NW plateau gate access",
+      "class": "access",
+      "width_m": 2,
+      "start_xz": [
+        -105.14,
+        -29.25
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -106.37,
+            -35.69
+          ],
+          "control2_xz": [
+            -106.68,
+            -40.89
+          ],
+          "end_xz": [
+            -105.14,
+            -46.1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A04",
+      "name": "NE plateau gate access",
+      "class": "access",
+      "width_m": 2,
+      "start_xz": [
+        143.77,
+        -20.06
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            137.94,
+            -26.19
+          ],
+          "control2_xz": [
+            130.28,
+            -31.7
+          ],
+          "end_xz": [
+            121.39,
+            -35.99
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A05",
+      "name": "Village west gate access",
+      "class": "access",
+      "width_m": 2,
+      "start_xz": [
+        -46.59,
+        6.89
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -48.13,
+            2.6
+          ],
+          "control2_xz": [
+            -53.03,
+            -0.15
+          ],
+          "end_xz": [
+            -56.4,
+            -3.83
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A06",
+      "name": "Village east gate access",
+      "class": "access",
+      "width_m": 2,
+      "start_xz": [
+        44.75,
+        14.55
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            46.29,
+            9.65
+          ],
+          "control2_xz": [
+            49.97,
+            4.75
+          ],
+          "end_xz": [
+            51.5,
+            2.91
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A07",
+      "name": "SW plateau gate access",
+      "class": "access",
+      "width_m": 2,
+      "start_xz": [
+        -136.41,
+        89.9
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            -136.41,
+            85.0
+          ],
+          "control2_xz": [
+            -136.41,
+            79.49
+          ],
+          "end_xz": [
+            -136.41,
+            75.51
+          ]
+        }
+      ]
+    },
+    {
+      "id": "A08",
+      "name": "SE plateau gate access",
+      "class": "access",
+      "width_m": 2,
+      "start_xz": [
+        141.01,
+        73.67
+      ],
+      "cubic_segments": [
+        {
+          "control1_xz": [
+            141.93,
+            63.25
+          ],
+          "control2_xz": [
+            147.75,
+            54.68
+          ],
+          "end_xz": [
+            147.75,
+            41.51
+          ]
+        }
+      ]
+    }
+  ]
+}
