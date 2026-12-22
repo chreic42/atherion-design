@@ -22,9 +22,9 @@ Albedo uses the approved C3 LibreTerrain layout at **450 × 325 m** (1:20 scale)
 Main quest route: 1 → 2 → 3 → 4 → 2 → 6. Mine II is optional.
 The 2–3 leg returns through location 1 and the western ramp; there is no direct outpost-to-village route. Based on the reduced map and existing 6 m/s player movement, the terrain-only main-route walk is provisionally about 4–6 minutes, excluding combat, interactions and dungeon interiors. Replace this estimate with measured route lengths after paths and entrance positions are approved.
 
-### Layout v0.3 playtest
+### Layout v0.3 (accepted)
 
-[The v0.3 layout package](../../environments/mars/albedo/layout/README.md) records the approved starting layout and the adjustments made for the playable prototype. The Godot scene parts are now the editable production layout; do not reimport the planning JSON after manual edits. This iteration approves neither new story roles nor dungeon destinations.
+**PO acceptance (2026-12-22):** the implemented terrain, layout, road network, building placements and integrated gates are the baseline for further gameplay development. [The v0.3 layout package](../../environments/mars/albedo/layout/README.md) records the approved starting layout and the approved implementation adjustments. The Godot scene parts are now the editable production layout; do not reimport the planning JSON after manual edits. This iteration approves neither new story roles nor dungeon destinations.
 
 ### Terrain and route design basis
 
@@ -103,13 +103,13 @@ flowchart TD
 
 Story facility interiors and procedural cave kit/generator remain separate work packages.
 
-The three story facilities are handcrafted underground interiors accessed through existing reusable entrances in rock formations. The communications outpost has a small aboveground annex with satellite dish and antenna assets (#148, #149 in the game repository). Both mines use natural cave entrances and procedural interiors. Reuse the existing building and nature kits.
+The three story facilities are handcrafted underground interiors accessed through existing reusable gates integrated into the cliffs. The communications outpost has a small aboveground annex with satellite dish and antenna assets (#148, #149 in the game repository). Both mines reuse the industrial gate (approved for layout v0.3) and have procedural interiors. Reuse the existing building and nature kits.
 
-Story prerequisites gate access to relevant interiors. Exact path geometry, entrance coordinates and encounter placement remain open.
+Story prerequisites gate access to relevant interiors. Encounter placement remains open.
 
-### C3 playtest implementation (pending PO review)
+### C3 v0.3 implementation (accepted)
 
-The separate F6 scene preserves the route graph with seven playable trail segments. Habitat and Storage occupy tested unscaled pads north of the village through-road, with automatic doors and local roof fade. The communications annex uses the existing Technical Building. Manufacturing and Transfer use the industrial entrance kit; both mines use the natural cave kit. The two cave bores can be explored on foot, but no entrance triggers travel until its Act I destination and return gate are ready.
+The separate F6 scene implements layout v0.3: twelve unscaled gates set into the cliffs (Manufacturing, Transfer, both mines and eight unassigned future entrances), four village buildings and the Communications Outpost fitted into the northern cliffs, and 20 editable spline roads. All gates are closed and inactive; no entrance triggers travel until its Act I destination and return gate are ready.
 
 Two existing robot squads exercise combat on the western plateau and the eastern lower approach; the village is protected. These are playtest placements, not decisions about final encounters or progression. The Fabricator's open canopy/work area and Hannes model, standalone energy tower, named NPCs, dish and antenna, and compatible story and procedural mining interiors remain outstanding. No substitute assets or campaign links were added.
 

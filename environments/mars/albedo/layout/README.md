@@ -6,7 +6,11 @@
 
 The original planning files record the one-time import, not the live layout. Keep subsequent placement and Bézier edits in the game repository: `scenes/parts/albedo_c3_entrances.tscn`, `albedo_c3_locations.tscn`, and `albedo_c3_roads.tscn`. For a terrain rebuild, use the authored scene parts and regenerate the road mask; do not run the original JSON import again.
 
-## Implementation adjustments for PO review
+## PO acceptance
+
+**Accepted on 2026-12-22** as the baseline for further gameplay development: the implemented terrain, layout, road network, building placements and integrated gates. The PO approved the industrial gate reuse for Mining Dungeon I and II and the implementation adjustments below. The [implemented orthographic layout](Albedo_C3_Layout_v03_Implemented.png) reflects the accepted state.
+
+## Approved implementation adjustments
 
 The 450 × 325 m terrain keeps its 1:20 scale and source crop. Coordinates below are map-local metres from the crop centre, X east and Z south; the game rotates this frame by 45° about Y. Positions refer to asset pivots, not the gate thresholds. Headings are global Godot yaw, rounded to the nearest degree.
 
@@ -25,8 +29,19 @@ The 450 × 325 m terrain keeps its 1:20 scale and source crop. Coordinates below
 | G11 | 148.4, 44.5 | 45° → 57° |
 | G12 | 185.5, 66.8 | −45° → −11° |
 
-- Gate pivots were fitted to the actual cliff foot and joined to the original frames with level aprons. Road ends were shifted to the fitted thresholds (about 3–11 m). G05 retains a short bend into the gate. Minor outer-cliff slices at G09/G12 remain for visual review.
+- Gate pivots were fitted to the actual cliff foot and joined to the original frames with level aprons. Road ends were shifted to the fitted thresholds (about 3–11 m). G05 retains a short bend into the gate. Minor outer-cliff slices at G09/G12 remain as deferred improvements.
 - B01–B04 sit north of the village road, facing the open plaza. B05 moved about 2.6 m to fit the cliff; its entrance faces south to the upper road. All five are existing, unscaled assets. Workshop is not a Fabricator replacement.
 - All 20 authored routes remain. S02's western crater approach moved about 5 m south to avoid a steep sliver; the crater crossing and northern bypass are both retained. The movement boundaries now follow the cliff foot and leave gate and building approaches open.
-- All 12 gates stay closed and inactive. The Mining I/II industrial frames are a proposal pending visual design acceptance; no standalone approved mining gate is available. The eight future entrances are unassigned. No compatible production dungeon destinations and return gates were added.
+- All 12 gates stay closed and inactive. The Mining I/II industrial frames are an approved reuse; no standalone mining gate exists. The eight future entrances are unassigned. No compatible production dungeon destinations and return gates were added.
 - The Fabricator canopy, equipment and character are missing, as are the planned communications dish and antenna. No replacement assets or narrative roles were added.
+
+## Deferred improvements
+
+Known limitations accepted with v0.3. The game repository's `docs/development-status.md` tracks them in detail.
+
+- Natural cliff integration of buildings B01–B05, replacing the rectangular building recesses.
+- Local cliff artifacts, particularly around G09 and G12.
+- Additional large-scale terrain material variation. An alternative shader variation is kept unapplied in the game repository for future evaluation.
+- Missing Fabricator and communications dish and antenna assets.
+- Godot exit-time resource cleanup warnings.
+- Outstanding regression test limitations, including the open two-computer network playtest.
