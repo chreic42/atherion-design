@@ -628,11 +628,11 @@
         1700.0
       ],
       "params": {
-        "depth_m": 30.0,
+        "depth_m": 50.0,
         "floor": 0.5,
         "pos_x_m": 0.0,
         "pos_y_m": -2900.0,
-        "radius_m": 400.0,
+        "radius_m": 550.0,
         "rim_height_m": 0.0,
         "rim_width": 0.39999999999999997,
         "roughness": 0.0
@@ -1920,19 +1920,19 @@
   },
   "ui": {
     "camera": {
-      "distance": 467.446956226505,
-      "pitch": -0.118906585039887,
+      "distance": 1907.3172762121,
+      "pitch": -0.598906585039887,
       "target": [
-        276.002075195313,
+        1302.28271484375,
         400.0,
-        -2678.52661132813
+        -2399.43188476563
       ],
-      "yaw": -0.316865238198011
+      "yaw": 0.0791347618019889
     },
     "preview_locked": false,
     "preview_resolution": 1024,
-    "view_2d": true,
-    "viewed_node": "n_0027",
+    "view_2d": false,
+    "viewed_node": "n_001d",
     "viewed_port": "out"
   }
 }
