@@ -8,7 +8,7 @@ Target main-route playtime: 75–110 minutes (provisional).
 
 ## World layout
 
-Albedo uses the playtested C3 basin on a **900 × 550 m** terrain, with the mining settlement at its center. Rock masses frame the north and sides; the foreground remains open for camera visibility. The 250 × 250 m LibreTerrain technology showcase is not a reference for the campaign map.
+Albedo uses the approved C3 LibreTerrain layout at **450 × 325 m** (1:20 scale), with the mining settlement near its center. Rock masses frame the north and sides; the foreground remains open for camera visibility. The 250 × 250 m LibreTerrain technology showcase is not a reference for the campaign map. Do not enlarge the terrain or scale characters, buildings, camera settings or other gameplay assets.
 
 | No. | Position | Location |
 | --- | --- | --- |
@@ -20,55 +20,52 @@ Albedo uses the playtested C3 basin on a **900 × 550 m** terrain, with the mini
 | 6 | Southeast | Transfer Station |
 
 Main quest route: 1 → 2 → 3 → 4 → 2 → 6. Mine II is optional.
+The 2–3 leg returns through location 1 and the western ramp; there is no direct outpost-to-village route. Based on the reduced map and existing 6 m/s player movement, the terrain-only main-route walk is provisionally about 4–6 minutes, excluding combat, interactions and dungeon interiors. Replace this estimate with measured route lengths after paths and entrance positions are approved.
 
 ### Approved terrain and path layout
 
-- Northern plateau **10 m above the southern plain**, covering roughly 55% of the map. Locations 1, 2 and 5 are on the plateau; 3, 4 and 6 are on the lower plain, shifted approximately 30–40 m south relative to the initial concept. The plateau edge follows this shift.
+- The main plateau is about **5 m above the lower plain**. The NW and NE secondary plateaus are about 10 m above the lower plain; the SW plateau is about 5 m above it and shares the western ramp. The northern outer highland rises to about 15 m above the lower plain, with variable side cliffs. Keep the six locations in their established compass regions; exact placements remain open.
 - Upper route: 1–2–5. No direct 2–3 path.
 - Western ramp from 1 meets the path from 4 at a western junction before reaching the village.
 - Eastern ramp from 5 meets the path from 6 at an eastern junction before reaching the village.
 - The main lower road connects both junctions directly through the village, with west and east village entrances. No southern bypass or direct 4–6 path.
 - Village buildings primarily face south and may be integrated into the northern plateau edge; keep the foreground and central plaza open for camera visibility.
 - Mine II is optional and may receive an optional quest; passing its entrance must not require entering it.
-- Ramps are natural terrain embankments approximately 10–12 m wide and 35–45 m long with gentle slopes (see the basin section below), subject to gameplay validation.
+- Preserve the source's broad natural ramp landforms and their connectivity. The current extracted extents are approximately 31 × 52 m (NW), 36 × 65 m (NE), 51 × 127 m (combined western ramp and SW plateau) and 35 × 46 m (SE). These are terrain regions, not narrow paths; final traversable routes remain subject to gameplay validation.
 
 ### Basin footprint and boundaries (variant C3)
 
-Supersedes the rectangular basin and the pentagonal footprint for the redesigned overworld (v0.3).
+Supersedes the earlier 900 × 550 m basin and pentagonal greybox footprint.
 
-- Broad, polygonal, approximately semicircular basin, approximately 900 m wide × 550 m deep relative to the gameplay camera (width prioritized over depth). The curved rear points to the top of the gameplay screen (map north) with the unchanged isometric gameplay camera.
-- Outer contour of 8–12 straight boundary segments with slight asymmetry (greybox: 10 segments, about 912 × 546 m).
-- Traversal distances between connected locations are approximately three times those of the first 300 × 200 m greybox. Entrances, roads, the village footprint, player movement and other gameplay elements are not scaled.
-- High rear cliffs of approximately 30–40 m (greybox: 35 m) along the curved rear. Side walls fall progressively from the rear-cliff height at the plateau edge to approximately 2 m at the foreground.
+- The authoritative LibreTerrain crop is a rectangular **450 m wide × 325 m deep** footprint. Map north is toward the top of the gameplay screen with the unchanged 42° isometric camera.
+- The dimensions are 1.5× the initial 300 × 200 m greybox in width and 1.625× in depth. Entrances, roads, village buildings, player movement and other gameplay assets are not scaled.
+- The northern outer highland is about 15 m above the lower plain and about 10 m above the main plateau. Side cliffs vary with the source terrain; the southern drop is about 5.6 m below the lower plain. Do not retain the former 30–40 m rear-cliff target.
 - No outer terrain edge may be visible behind the rear cliffs during normal gameplay. A collision-free backdrop (outer ground and rock rims behind every non-foreground wall) continues the terrain beyond the playable area; it is excluded from navigation and the Sector Map extent.
 - Low, impassable and predominantly straight foreground boundary (approximately 1.2 m) that keeps the camera view open.
-- The +10 m plateau fills the rear of the basin up to a predominantly straight southern cliff edge.
-- Reserve two future ramp corridors, approximately 10–12 m wide and 35–45 m long, descending from the plateau edge towards the western and eastern junctions. The increased rise requires a new traversal check (about 14° for a 40 m horizontal run). They are natural terrain embankments without kerbs: walkable talus flanks (about 22°) blend them into the plain, so their edges never trap the player. Everywhere else the plateau edge is a non-walkable 10 m cliff.
+- The main plateau fills the northern part of the basin at about +5 m; the NW and NE secondary plateaus reach about +10 m. Preserve the western composite ramp, eastern ramp and both secondary ramps at their source positions.
+- The northern depression is about 2.5 m below the main plateau, with no elevated rim. Keep its floor accessible along the NW (about 11 o'clock) and SE (about 4 o'clock) approaches.
 - The Manufacturing Facility and Mine II entrances sit in the rear walls. Mine II sits on the eastern rear wall, further down and to the right, well away from the Communications Outpost. The Communications Outpost stands free near the rear wall.
 - Mine I is integrated into the left side wall and the Transfer Station into the right side wall, close to the right edge of the basin.
-- A village footprint of approximately 100 × 50 m is reserved along the plateau edge, between the ramps. The main lower road runs through it from the west to the east junction.
+- A village footprint of approximately 100 × 50 m is reserved near the plateau edge. The current topographic cutout has an approximately 41 × 13 m enclosed core, opening south; the surrounding lower terrain provides the broader reserve. Confirm building clearances against the unscaled approved assets before placement. The main lower road runs through the village from the west to the east junction.
 - Static terrain is authored as an editable scene. The greybox uses flat-colored primitives: plain, plateau, ramps, walls, roads, village footprint and entrance accents each in a contrasting color.
 
 ### LibreTerrain base topography
 
-Edit [albedo_c3.jlterrain](../../environments/mars/albedo/terrain/albedo_c3.jlterrain) in LibreTerrain. This pass contains relief only. The village, routes, ramp openings and dungeon sites below are reservations, not geometry. The two levels are intentionally disconnected.
+The authoritative relief source is [`terrain/albedo.jlterrain`](../../terrain/albedo.jlterrain) in the design repository. Treat it as read-only during game integration. The 1:20 crop is source Y = −4500…+2000 m; local map Z in game metres is `(source Y + 1250) × 0.05`. The village, routes and dungeon sites below are reservations, not new terrain geometry.
 
-- Use the original C3 depth, not the shortened foreground experiment. Map north is up. To convert the village plan coordinates below to centered LibreTerrain metres, keep X and add 51 m to map Z for Y. The 100 × 50 m village reserve spans X = −50…50, Y = 63…113. Keep both flanks clear.
-- Frames 01–06 control the shelf, rear wall, west and east walls, side taper and southern lip. Edit the named polygon vertices, height and falloff in metres. The rear rises 35 m **above** the shelf; the sides taper toward 2 m and the foreground lip is 1.2 m. Frame 07 joins the walls by maximum before adding the shelf.
-- Frames 08–12 apply the approved warp, hydraulic erosion, smoothing of the erosion delta and deposition, and material masks. Select Clamp (`n_0008`) to preview the final surface. Build Standard at 1024 × 1024 (0.880 × 0.538 m spacing) into a separate folder for one EXR32 heightfield, slope, deposition, convexity, noise and the manifest. Do not target the showcase rebuild paths.
+- The current crop has 1024 × 1024 source resolution and about 0.44 m game-space sample spacing. The C3 rebuild exports to `world/terrain/albedo_c3_landscape_1024/`, then runs layout extraction and procedural geometry generation. Do not edit the source graph, add export-only nodes to it, or target the Showcase rebuild paths.
 
 ### Village terrain integration (WP1 refinement, future pass)
 
 - Keep the 100 × 50 m village footprint along the plateau edge, with the foreground, central road and both approaches unobstructed. Reserve three collision-free building sites along its rear edge; do not add buildings during the greybox pass. Keep each site north of the main road, with at least 6.5 m of clearance from its southern edge to the road edge.
-- Bring the existing western and eastern ramps in to flank the village, forming a broad U with the plateau edge. Their gently curved centerlines run from approximately (−88, 12) to (−66, 52) and (88, 12) to (66, 52) in map coordinates. Each has an approximately 40 m projected run, an 11 m walkable surface and natural terrain flanks; retain openings in the plateau cliff at the ramp heads.
-- Place the west and east road junctions at approximately (−58, 51) and (58, 51), beside their corresponding village entrances. The ramp feet meet these junctions, while the main road continues directly through the village between both entrances. Preserve the approved road topology and avoid artificial ramp kerbs.
+- Fit the western and eastern routes to the existing terrain ramps; do not move or reshape the approved landforms to meet the superseded 900 × 550 m coordinates above. The route corridors, junctions and village entrances are to be placed after terrain acceptance.
 - Keep both ramps traversable and navigable across the plain and plateau; the openings and terrain transitions must remain connected to the baked navigation mesh. Do not reduce the basin dimensions or alter the approved terrain heights.
 
 ### Navigation and greybox spawn
 
 - A navigation mesh covers both terrain levels and both ramps. Click-to-move routes automatically around cliffs and uses the ramps.
 - The navigation mesh is baked offline with the scene and can be rebaked in the editor after manual terrain edits.
-- Launching the greybox directly (F6) spawns the player on the plateau, immediately outside the Manufacturing Facility entrance.
+- Launching the C3 scene directly (F6) spawns the player on the lower plain near the southern ramp approaches. Facility-adjacent spawn placement is deferred until entrance locations are approved.
 
 Greybox reference: `res://scenes/albedo_overworld_greybox.tscn` in the game repository (F6-playable).
 
