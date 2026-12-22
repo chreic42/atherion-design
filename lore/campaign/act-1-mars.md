@@ -61,10 +61,10 @@ The authoritative relief source is [`terrain/albedo.jlterrain`](../../terrain/al
 - Fit the western and eastern routes to the existing terrain ramps; do not move or reshape the approved landforms to meet the superseded 900 × 550 m coordinates above. The route corridors, junctions and village entrances are to be placed after terrain acceptance.
 - Keep both ramps traversable and navigable across the plain and plateau; the openings and terrain transitions must remain connected to the baked navigation mesh. Do not reduce the basin dimensions or alter the approved terrain heights.
 
-### Navigation and greybox spawn
+### Navigation and prototype spawn
 
-- A navigation mesh covers both terrain levels and both ramps. Click-to-move routes automatically around cliffs and uses the ramps.
-- The navigation mesh is baked offline with the scene and can be rebaked in the editor after manual terrain edits.
+- The simplified terrain navigation mesh covers both terrain levels and both ramps. Combat and enemies can use it; manual ground clicks in C3 steer directly and respect terrain collision and authored movement boundaries.
+- The C3 rebuild bakes the terrain NavMesh offline. Authored buildings and boundaries are preserved separately and are not carved into that bake.
 - Launching the C3 scene directly (F6) spawns the player on the lower plain near the southern ramp approaches. Facility-adjacent spawn placement is deferred until entrance locations are approved.
 
 Greybox reference: `res://scenes/albedo_overworld_greybox.tscn` in the game repository (F6-playable).
@@ -102,6 +102,12 @@ Story facility interiors and procedural cave kit/generator remain separate work 
 The three story facilities are handcrafted underground interiors accessed through existing reusable entrances in rock formations. The communications outpost has a small aboveground annex with satellite dish and antenna assets (#148, #149 in the game repository). Both mines use natural cave entrances and procedural interiors. Reuse the existing building and nature kits.
 
 Story prerequisites gate access to relevant interiors. Exact path geometry, entrance coordinates and encounter placement remain open.
+
+### C3 playtest implementation (pending PO review)
+
+The separate F6 scene preserves the route graph with seven playable trail segments. Habitat and Storage occupy tested unscaled pads north of the village through-road, with automatic doors and local roof fade. The communications annex uses the existing Technical Building. Manufacturing and Transfer use the industrial entrance kit; both mines use the natural cave kit. The two cave bores can be explored on foot, but no entrance triggers travel until its Act I destination and return gate are ready.
+
+Two existing robot squads exercise combat on the western plateau and the eastern lower approach; the village is protected. These are playtest placements, not decisions about final encounters or progression. The Fabricator's open canopy/work area and Hannes model, standalone energy tower, named NPCs, dish and antenna, and compatible story and procedural mining interiors remain outstanding. No substitute assets or campaign links were added.
 
 ## A – Manufacturing Facility
 
