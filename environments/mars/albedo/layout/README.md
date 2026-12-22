@@ -1,0 +1,32 @@
+# Albedo C3 layout v0.3
+
+[Planning JSON](Albedo_C3_Layout_v03.json) · [Visual reference](Albedo_C3_Layout_v03.png) · [Editable planning SVG](Albedo_C3_Layout_v03.svg)
+
+[Implemented orthographic layout](Albedo_C3_Layout_v03_Implemented.png) — north up, 1800 × 1300 px at 4 px/m; the map origin is at pixel (900, 650). This is a review snapshot, not an editable layout source.
+
+The original planning files record the one-time import, not the live layout. Keep subsequent placement and Bézier edits in the game repository: `scenes/parts/albedo_c3_entrances.tscn`, `albedo_c3_locations.tscn`, and `albedo_c3_roads.tscn`. For a terrain rebuild, use the authored scene parts and regenerate the road mask; do not run the original JSON import again.
+
+## Implementation adjustments for PO review
+
+The 450 × 325 m terrain keeps its 1:20 scale and source crop. Coordinates below are map-local metres from the crop centre, X east and Z south; the game rotates this frame by 45° about Y. Positions refer to asset pivots, not the gate thresholds. Headings are global Godot yaw, rounded to the nearest degree.
+
+| Gate | Implemented map X, Z | Planned → implemented yaw |
+|---|---:|---:|
+| G01 | −160.9, −116.8 | 80° → 69° |
+| G02 | −17.7, −141.6 | 45° → 53° |
+| G03 | −201.0, −50.9 | 135° → 128° |
+| G04 | −106.5, −40.3 | 45° → 32° |
+| G05 | 152.9, −71.4 | 0° → −4° |
+| G06 | 125.6, −32.9 | 100° → 99° |
+| G07 | −56.0, −2.9 | 85° → 68° |
+| G08 | 50.2, 6.9 | 10° → 27° |
+| G09 | −202.8, 73.3 | 135° → 127° |
+| G10 | −136.4, 75.7 | 45° → 57° |
+| G11 | 148.4, 44.5 | 45° → 57° |
+| G12 | 185.5, 66.8 | −45° → −11° |
+
+- Gate pivots were fitted to the actual cliff foot and joined to the original frames with level aprons. Road ends were shifted to the fitted thresholds (about 3–11 m). G05 retains a short bend into the gate. Minor outer-cliff slices at G09/G12 remain for visual review.
+- B01–B04 sit north of the village road, facing the open plaza. B05 moved about 2.6 m to fit the cliff; its entrance faces south to the upper road. All five are existing, unscaled assets. Workshop is not a Fabricator replacement.
+- All 20 authored routes remain. S02's western crater approach moved about 5 m south to avoid a steep sliver; the crater crossing and northern bypass are both retained. The movement boundaries now follow the cliff foot and leave gate and building approaches open.
+- All 12 gates stay closed and inactive. The Mining I/II industrial frames are a proposal pending visual design acceptance; no standalone approved mining gate is available. The eight future entrances are unassigned. No compatible production dungeon destinations and return gates were added.
+- The Fabricator canopy, equipment and character are missing, as are the planned communications dish and antenna. No replacement assets or narrative roles were added.
