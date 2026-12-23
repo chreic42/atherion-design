@@ -123,6 +123,8 @@ C3 is the campaign's Albedo overworld. The playable Transfer Facility exit (show
 
 ### v0.3 story progression (WP3)
 
+**PO acceptance (2026-12-23):** accepted for the v0.3.0 release. The quest dialogues are accepted for this release but are provisional and need narrative refinement in a future version.
+
 Assigned quest identifiers (see [quest system](quest-system.md)):
 
 | Quest | Name | Objectives |
@@ -140,6 +142,8 @@ Assigned quest identifiers (see [quest system](quest-system.md)):
 - In co-op the host owns all milestones; each player's conversations open only on their own machine.
 
 ### v0.3 overworld encounters (WP4)
+
+**PO acceptance (2026-12-23):** accepted for the v0.3.0 release.
 
 Albedo C3 holds 42 authored encounters with 245 robots, made only of the existing Service, Scarab, Assault and Turret units. There are no new enemy types, bosses or minibosses. Levels are threat ratings from the region plan; the game has no enemy-level system yet.
 

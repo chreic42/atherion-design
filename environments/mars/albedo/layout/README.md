@@ -10,6 +10,8 @@ The original planning files record the one-time import, not the live layout. Kee
 
 **Accepted on 2026-12-22** as the baseline for further gameplay development: the implemented terrain, layout, road network, building placements and integrated gates. The PO approved the industrial gate reuse for Mining Dungeon I and II and the implementation adjustments below. The [implemented orthographic layout](Albedo_C3_Layout_v03_Implemented.png) reflects the accepted state.
 
+The G01 campaign link (WP2), the story placement (WP3) and the encounters (WP4) below were accepted by the PO on 2026-12-23 and released with Aetherion v0.3.0 – Albedo.
+
 ## Approved implementation adjustments
 
 The 450 × 325 m terrain keeps its 1:20 scale and source crop. Coordinates below are map-local metres from the crop centre, X east and Z south; the game rotates this frame by 45° about Y. Positions refer to asset pivots, not the gate thresholds. Headings are global Godot yaw, rounded to the nearest degree.
