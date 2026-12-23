@@ -111,16 +111,33 @@ Story prerequisites gate access to relevant interiors. Encounter placement remai
 
 The separate F6 scene implements layout v0.3: twelve unscaled gates set into the cliffs (Manufacturing, Transfer, both mines and eight unassigned future entrances), four village buildings and the Communications Outpost fitted into the northern cliffs, and 20 editable spline roads. At acceptance all gates were closed and inactive; no entrance triggers travel until its Act I destination and return gate are ready.
 
-Two existing robot squads exercise combat on the western plateau and the eastern lower approach; the village is protected. These are playtest placements, not decisions about final encounters or progression. The Fabricator's open canopy/work area and Hannes model, standalone energy tower, named NPCs, dish and antenna, and compatible story and procedural mining interiors remain outstanding. No substitute assets were added.
+Two existing robot squads exercise combat on the western plateau and the eastern lower approach; the village is protected. These are playtest placements, not decisions about final encounters or progression. The Fabricator's open canopy/work area and Hannes model, standalone energy tower, dish and antenna, and compatible story and procedural mining interiors remain outstanding. No substitute assets were added. The named NPCs were added in v0.3 WP3 with the approved generic NPC model.
 
 ### v0.3 campaign link: Transfer Facility ↔ G01
 
 C3 is the campaign's Albedo overworld. The playable Transfer Facility exit (shown in game as the exit to Albedo) leads through the approved G01 Manufacturing Facility gate. The player arrives on the G01 apron facing the overworld. G01 is the only active gate: after the first arrival it leads back into the Transfer Facility exit foyer without repeating the awakening, intro or boss progression. All other gates stay closed and inactive.
 
-- Arriving in Albedo starts the Act I Albedo objective. Reaching the C3 village completes "Reach Albedo Village".
-- The following "Talk to the Fabricator" step has no target in C3 yet, because the Fabricator canopy, equipment and character are missing. This is an accepted v0.3 dead end; no substitute NPC was added.
-- The earlier Albedo Settlement level is no longer on the campaign route. It stays loadable only for existing saves and direct playtesting.
+- Arriving in Albedo starts 1.B.1 Lost Contact (see below). The retired v0.2 objectives "Reach Albedo Village" and "Talk to the Fabricator" were replaced in v0.3 WP3; existing saves migrate to 1.B.1.
+- The earlier Albedo Settlement level is no longer on the campaign route. It stays loadable only for existing saves and direct playtesting; characters saved there continue in C3 at the village.
 - The playable Mining Dungeon and dungeon generator are deferred to v0.3.1.
+
+### v0.3 story progression (WP3)
+
+Assigned quest identifiers (see [quest system](quest-system.md)):
+
+| Quest | Name | Objectives |
+| --- | --- | --- |
+| `1.B.1` | Lost Contact | `1.B.1.1` Reach the Communications Outpost. `1.B.1.2` Inspect the access terminal. |
+| `1.C.1` | The Missing Technician | `1.C.1.1` Reach the Mining Settlement. `1.C.1.2` Speak to Johann. |
+| `1.D.1` | Into the Mine | `1.D.1.1` Reach the Mining Complex I entrance. |
+
+- After the Factory Walker is defeated, the Operator uploads the outpost coordinates and warns that contact may be lost outside. Operator transmissions do not continue in Albedo.
+- The outpost's external terminal (reusing the existing wall terminal prop) reports system status OPERATIONAL, access DENIED, responsible technician Andrea, assigned location Mining Settlement, and downloads the settlement coordinates. The outpost stays locked.
+- Johann (central plaza), Hannes (near the workshop) and Willi (near the residential buildings) stand outdoors in the protected settlement. All three reuse the approved generic NPC model with their own names and dialogue. Hannes and Willi are optional; each NPC has a short repeat line. Andrea is not in the village.
+- Johann's conversation completes 1.C.1, rewards every connected character once (400 credits, 350 XP) and marks the Mining Complex I entrance (G09) on the map.
+- Reaching the approach in front of the closed G09 gate concludes the v0.3 story with a one-time "To be continued" message and a Continue Exploring action. The gate stays closed; exploring, combat and saving continue. The completed milestone is saved for v0.3.1.
+- Early exploration is allowed: inspecting the terminal or speaking to Johann also completes the corresponding approach objective, but later locations never skip earlier quests.
+- In co-op the host owns all milestones; each player's conversations open only on their own machine.
 
 ## A – Manufacturing Facility
 

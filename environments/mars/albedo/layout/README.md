@@ -38,6 +38,10 @@ The 450 × 325 m terrain keeps its 1:20 scale and source crop. Coordinates below
 ## v0.3 campaign link (G01)
 
 G01 Manufacturing Facility is linked to the playable Transfer Facility exit. Players arrive on its apron facing the overworld; after the first arrival the gate leads back to the Transfer Facility. The gate placement, terrain, roads and buildings are unchanged. G02–G12 stay closed and inactive; no dungeon destinations were added. See [Act I](../../../../lore/campaign/act-1-mars.md#v03-campaign-link-transfer-facility--g01). The planning JSON's `"interaction"` value for G01 records the original import and is not updated.
+## v0.3 story placement (WP3)
+
+The game's `scenes/parts/albedo_c3_story.tscn` part holds the editable story placements: Johann on the central plaza, Hannes near the workshop, Willi near the residential buildings, the outpost access terminal (existing wall terminal prop) and the trigger areas for the outpost, the settlement and the G09 Mining Complex I approach. Terrain, roads, buildings and gates are unchanged; G09 stays closed. See [Act I](../../../../lore/campaign/act-1-mars.md#v03-story-progression-wp3).
+
 ## Deferred improvements
 
 Known limitations accepted with v0.3. The game repository's `docs/development-status.md` tracks them in detail.
