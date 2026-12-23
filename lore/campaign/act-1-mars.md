@@ -105,13 +105,13 @@ Story facility interiors and procedural cave kit/generator remain separate work 
 
 The three story facilities are handcrafted underground interiors accessed through existing reusable gates integrated into the cliffs. The communications outpost has a small aboveground annex with satellite dish and antenna assets (#148, #149 in the game repository). Both mines reuse the industrial gate (approved for layout v0.3) and have procedural interiors. Reuse the existing building and nature kits.
 
-Story prerequisites gate access to relevant interiors. Encounter placement remains open.
+Story prerequisites gate access to relevant interiors. Overworld encounters were placed in v0.3 WP4 (see below).
 
 ### C3 v0.3 implementation (accepted)
 
 The separate F6 scene implements layout v0.3: twelve unscaled gates set into the cliffs (Manufacturing, Transfer, both mines and eight unassigned future entrances), four village buildings and the Communications Outpost fitted into the northern cliffs, and 20 editable spline roads. At acceptance all gates were closed and inactive; no entrance triggers travel until its Act I destination and return gate are ready.
 
-Two existing robot squads exercise combat on the western plateau and the eastern lower approach; the village is protected. These are playtest placements, not decisions about final encounters or progression. The Fabricator's open canopy/work area and Hannes model, standalone energy tower, dish and antenna, and compatible story and procedural mining interiors remain outstanding. No substitute assets were added. The named NPCs were added in v0.3 WP3 with the approved generic NPC model.
+At acceptance two robot squads exercised combat on the western plateau and the eastern lower approach; v0.3 WP4 replaced them with the authored encounters below. The Fabricator's open canopy/work area and Hannes model, standalone energy tower, dish and antenna, and compatible story and procedural mining interiors remain outstanding. No substitute assets were added. The named NPCs were added in v0.3 WP3 with the approved generic NPC model.
 
 ### v0.3 campaign link: Transfer Facility ↔ G01
 
@@ -138,6 +138,28 @@ Assigned quest identifiers (see [quest system](quest-system.md)):
 - Reaching the approach in front of the closed G09 gate concludes the v0.3 story with a one-time "To be continued" message and a Continue Exploring action. The gate stays closed; exploring, combat and saving continue. The completed milestone is saved for v0.3.1.
 - Early exploration is allowed: inspecting the terminal or speaking to Johann also completes the corresponding approach objective, but later locations never skip earlier quests.
 - In co-op the host owns all milestones; each player's conversations open only on their own machine.
+
+### v0.3 overworld encounters (WP4)
+
+Albedo C3 holds 42 authored encounters with 245 robots, made only of the existing Service, Scarab, Assault and Turret units. There are no new enemy types, bosses or minibosses. Levels are threat ratings from the region plan; the game has no enemy-level system yet.
+
+| Region | IDs | Encounters | Enemies | Level | Notes |
+| --- | --- | ---: | ---: | --- | --- |
+| Manufacturing Facility exterior | MF-01–04 | 4 | 20 | 3 | Stationary groups beside the G01 road; nothing engages at the arrival. |
+| Northern main road and Communications Outpost | NR-01–06 | 6 | 35 | 3–4 | NR-06 patrols. |
+| Northwest plateau | NW-01–04 | 4 | 25 | 4 | NW-04 patrols. |
+| Crater and surrounding area | CR-01–04 | 4 | 25 | 4 | CR-04 patrols. |
+| Western ramp | WR-01–04 | 4 | 20 | 3–4 | WR-02 and WR-04 patrol. |
+| Southwest and Mining Complex I | SW-01–05 | 5 | 30 | 4–5 | SW-03 and SW-05 patrol. |
+| Northeast plateau | NE-01–05 | 5 | 30 | 5 | NE-04 patrols. |
+| Eastern ramp and Transfer Station | ER-01–05 | 5 | 30 | 5–6 | ER-02, ER-04 and ER-05 patrol; ER-04 is the group nearest the village. |
+| Southern plain | SP-01–05 | 5 | 30 | 4–6 | SP-01, SP-03 and SP-05 patrol. |
+
+- Groups have 5–7 robots and mix melee, ranged and heavy units; higher levels field more Assault and Turret robots. 28 groups are stationary and 14 patrol out and back along one route. Encounters sit on, beside and away from the roads, with quiet stretches between them.
+- The Mining Settlement is enemy-free: no spawn or patrol enters it, pursuers give up at its edge and an enemy-only perimeter keeps robots out.
+- Encounters appear when a player comes within about 80 m, before they are visible, and are removed again beyond about 125 m unless they are fighting. Defeated robots stay defeated and wounded survivors stay wounded while the player is away. Cleared groups return after the existing out-of-sight delay. Encounters are not saved: after Continue or a level change, the overworld starts again with full groups.
+- In co-op the host controls all encounters, and every player keeps the encounters around them active.
+- The [encounter overview](../../environments/mars/albedo/layout/Albedo_C3_Encounters_v03.png) shows the implemented positions, patrol routes and IDs.
 
 ## A – Manufacturing Facility
 
