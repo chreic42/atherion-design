@@ -32,9 +32,12 @@ The 450 × 325 m terrain keeps its 1:20 scale and source crop. Coordinates below
 - Gate pivots were fitted to the actual cliff foot and joined to the original frames with level aprons. Road ends were shifted to the fitted thresholds (about 3–11 m). G05 retains a short bend into the gate. Minor outer-cliff slices at G09/G12 remain as deferred improvements.
 - B01–B04 sit north of the village road, facing the open plaza. B05 moved about 2.6 m to fit the cliff; its entrance faces south to the upper road. All five are existing, unscaled assets. Workshop is not a Fabricator replacement.
 - All 20 authored routes remain. S02's western crater approach moved about 5 m south to avoid a steep sliver; the crater crossing and northern bypass are both retained. The movement boundaries now follow the cliff foot and leave gate and building approaches open.
-- All 12 gates stay closed and inactive. The Mining I/II industrial frames are an approved reuse; no standalone mining gate exists. The eight future entrances are unassigned. No compatible production dungeon destinations and return gates were added.
+- At acceptance all 12 gates were closed and inactive. The Mining I/II industrial frames are an approved reuse; no standalone mining gate exists. The eight future entrances are unassigned.
 - The Fabricator canopy, equipment and character are missing, as are the planned communications dish and antenna. No replacement assets or narrative roles were added.
 
+## v0.3 campaign link (G01)
+
+G01 Manufacturing Facility is linked to the playable Transfer Facility exit. Players arrive on its apron facing the overworld; after the first arrival the gate leads back to the Transfer Facility. The gate placement, terrain, roads and buildings are unchanged. G02–G12 stay closed and inactive; no dungeon destinations were added. See [Act I](../../../../lore/campaign/act-1-mars.md#v03-campaign-link-transfer-facility--g01). The planning JSON's `"interaction"` value for G01 records the original import and is not updated.
 ## Deferred improvements
 
 Known limitations accepted with v0.3. The game repository's `docs/development-status.md` tracks them in detail.

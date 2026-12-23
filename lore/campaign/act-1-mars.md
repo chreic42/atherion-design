@@ -109,9 +109,18 @@ Story prerequisites gate access to relevant interiors. Encounter placement remai
 
 ### C3 v0.3 implementation (accepted)
 
-The separate F6 scene implements layout v0.3: twelve unscaled gates set into the cliffs (Manufacturing, Transfer, both mines and eight unassigned future entrances), four village buildings and the Communications Outpost fitted into the northern cliffs, and 20 editable spline roads. All gates are closed and inactive; no entrance triggers travel until its Act I destination and return gate are ready.
+The separate F6 scene implements layout v0.3: twelve unscaled gates set into the cliffs (Manufacturing, Transfer, both mines and eight unassigned future entrances), four village buildings and the Communications Outpost fitted into the northern cliffs, and 20 editable spline roads. At acceptance all gates were closed and inactive; no entrance triggers travel until its Act I destination and return gate are ready.
 
-Two existing robot squads exercise combat on the western plateau and the eastern lower approach; the village is protected. These are playtest placements, not decisions about final encounters or progression. The Fabricator's open canopy/work area and Hannes model, standalone energy tower, named NPCs, dish and antenna, and compatible story and procedural mining interiors remain outstanding. No substitute assets or campaign links were added.
+Two existing robot squads exercise combat on the western plateau and the eastern lower approach; the village is protected. These are playtest placements, not decisions about final encounters or progression. The Fabricator's open canopy/work area and Hannes model, standalone energy tower, named NPCs, dish and antenna, and compatible story and procedural mining interiors remain outstanding. No substitute assets were added.
+
+### v0.3 campaign link: Transfer Facility ↔ G01
+
+C3 is the campaign's Albedo overworld. The playable Transfer Facility exit (shown in game as the exit to Albedo) leads through the approved G01 Manufacturing Facility gate. The player arrives on the G01 apron facing the overworld. G01 is the only active gate: after the first arrival it leads back into the Transfer Facility exit foyer without repeating the awakening, intro or boss progression. All other gates stay closed and inactive.
+
+- Arriving in Albedo starts the Act I Albedo objective. Reaching the C3 village completes "Reach Albedo Village".
+- The following "Talk to the Fabricator" step has no target in C3 yet, because the Fabricator canopy, equipment and character are missing. This is an accepted v0.3 dead end; no substitute NPC was added.
+- The earlier Albedo Settlement level is no longer on the campaign route. It stays loadable only for existing saves and direct playtesting.
+- The playable Mining Dungeon and dungeon generator are deferred to v0.3.1.
 
 ## A – Manufacturing Facility
 
